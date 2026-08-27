@@ -12,7 +12,7 @@
   },
   "numericId": 48,
   "ingameId": "B01",
-  "lineupToken": "O",
+  "lineupToken": "N",
   "realm": "CARO",
   "rarity": "SSR",
   "type": "CHORUS",
@@ -20,16 +20,7 @@
   "releaseDate": "2024-05-18",
   "faction": "Out of the Aeons",
   "aliases": ["thais"],
-  "searchTags": [
-    "Weakness",
-    "Vulnerable",
-    "Poison",
-    "Bleed",
-    "Counter",
-    "STR Up",
-    "Arithmetica",
-    "Keyflare"
-  ],
+  "searchTags": ["Weakness", "Vulnerable", "Poison", "Bleed", "Counter", "STR Up", "Arithmetica", "Keyflare"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 33,

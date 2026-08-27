@@ -9,7 +9,9 @@
   },
   "ownerAwakenerId": "awakener-0015",
   "slot": "Skill1",
-  "descriptionTemplate": "Obtain [Power:Arg1] Temporary {STR}. Obtain Keyflare equal to Erica's Keyflare Regen. Dispel self {Weakness} state. Whenever 1 card enters {Ultra Space}, transform to {Retract: Mecha}.",
+  "cardFamily": "command",
+  "cardTypes": ["skill"],
+  "descriptionTemplate": "Obtain [Power:Arg1] Temporary {STR}. Obtain Keyflare equal to Erica's Keyflare Regen. Dispel self {Weakness} state. Whenever 1 card enters {overlay:Ultra Space}, transform to {derived:Retract: Mecha}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -20,6 +22,7 @@
   },
   "cardKeywords": [],
   "cost": "0",
+  "lore": "Cold machinery replaced the heart, and hydraulic oil replaced blood in the tubes. She should be cold, rational, and act as instructed.\nBut an external will stirred quietly within her shell. It needed no blood, no temperature; it could burn with inhuman malice on its own. It said: Submit, you vile and insignificant creature, then be destroyed in my searing electric sphere.",
   "upgrades": [
     {
       "id": "upgrade.enlighten.erica.auto-rectification.skill.erica.unleash-mecha",
@@ -30,7 +33,7 @@
       "ownerAwakenerId": "awakener-0015",
       "ownerAwakenerName": "Erica",
       "patch": {
-        "descriptionTemplate": "Obtain [Power:Arg1] Temporary {STR}. Obtain Keyflare equal to Erica's Keyflare Regen. Dispel self {Weakness} state. Add 1 \"Strike\" with {Exhaust} attached by Erica to your hand. Whenever a card enters the {Ultra Space}, transform into {Retract: Mecha}."
+        "descriptionTemplate": "Obtain [Power:Arg1] Temporary {STR}. Obtain Keyflare equal to Erica's Keyflare Regen. Dispel self {Weakness} state. Add 1 \"Strike\" with {Exhaust} attached by Erica to your hand. Whenever a card enters the {overlay:Ultra Space}, transform into {derived:Retract: Mecha}."
       }
     }
   ],

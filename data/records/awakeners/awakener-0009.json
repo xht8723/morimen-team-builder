@@ -12,7 +12,7 @@
   },
   "numericId": 9,
   "ingameId": "O09",
-  "lineupToken": "h",
+  "lineupToken": "g",
   "realm": "AEQUOR",
   "rarity": "SSR",
   "type": "CHORUS",
@@ -20,14 +20,7 @@
   "releaseDate": "2023-11-29",
   "faction": "Outlanders",
   "aliases": ["celeste"],
-  "searchTags": [
-    "Weakness",
-    "Tentacle DMG",
-    "Dispel",
-    "Arithmetica",
-    "Heal",
-    "Tentacle Generation"
-  ],
+  "searchTags": ["Weakness", "Tentacle DMG", "Dispel", "Arithmetica", "Heal", "Tentacle Generation"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 21,

@@ -12,7 +12,7 @@
   },
   "numericId": 24,
   "ingameId": "D06",
-  "lineupToken": "B",
+  "lineupToken": "A",
   "realm": "ULTRA",
   "rarity": "SSR",
   "type": "CHORUS",
@@ -20,15 +20,7 @@
   "releaseDate": "2024-07-15",
   "faction": "Outlanders",
   "aliases": ["horla"],
-  "searchTags": [
-    "Weakness",
-    "Vulnerable",
-    "Counter",
-    "STR Up",
-    "STR Down",
-    "Death Resistance",
-    "Heal"
-  ],
+  "searchTags": ["Weakness", "Vulnerable", "Counter", "STR Up", "STR Down", "Death Resistance", "Heal"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 25,

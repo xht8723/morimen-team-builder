@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者释放狂气爆发后，使狂气爆发基础伤害提高 10% ，护盾和生命回复提高 5% ，至多叠加 5 次。完成探索后，装备者获得的同调率提高 25% 。",
-      "sourceHash": "sha256:ad8c41c549ae394edf7a087dce870cab881bc20ac5376167c46af7d233d5601f",
-      "status": "reference"
+      "value": "队伍唯一：装备者释放狂气爆发后，使狂气爆发基础伤害提高 10%，护盾和生命回复提高 5%，至多叠加 5 次。探索期间，装备者获得的同调率提高 25%。",
+      "sourceHash": "sha256:16fff708b8fcaa4af0ad927e6fae5d627a11e34d64485177e3ec1e569c25f2c9",
+      "status": "machine"
     }
   }
 }

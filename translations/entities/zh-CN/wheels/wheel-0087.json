@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者造成伤害后使其暴击率提高 10%，造成暴击后清空该效果获得的暴击率。",
-      "sourceHash": "sha256:1f95d3426f2029056b64540489a1cba45e71f8f3f134913e1b5effd9bf5ca16d",
-      "status": "reference"
+      "value": "队伍唯一：装备者造成主动伤害后，暴击率提高 10%；造成暴击后，清空通过该效果获得的暴击率。",
+      "sourceHash": "sha256:d49082ce15432c9a8ac877ed3d687a145c21ae1fb80497eb05ebd90c82096b89",
+      "status": "machine"
     }
   }
 }

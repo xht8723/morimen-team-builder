@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "awakener-0060",
+  "kind": "awakener",
+  "fields": {
+    "name": {
+      "value": "卡拉布",
+      "sourceHash": "sha256:fe3046cbe9732016402ce2553c73806da2df4fc8669ff6f67b91436fbe16d035",
+      "status": "reference"
+    },
+    "description": {
+      "value": "她就像最早熟的孩子，总能察觉你内心深处的想法，不断诱导你交付信任、吐露秘密，再于恰到好处的时机献上你渴望已久的“祝福”。\n但请牢记：绝不可因她娇小的身形与惹人怜爱的眼神心生恻隐，否则，你也将成为那纯白之躯所吞噬的又一个贪婪灵魂。",
+      "sourceHash": "sha256:62e6ec9bd281ab773d47c7585bdd84e29b885cb17a50faa77f4ccced160a7086",
+      "status": "machine"
+    }
+  }
+}

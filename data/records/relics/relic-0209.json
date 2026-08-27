@@ -15,13 +15,7 @@
   "variantCount": 5,
   "defaultVariantId": "relic-variant-0343",
   "rarity": "SR",
-  "aliases": [
-    "Medal of Rescue: Bronze",
-    "Medal of Rescue: Diamond",
-    "Medal of Rescue: Gold",
-    "Medal of Rescue: Platinum",
-    "Medal of Rescue: Silver"
-  ],
+  "aliases": ["Medal of Rescue: Bronze", "Medal of Rescue: Diamond", "Medal of Rescue: Gold", "Medal of Rescue: Platinum", "Medal of Rescue: Silver"],
   "descriptionTemplate": "At turn start, gain [Arg1] {Glow of Humanity}.",
   "descriptionArgs": {
     "Arg1": {

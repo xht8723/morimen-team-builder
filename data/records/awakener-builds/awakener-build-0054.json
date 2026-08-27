@@ -14,12 +14,7 @@
     {
       "id": "standard",
       "label": "Core",
-      "recommendedCovenantIds": [
-        "covenant-0006",
-        "covenant-0007",
-        "covenant-0005",
-        "covenant-0001"
-      ],
+      "recommendedCovenantIds": ["covenant-0006", "covenant-0007", "covenant-0005", "covenant-0001"],
       "recommendedWheels": [
         {
           "wheelIds": ["wheel-0013"],
@@ -38,11 +33,7 @@
           "tier": "GOOD"
         }
       ],
-      "substatPriorityGroups": [
-        ["DEATH_RESISTANCE"],
-        ["KEYFLARE_REGEN", "DMG_AMP"],
-        ["REALM_MASTERY"]
-      ],
+      "substatPriorityGroups": [["DEATH_RESISTANCE"], ["KEYFLARE_REGEN", "DMG_AMP"], ["REALM_MASTERY"]],
       "recommendedWheelMainstats": ["DMG_AMP", "KEYFLARE_REGEN"]
     }
   ],

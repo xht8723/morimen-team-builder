@@ -7,11 +7,14 @@
     "slug": "falling-upward",
     "canonicalPath": "/database/derived-skills/falling-upward"
   },
+  "cardFamily": "effect",
+  "cardTypes": ["effect"],
   "descriptionTemplate": "The wielder gains [Arg1] fixed Aliemus and removes the {Perception Warp} effect from all Command Cards.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
-      "values": ["70", "80", "90", "100"]
+      "values": ["70", "80", "90", "100"],
+      "scalingContext": "wheelRefinement"
     }
   },
   "cardKeywords": [

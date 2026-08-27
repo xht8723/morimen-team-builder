@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：释放钥令后，装备者的暴击率临时提高 35%。",
-      "sourceHash": "sha256:a327c3d272794dbc111bb792b94222fda4ddeb7722790eb78ddc4c558379bfc2",
+      "sourceHash": "sha256:101f9e7faae83a7018732296118eb99737f83dc6a32af88121e56f585cc03118",
       "status": "reference"
     }
   }

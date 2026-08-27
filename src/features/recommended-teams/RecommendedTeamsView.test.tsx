@@ -54,7 +54,7 @@ describe("recommended teams", () => {
     const firstCard = screen.getByRole("article", { name: "1T GLotan" });
     await user.click(within(firstCard).getByRole("button", { name: "Copy code" }));
 
-    expect(clipboardWrite).toHaveBeenCalledWith("@@xtW4mzeXxJy7yi7aabkka7@@");
+    expect(clipboardWrite).toHaveBeenCalledWith("@@xsV3lzcXxJy5yi7aabkka7@@");
     expect(recommendedTeams).toHaveLength(6);
     expect(within(firstCard).getByRole("button", { name: "Copied" })).toBeVisible();
     expect(useBuilderStore.getState().teams[0].name).toBe("Kept formation");

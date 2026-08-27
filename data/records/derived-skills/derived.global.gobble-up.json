@@ -7,7 +7,9 @@
     "slug": "gobble-up",
     "canonicalPath": "/database/derived-skills/gobble-up"
   },
-  "descriptionTemplate": "Instead create all 3 Discovered Skill Cards, but their Arithmetica Costs are not reduced.",
+  "cardFamily": "effect",
+  "cardTypes": ["effect"],
+  "descriptionTemplate": "Instead create all 3 {Discovered} Skill Cards, but their Arithmetica Costs are not reduced.",
   "descriptionArgs": {},
   "cardKeywords": [],
   "cost": "0"

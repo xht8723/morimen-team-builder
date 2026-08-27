@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 x 点反击，使所有敌人降低 x 点临时力量。若当前处于「超维回合」，不再降低临时力量，则对所有敌人造成等同于自身反击的伤害。",
-      "sourceHash": "sha256:e73c82cdb501d85b55472ba9362ee757ad2c21611e7ef6a3981ee124812ddc01",
-      "status": "reference"
+      "value": "获得 Arg1 点反击，并使所有敌人暂时降低 Arg2 点力量。若当前处于「超维回合」，则不再降低力量，改为对所有敌人触发 100% 反击。数值随原初精通成长。",
+      "sourceHash": "sha256:6c90ce2b8e20944c9093847f38374ff395cf73453b57ea475f478f3e10a0f1eb",
+      "status": "machine"
     }
   }
 }

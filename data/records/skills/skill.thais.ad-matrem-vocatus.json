@@ -9,7 +9,9 @@
   },
   "ownerAwakenerId": "awakener-0048",
   "slot": "Rouse",
-  "descriptionTemplate": "Thais gains [Energy:Arg1] Aliemus. {Rouse}: Immediately gain 1 {Scion of Purity}. Whenever a Posse is used, transform an {Embryo} in hand into a {Scion of Purity}.",
+  "cardFamily": "rouse",
+  "cardTypes": ["rouse"],
+  "descriptionTemplate": "Thais gains [Energy:Arg1] Aliemus. {Rouse}: Immediately gain 1 {derived:Scion of Purity}. Whenever a Posse is used, transform an {Embryo} in hand into a {derived:Scion of Purity}.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -22,6 +24,7 @@
     }
   ],
   "cost": "3",
+  "lore": "Nurture, be born, proliferate.\nIn the gradually dissolving reality, in the dimming world, in the soon-to-be-born void.\nYour existence is the fruit of Mother's sacrifice and the cause of Mother's continuity.\nHoly children, be reborn in the new world—be reborn in that pure, fear-obliterated new world.",
   "upgrades": [
     {
       "id": "upgrade.enlighten.thais.the-birthing-deep.skill.thais.ad-matrem-vocatus",
@@ -32,7 +35,7 @@
       "ownerAwakenerId": "awakener-0048",
       "ownerAwakenerName": "Thais",
       "patch": {
-        "descriptionTemplate": "Thais gains [Energy:Arg1] Aliemus. {Rouse}: Immediately gain 1 {Scion of Purity}. Whenever a Posse is released, transform 1 {Embryo} in hand into 1 {Scion of Purity}. {Ritual of Abundance} additionally places 1 extra copy into hand."
+        "descriptionTemplate": "Thais gains [Energy:Arg1] Aliemus. {Rouse}: Immediately gain 1 {derived:Scion of Purity}. Whenever a Posse is released, transform 1 {Embryo} in hand into 1 {derived:Scion of Purity}. {Ritual of Abundance} additionally places 1 extra copy into hand."
       }
     }
   ],

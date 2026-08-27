@@ -9,7 +9,9 @@
   },
   "ownerAwakenerId": "awakener-0036",
   "slot": "OverExalt",
-  "descriptionTemplate": "Current Shield +50%, ignore the Shield Limit. Increases {Fixed DMG} against all enemies to 500% of {Counter}.",
+  "cardFamily": "exalt",
+  "cardTypes": ["over_exalt"],
+  "descriptionTemplate": "Current Shield +50%, ignore the Shield Limit. {Counter} Trigger Rate is increased to 500%.",
   "descriptionArgs": {},
   "cardKeywords": [],
   "ownerAwakenerName": "Nautila"

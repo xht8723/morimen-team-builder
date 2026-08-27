@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0175",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "蜜果的谎言",
+      "sourceHash": "sha256:8c208da55c5e1064fd97ca55d7b4e364b1c4e05ddee7f70d621123eee9c62ffe",
+      "status": "reference"
+    },
+    "description": {
+      "value": "队伍唯一：装备者狂气爆发产生的基础护盾提高 40%。装备者打出施加弱化的指令卡后，下一张装备指令卡产生的基础护盾提高 40%，无法叠加。使用猩红熔炉时，抽取装备者算力消耗最高的技能卡，胚胎融合提高 40%，冷却 3 回合。",
+      "sourceHash": "sha256:678f6c9100942fdbc5ea93dcbf5977ad9fc7138f9aef3a003bc0344236a753bf",
+      "status": "machine"
+    }
+  }
+}

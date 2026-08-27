@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：回合结束时，装备者获得 3 点狂气。受到攻击伤害时，下回合开始时获得 2.0% 伤害的护盾。若当前界域为血肉，不再获得延迟护盾，而是积攒 2.0% 伤害的回复量到猩红熔炉。",
-      "sourceHash": "sha256:06fd7d5209f222375c00bfd71efe993c25baac65b95d3731c4f5dc78e214e4fd",
-      "status": "reference"
+      "value": "队伍唯一：回合结束时，装备者获得 5 点狂气。受到主动伤害和触腕伤害时，下回合开始时获得等同于伤害 3% 的护盾。若当前界域为「血肉」，则改为获得等同于伤害 3% 的猩红熔炉。",
+      "sourceHash": "sha256:1d7559b4d564233a71d23dc98f1566aead06c5f02ee460bf549b54a86e38d7f2",
+      "status": "machine"
     }
   }
 }

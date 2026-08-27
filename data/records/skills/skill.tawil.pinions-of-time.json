@@ -9,7 +9,9 @@
   },
   "ownerAwakenerId": "awakener-0047",
   "slot": "Skill2",
-  "descriptionTemplate": "Obtain [Power:Arg1] {STR}. Shuffle {Twin Wings} into the Draw Pile.",
+  "cardFamily": "command",
+  "cardTypes": ["skill"],
+  "descriptionTemplate": "Obtain [Power:Arg1] {STR}. Shuffle {derived:Twin Wings} into the Draw Pile.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -24,6 +26,7 @@
     }
   ],
   "cost": "2",
+  "lore": "That was a hollow, the only narrow void in infinite time and space.\nThe being known as \"Keeper\" is the answer to all questions, the key to all gateways.\nTawil resonated with six wings, lunging at that one and only.",
   "upgrades": [
     {
       "id": "upgrade.enlighten.tawil.boundless-sagacity.skill.tawil.pinions-of-time",
@@ -34,7 +37,7 @@
       "ownerAwakenerId": "awakener-0047",
       "ownerAwakenerName": "Tawil",
       "patch": {
-        "descriptionTemplate": "Obtain [Power:Arg1] {STR} and 1 {derived:Insight}. Shuffle {Twin Wings} into the Draw Pile."
+        "descriptionTemplate": "Obtain [Power:Arg1] {STR} and 1 {derived:Insight}. Shuffle {derived:Twin Wings} into the Draw Pile."
       }
     }
   ],

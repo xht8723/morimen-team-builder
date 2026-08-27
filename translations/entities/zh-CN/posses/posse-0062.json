@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "posse-0062",
+  "kind": "posse",
+  "fields": {
+    "name": {
+      "value": "绝非谎言之物",
+      "sourceHash": "sha256:9d4ad0bd8fdfd9172da33db9f31dc6d854c91ddb9f0dfcbe9baf9634b5c75d61",
+      "status": "machine"
+    },
+    "description": {
+      "value": "获得 Arg1 点护盾，并使界域精通提高 Arg2。若「卡拉布」在队伍中，下一次「卡拉布的祝福」不会触发“负面效果”。数值随原初精通成长。",
+      "sourceHash": "sha256:8faa8d42a3fbf93694e2006d05ff32eb7ca57957d9d251782928996d51a90893",
+      "status": "machine"
+    }
+  }
+}

@@ -9,6 +9,8 @@
   },
   "ownerAwakenerId": "awakener-0011",
   "slot": "Strike",
+  "cardFamily": "command",
+  "cardTypes": ["strike"],
   "descriptionTemplate": "Deals [Damage:Arg1] DMG. Corposant obtains [Energy:Arg2] Aliemus.",
   "descriptionArgs": {
     "Arg1": {
@@ -29,6 +31,7 @@
   },
   "cardKeywords": [],
   "cost": "1",
+  "lore": "She is the \"head\" of the ship. Whether docking or sailing, she always makes the most rational calculations.",
   "upgrades": [
     {
       "id": "upgrade.enlighten.corposant.lodestars-whisper.skill.corposant.strike",
@@ -39,7 +42,7 @@
       "ownerAwakenerId": "awakener-0011",
       "ownerAwakenerName": "Corposant",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG. Corposant obtains [Energy:Arg4] Aliemus. {Aftershock}: The Aliemus gained the next time This card is played +[Arg3], stacking up to 2 times.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG. Corposant obtains [Energy:Arg4] Aliemus. {Aftershock}: The Aliemus gained the next time this card is played +[Arg3], stacking up to 2 times.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",

@@ -12,7 +12,7 @@
   },
   "numericId": 34,
   "ingameId": "O02",
-  "lineupToken": "r",
+  "lineupToken": "q",
   "realm": "AEQUOR",
   "rarity": "SSR",
   "type": "WARDEN",
@@ -20,17 +20,7 @@
   "releaseDate": "2024-02-21",
   "faction": "Hybrid",
   "aliases": ["murphy"],
-  "searchTags": [
-    "Weakness",
-    "Vulnerable",
-    "Tentacle DMG",
-    "Aftershock",
-    "Dispel",
-    "Arithmetica",
-    "Keyflare",
-    "Tentacle Generation",
-    "Sacrifice"
-  ],
+  "searchTags": ["Weakness", "Vulnerable", "Tentacle DMG", "Aftershock", "Dispel", "Arithmetica", "Keyflare", "Tentacle Generation", "Sacrifice"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 31,

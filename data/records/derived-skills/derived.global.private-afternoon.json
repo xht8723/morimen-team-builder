@@ -7,11 +7,14 @@
     "slug": "private-afternoon",
     "canonicalPath": "/database/derived-skills/private-afternoon"
   },
+  "cardFamily": "effect",
+  "cardTypes": ["effect"],
   "descriptionTemplate": "Temporary Crit. DMG +[Arg1]%.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
       "values": ["50", "60", "70", "80"],
+      "scalingContext": "wheelRefinement",
       "suffix": "%"
     }
   },

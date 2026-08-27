@@ -12,7 +12,7 @@
   },
   "numericId": 5,
   "ingameId": "O05",
-  "lineupToken": "o",
+  "lineupToken": "n",
   "realm": "AEQUOR",
   "rarity": "SSR",
   "type": "ASSAULT",
@@ -20,15 +20,7 @@
   "releaseDate": "2023-11-29",
   "faction": "The Fools",
   "aliases": ["aurita"],
-  "searchTags": [
-    "STR Up",
-    "Tentacle DMG",
-    "Pierce DMG",
-    "Aftershock",
-    "Discard",
-    "Draw",
-    "Tentacle Generation"
-  ],
+  "searchTags": ["STR Up", "Tentacle DMG", "Pierce DMG", "Aftershock", "Discard", "Draw", "Tentacle Generation"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 26,

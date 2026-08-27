@@ -12,7 +12,7 @@
   },
   "numericId": 12,
   "ingameId": "D02",
-  "lineupToken": "I",
+  "lineupToken": "H",
   "realm": "ULTRA",
   "rarity": "SSR",
   "type": "ASSAULT",
@@ -20,17 +20,7 @@
   "releaseDate": "2023-12-20",
   "faction": "The Unknowable",
   "aliases": ["daffodil"],
-  "searchTags": [
-    "Weakness",
-    "Vulnerable",
-    "Poison",
-    "Counter",
-    "STR Up",
-    "Pierce DMG",
-    "Arithmetica",
-    "Draw",
-    "Keyflare"
-  ],
+  "searchTags": ["Weakness", "Vulnerable", "Poison", "Counter", "STR Up", "Pierce DMG", "Arithmetica", "Draw", "Keyflare"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 33,

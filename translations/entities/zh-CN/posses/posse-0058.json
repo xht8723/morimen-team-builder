@@ -5,12 +5,12 @@
   "fields": {
     "name": {
       "value": "原初记忆·尖刺",
-      "sourceHash": "sha256:1de07732440b0778cba36d85eb427b5472cfcc7ac27f1413b100a3c6facdf0cd",
+      "sourceHash": "sha256:5cccabdee54e1baf6019e22ee21556f72632a94ffe86df5c0b5cba94fecdb4ed",
       "status": "machine"
     },
     "description": {
       "value": "获得 Arg1 层临时反击。数值随原初精通成长。",
-      "sourceHash": "sha256:330de2eda987baa3843982530b8c1ae1161a7196abb03cb698141f694879f4fb",
+      "sourceHash": "sha256:2bbea9a54cd32faf96a6d320dccb43d618c59b3cf767f06ff4257194f9b8846f",
       "status": "machine"
     }
   }

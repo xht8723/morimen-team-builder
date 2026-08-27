@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "获得 1 点算力和 x 点力量，选择一名唤醒体获得 15 点狂气。若当前界域为「深海」且处于「怒涛」姿态，效果改为获得 15% 临时暴击率和临时暴击伤害。",
-      "sourceHash": "sha256:0eb328bcd401fc6068fdcbd93fc16ca9ebe0ce6283c7e67bef552aa56102361b",
+      "sourceHash": "sha256:f330c677a0c0275ea2fc8f139cb2f10815070760ac1b3cc8eacef236d0b78bb1",
       "status": "reference"
     }
   }

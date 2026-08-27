@@ -5,9 +5,9 @@ import { encodeTeam } from "@/domain/share-code";
 import { createDefaultTeams } from "@/domain/team-rules";
 import type { RecommendedTeamDefinition, RecommendedTeamsCatalog } from "@/domain/types";
 
-import { resolveRecommendedTeams } from "./recommended-teams";
+import { recommendedTeamsCatalog, resolveRecommendedTeams } from "./recommended-teams";
 
-const validCode = "@@oMh69yJeyIfySyeyTkmthj@@";
+const validCode = "@@nLg59yHeyGfyQyeyRkmthj@@";
 
 function definition(
   id: string,
@@ -27,6 +27,40 @@ function catalog(...teams: RecommendedTeamDefinition[]): RecommendedTeamsCatalog
 }
 
 describe("recommended team resolution", () => {
+  it("keeps every shipped recommendation bound to its intended awakeners", () => {
+    expect(
+      resolveRecommendedTeams(recommendedTeamsCatalog).map((recommendation) => ({
+        id: recommendation.id,
+        awakenerIds: recommendation.team.slots.map((slot) => slot.awakenerId),
+      })),
+    ).toEqual([
+      {
+        id: "1",
+        awakenerIds: ["awakener-0059", "awakener-0043", "awakener-0056", "awakener-0026"],
+      },
+      {
+        id: "2",
+        awakenerIds: ["awakener-0035", "awakener-0034", "awakener-0032", "awakener-0050"],
+      },
+      {
+        id: "3",
+        awakenerIds: ["awakener-0054", "awakener-0018", "awakener-0029", "awakener-0047"],
+      },
+      {
+        id: "4",
+        awakenerIds: ["awakener-0055", "awakener-0057", "awakener-0011", "awakener-0009"],
+      },
+      {
+        id: "5",
+        awakenerIds: ["awakener-0027", "awakener-0024", "awakener-0010", "awakener-0049"],
+      },
+      {
+        id: "6",
+        awakenerIds: ["awakener-0033", "awakener-0023", "awakener-0048", "awakener-0016"],
+      },
+    ]);
+  });
+
   it("decodes valid codes while preserving source metadata and code", () => {
     const source = definition("valid", validCode);
 

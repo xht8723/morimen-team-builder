@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0176",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "恬美真相",
+      "sourceHash": "sha256:c01767074a1611a756b91ced28e211148726737c7aed4745aa8741c83a24a047",
+      "status": "reference"
+    },
+    "description": {
+      "value": "队伍唯一：装备者打出施加弱化的指令卡后，下一张装备指令卡产生的基础护盾提高 40%，无法叠加。",
+      "sourceHash": "sha256:081947a7e62d198d1bb6902302f8129b18752808fc99520c84cf5a6244a8e57b",
+      "status": "machine"
+    }
+  }
+}

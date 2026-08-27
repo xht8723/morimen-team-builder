@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0177",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "魂灵同调",
+      "sourceHash": "sha256:bd1ff9a38f85891becb782fabfc023dd4277cc09216fb309f258800e857e5061",
+      "status": "reference"
+    },
+    "description": {
+      "value": "队伍唯一：探索开始时，将 1 张「魂灵同调」加入牌库。「魂灵同调」（0 算力）：打出时获得 1 点算力。保留：此牌在手中时，每回合积攒固定生命回复（等同于装备者体魄的 6%）和 4 点固定狂气。装备者受到致命伤害时，此牌阻止其死亡，将积攒的生命与狂气全部释放给装备者，随后销毁。",
+      "sourceHash": "sha256:b9a763896a53bed7eafd40cfdedeb2d15c88cc371f41fc3a43234af08f3457fa",
+      "status": "machine"
+    }
+  }
+}

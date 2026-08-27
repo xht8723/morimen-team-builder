@@ -10,6 +10,8 @@
   "ownerAwakenerId": "awakener-0014",
   "derivedFromId": "talent.doresain.festering-grace",
   "rootSkillId": "talent.doresain.festering-grace",
+  "cardFamily": "command",
+  "cardTypes": ["derived"],
   "descriptionTemplate": "Deal [Damage:Arg1] {Pierce DMG} to all enemies.",
   "descriptionArgs": {
     "Arg1": {
@@ -38,7 +40,7 @@
       "ownerAwakenerId": "awakener-0014",
       "ownerAwakenerName": "Doresain",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] {Pierce DMG} to all enemies. After playing, subsequent {Evernight's Revel} played this turn enjoys an additional 100% {STR} bonus.",
+        "descriptionTemplate": "Deal [Damage:Arg1] {Pierce DMG} to all enemies. After playing, subsequent {derived:Evernight's Revel} played this turn enjoys an additional 100% {STR} bonus.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "fixed",

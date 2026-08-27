@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者造成伤害后，有 30% 的概率抽 1 张装备者的指令卡并使其算力消耗降低 1。该效果单个回合只生效 1 次。",
-      "sourceHash": "sha256:c68906953305c85fcf45ab431f76e4749d862b96a934426b9de5c631b9c3b3a8",
-      "status": "reference"
+      "value": "队伍唯一：装备者造成主动伤害后，有 30% 的概率抽 1 张装备者的指令卡并使其算力消耗降低 1。该效果每回合只生效 1 次。",
+      "sourceHash": "sha256:7c182ca46c918a28f09edb3f4ea3ce51b39ac799aea6ff70e9aaf0c199fa99c1",
+      "status": "machine"
     }
   }
 }

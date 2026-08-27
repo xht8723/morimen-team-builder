@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：银钥积攒上限提高100%。手牌上限 +2，无法和其他命轮提供的手牌上限叠加。装备者银钥充能提高 25%。装备者打出卡牌后，本回合装备者指令卡暴击率和暴击伤害、造成的护盾、狂气和力量提高 6%，至多叠加 5 层。",
-      "sourceHash": "sha256:4d70f5f6091c3852b0166370ac23f71dcd1dfc9c508762197ce346d76241e377",
+      "sourceHash": "sha256:5d434f61dcb5d2eae95460be2a05c2e6ccbc652778c2f4dba6c80e61da51e34d",
       "status": "reference"
     }
   }

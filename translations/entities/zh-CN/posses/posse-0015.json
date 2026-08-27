@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "对生命最高敌人造成 x 点中毒，获得 x 点护盾。若本回合触发过吞噬，不再获得护盾，触发该敌人一半的中毒。",
-      "sourceHash": "sha256:640fcdd3e54a8dba1d3b9a98b505ea4260b9b1b8233e3bf1691a4c6f609d0b6b",
+      "sourceHash": "sha256:7a2af4671a74ed80c6d5d4d2a91e4a69b3e52cbb2ab2192f64d4ce3191f1a7d1",
       "status": "reference"
     }
   }

@@ -9,7 +9,10 @@
   },
   "ownerAwakenerId": "awakener-0029",
   "slot": "Skill1",
-  "descriptionTemplate": "Deal [Damage:Arg1] DMG, trigger [Arg3]% of the target's {Poison}. If a Critical Hit occurs, the trigger ratio increases to [Arg4]%. This counts as a \"Strike\". For each stack of {Endure}, increase DMG by 2 and remove {Endure} after use.",
+  "cardFamily": "command",
+  "cardTypes": ["skill"],
+  "countsAs": ["strike"],
+  "descriptionTemplate": "Deal [Damage:Arg1] DMG, trigger [Arg3]% of the target's {Poison}. If a Critical Hit occurs, the trigger ratio increases to [Arg4]%. Counts as a \"Strike\". For each stack of {Endure}, increase DMG by 2 and remove {Endure} after use.",
   "descriptionArgs": {
     "Arg1": {
       "kind": "scaling",
@@ -38,6 +41,7 @@
     }
   ],
   "cost": "4",
+  "lore": "If it's the master's command, Lily can throw that big guy.\nIt doesn't fear pain.\nPain is just power; pain drives frenzy. Lily doesn't fear pain, and neither does it.\nSo, it will surely help the master eliminate enemies.",
   "upgrades": [
     {
       "id": "upgrade.enlighten.lily.viscous-devour.skill.lily.strike-to-protect",
@@ -48,7 +52,7 @@
       "ownerAwakenerId": "awakener-0029",
       "ownerAwakenerName": "Lily",
       "patch": {
-        "descriptionTemplate": "Deal [Damage:Arg1] DMG, trigger [Arg3]% of the target's {Poison}. If a Critical Hit occurs, the trigger rate increases to [Arg4]%. Treated as a Strike. For each stack of {Endure}, increase DMG by 2, and remove {Endure} after use. This card's Crit. Rate +20%.",
+        "descriptionTemplate": "Deal [Damage:Arg1] DMG, trigger [Arg3]% of the target's {Poison}. If a Critical Hit occurs, the trigger rate increases to [Arg4]%. Counts as a Strike. For each stack of {Endure}, increase DMG by 2, and remove {Endure} after use. This card's Crit. Rate +20%.",
         "descriptionArgs": {
           "Arg1": {
             "kind": "scaling",
