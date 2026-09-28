@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者造成的基础伤害提高 40%。装备者释放狂气爆发前抽 1 张装备者的指令卡，临时手牌上限 +1。若当前界域为「血肉」，装备者触发吞噬时临时暴击伤害提高 40%，每回合最多生效 1 次。",
-      "sourceHash": "sha256:003ea0a4787b6f54c38fbe1082cd27144d0e182e57e3378e7633dc8d3418c8ab",
+      "sourceHash": "sha256:d1f3c4338d3b719166a9bf3b674a9f65c3b5fa255c672d1c08e3ee34c944e3fd",
       "status": "reference"
     }
   }

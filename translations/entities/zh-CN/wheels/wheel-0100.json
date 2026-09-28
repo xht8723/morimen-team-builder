@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：战斗开始时抽 1 张装备者的指令卡，并有 100% 的几率使其算力消耗降低 1。每当触发死亡抵抗触发后在本次调查中概率减半，获得的死亡抵抗减半。，都会重复触发 1 次该效果。",
-      "sourceHash": "sha256:d7ec8d6036c3ed635b9a0428a2918ff645cde8acf4d513fdc1eb65b7d6cfa122",
+      "sourceHash": "sha256:e5b86136dd22b5fecba12bd24a5e2c05afc4d3db545b0aa5740cbe7db486f10a",
       "status": "reference"
     }
   }

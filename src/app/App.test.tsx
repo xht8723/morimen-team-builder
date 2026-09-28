@@ -598,7 +598,7 @@ describe("builder interface", () => {
     await user.click(within(screen.getByRole("main")).getByRole("button", { name: "Import" }));
     await user.type(
       screen.getByRole("textbox", { name: "Morimens share code" }),
-      "@@xivNuyTxhvRxXro6vBnw2@@",
+      "@@xhvNuyRxhvRxXro6vBnw2@@",
     );
     await user.click(screen.getByRole("button", { name: "Preview import" }));
 

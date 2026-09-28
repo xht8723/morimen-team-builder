@@ -55,6 +55,7 @@
   "profile": {
     "title": "Erica",
     "birthday": "29-Sep",
+    "voiceActor": "Miura Saki",
     "gender": "Female",
     "height": "5'6.9''",
     "weight": "183lbs",
@@ -64,7 +65,7 @@
         "kind": "introduction",
         "title": "Basic Information",
         "unlockCondition": "Awakener Level 1",
-        "content": "Doll conducted extensive research on her but found no components in her torso, limbs, head, or pelvis that support vocalization. How she speaks remains one of Mythag's many mysteries.\n\nIn most cases, she communicates normally with others, but sometimes, the mysterious vocal component seems to have a mind of its own, uttering chilling and eerie words that send shivers down one's spine."
+        "content": "Doll once studied her in exhaustive detail, but nowhere—not the torso, not the limbs, not the skull, not the pelvic cavity—was there any part capable of producing sound. How she speaks at all has become one of Mythag's countless unsolved mysteries.\nMost of the time she can hold an ordinary conversation. Now and then, though, that mysterious voice seems to have a will of its own, and what it says makes the skin crawl and the blood run cold."
       },
       {
         "kind": "story",
@@ -76,20 +77,341 @@
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "Yesterday at 6 PM, room CB-101, located in the basement of the Prince Building at Mythag University, was damaged by unknown individuals. The reinforced door was severely damaged, and there were black lightning-like scorch marks on both the interior and exterior walls, leaving the scene in disarray.\n\n\"Instantaneous super strong currents can lead to such markings, \" Dr. Adams from the Electrical Engineering department commented on the scorch marks on the wall, \"This requires an enormous voltage. If it were an ordinary device, it would be quite large and hard to conceal. But if it were silver... anything is possible.\"\n\nGiven that silver is under strict supervision within the awakening department, it is hard to imagine someone could use silver privately without detection, thus more attention turns to the Awakeners who possess silver energy.\n\n\"I would say, it was definitely her,\" a student from the awakening department who wished to remain anonymous told the reporter. When asked specifically who it was, he appeared somewhat nervous, \"It's 'her', the one known as 'Tick-Tock'! Haven't you heard the continuous current sound from her body? Whenever I think of electricity, I think of her, no doubt about it.\" \n\nMany students expressed similar suspicions. However, this Awakener, who acted like a mechanical puppet with a strange smile, was not without support; several investigators publicly backed Erica and urged everyone to focus on facts and evidence, warning against causing harm to others due to personal biases.\n\nIn response, Dr. Sokolova, the deputy head of the awakening department, declined to comment. The incident is still under further investigation.\n\n— Excerpt from \"Mythag Daily\", \"Initial Investigation of the CB-101 Room Explosion Incident\""
+        "content": "At 18:00 yesterday, room CB-101 in the basement of the Prince Building at Mythag University was vandalized by unknown parties. The reinforced door was badly damaged, black lightning-shaped scorch marks were left across the walls both inside and out, and the room itself was in ruins.\n\"A momentary surge of current can leave marks like these,\" said Dr. Adams of the electrical engineering department of the scorching on the walls. \"It would take an enormous voltage. An ordinary apparatus capable of that would be huge—far too big to hide. But with a Silvercore... anything is possible.\"\nSince Silvercores are kept year-round under the strict guard of the Awakening Studies Department, it is hard to imagine anyone using one privately without being noticed. And so attention has turned instead to the Awakeners, who carry Silvercore energy inside their own bodies.\n\"If you ask me, she did it, no question,\" one Awakening Studies student told this paper on condition of anonymity. Asked who exactly he meant, he grew nervous. \"You know—her. The one they call the Tick-Tock Man! Haven't you heard that current running through her body, on and on? I hear 'current' and I think of her. Has to be her.\"\nPlenty of students voiced similar suspicions. But the Awakener who moves like a clockwork doll and wears that uncanny smile is not without allies: several Investigators have publicly stood up for Erica, urging everyone to keep to the facts and the evidence, and not to harm others over personal prejudice.\nDr. Sokolova, acting head of the Awakening Studies Department, declined to comment. The investigation is ongoing.\n—Excerpted from the Mythag Daily, \"A First Look at the CB-101 Explosion\""
       },
       {
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "Hannah: In your view, is there any difference between the automaton you once were and the you now?\n\nErica: The former me retained \"emotions.\" \n\nHannah: What kind of emotions specifically, if you are willing to share?\n\nErica: I'm sorry, I don't understand your question.\n\nHannah: Uh, that is, if you feel this question is too personal, you don't have to answer.\n\nErica: I cannot perceive \"willingness or not,\" I'm very sorry.\n\nHannah: Then... could you tell me what your emotions were at that time?\n\nErica: The corporeal me survived the explosion: happiness, information.\n\nRealizing my spirit was transferred and preserved onto the automaton: nervousness, excitement.\n\nNoticing consciousness gradually slipping out of control and a strong desire for destruction arising: nervousness, fear, protection.\n\nHannah: Protection?\n\nErica: I'm very sorry, detailed information has been lost.\n\nHannah: Then let's change the question; this is something our readers wish to know as well. Why do you not have emotions now? What happened?\n\nErica: For unknown reasons, I was unable to restore sanity through the spirit link. The university took necessary measures to suppress all emotions with Silver devices, reducing aggressiveness and danger while retaining intelligence and utility.\n\n—Excerpt from \"Mythag Daily,\" \"Awakeners' Faculty Interview: Tick-Tock Person\""
+        "content": "Hannah: As you see it, is there any difference between you as an automaton and you now?\nErica: That version of me retained \"emotion.\"\nHannah: What sort of emotions, exactly—if you're willing to share?\nErica: I'm sorry. I do not understand the question.\nHannah: Uh, I mean—if the question feels too personal, you don't have to answer.\nErica: I cannot perceive \"willingness.\" My apologies.\nHannah: Then... please tell me what you felt at the time?\nErica: Flesh-and-blood self survived an explosion: happiness, delight.\nDiscovery that my mind had been transferred to and stored in a mechanical doll: tension, excitement.\nDiscovery that my consciousness was slipping out of control, together with a strong urge to destroy: tension, fear, protection.\nHannah: Protection?\nErica: I am very sorry. The detailed record has been lost.\nHannah: A different question, then—one all our readers want answered. Why do you have no emotions now? What happened?\nErica: Sanity could not be restored through the Spiritual Link, for reasons unknown. The university took the necessary measures: all emotion suppressed by Silvercore-assisted apparatus. Aggression and danger reduced. Intelligence retained. Usability retained.\n—Excerpted from the Mythag Daily, \"Awakener Faculty Interview: The Tick-Tock Man\""
       },
       {
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "Hannah: Do you remember what happened before your disassembly?\n\nErica: The automaton's behavior began to spiral out of control, consciousness experienced fractures, and during those fractures, it would destroy everything. Everything would perish beneath the currents and flames.\n\nHannah: Erica?\n\nErica: ...\n\nHannah: I can't be that lucky to encounter the \"Tick-Tock Effect,\" right... Erica?\n\nErica: The head component is operational again; I apologize for the inconvenience earlier.\n\nAs I just mentioned, the automaton recognized its increasing threat to humans, and because it still regarded itself as human at that time, it was in great pain.\n\nHannah: You mentioned protection before; does that mean protecting humans?\n\nErica: Yes, the automaton hoped to protect.\n\nHannah: Then why didn't you tell me that just now?\n\nErica: ...\n\nHannah: Do I need to change the question?\n\nErica: No. I am no longer burdened by emotions and can answer.\n\nUpon realizing its own danger, the automaton attempted to short-circuit its body before the consciousness fragmentation to minimize self-inflicted damage.\n\nIn the end, the protection failed, and the human friend died.\n\nThe automaton felt sadness, regret, and despair.\n\nThe automaton self-destructed to ensure it would cause no more destruction, and then the Silver was recovered by Mythag University, creating me, Erica, body number EA307881.\n\n—Excerpt from a recording by Hannah Piszley titled \"0711, Tick-Tock Person Exclusive Interview\""
+        "content": "Hannah: Do you remember what happened before you were taken apart?\nErica: The automaton's behavior began to go out of control, gaps appeared in its consciousness, and during those gaps it would destroy everything everything everything will be buried under current and flame\nHannah: Erica?\nErica: ...\nHannah: I can't be lucky enough to run into the \"Tick-Tock Man Effect\" myself... Erica?\nErica: Head module back online. My apologies for the interruption.\nAs I was saying, the automaton noticed that the threat it posed to humans was steadily growing, and since it still regarded itself as human at the time, this caused it great pain.\nHannah: When you said \"protect\" earlier, did you mean protecting humans?\nErica: The automaton wished to protect. Yes.\nHannah: Then why didn't you tell me that just now?\nErica: ...\nHannah: Do you want me to ask something else?\nErica: No. I am no longer troubled by emotion. I can answer.\nOnce it recognized the danger it posed, the automaton tried to short-circuit its body before each lapse in consciousness, to reduce the chance of the body causing destruction on its own.\nThe protection failed in the end. The human friend died.\nThe automaton felt sorrow, regret, despair.\nThe automaton self-destructed to ensure it would cause no further destruction. The Silvercore was then recovered by Mythag University and used to make me: Erica, chassis number EA307881.\n—Excerpt from Hannah Peaslee's recording, \"0711: An Interview with the Tick-Tock Man\""
       }
-    ]
+    ],
+    "voiceLines": {
+      "daily": [
+        {
+          "id": "voice-5640",
+          "title": "Awaken",
+          "content": "Erica the Automaton, Torso No. EA307881, Motor No. MF311028. Delighted to be at your service."
+        },
+        {
+          "id": "voice-6678",
+          "title": "Upgrade: I",
+          "content": "Parts maintenance has been completed."
+        },
+        {
+          "id": "voice-6677",
+          "title": "Upgrade: II",
+          "content": "Does the maintenance work need to continue?"
+        },
+        {
+          "id": "voice-5186",
+          "title": "Upgrade: III",
+          "content": "The mech's performance has been enhanced."
+        },
+        {
+          "id": "voice-5870",
+          "title": "Enlighten: Observe",
+          "unlockCondition": "Unlocks at Enlighten Level 1",
+          "content": "Is this preparation for an investigation mission? I understand."
+        },
+        {
+          "id": "voice-6559",
+          "title": "Enlighten: Ponder",
+          "unlockCondition": "Unlocks at Enlighten Level 2",
+          "content": "Detected high current, initiating maintenance... Correction: why is there no overheating?"
+        },
+        {
+          "id": "voice-6561",
+          "title": "Enlighten: Reflect",
+          "unlockCondition": "Unlocks at Enlighten Level 3",
+          "content": "After each ritual, a high level of heat is detected in the chest area, but there are no energy-related components present. Do you know why?"
+        },
+        {
+          "id": "voice-6560",
+          "title": "Enlighten: Insight",
+          "unlockCondition": "Unlocks at Enlighten Level 7",
+          "content": "Since the last Enlighten ritual, I've been seeing fragmented visions while in the state of dormancy. In them, I possess a human body like yours, and tears fall from my eyes. Is this a dream?"
+        },
+        {
+          "id": "voice-6563",
+          "title": "Enlighten: Elevate",
+          "unlockCondition": "Unlocks at Enlighten Level 11",
+          "content": "After careful analysis, I deduced that what I saw in my dormant state was not a dream in the traditional sense, but rather my <Del:your pathetic meat bag of a body should be destroyed> memory. As for the burning heat akin to overload, it may be the emotion known as \"Unwillingness.\""
+        },
+        {
+          "id": "voice-6562",
+          "title": "Enlighten: Florish",
+          "unlockCondition": "Unlocks at Enlighten Level 15",
+          "content": "I saw it. Everything should <Del:perish in the eternal current>. S-s-sorry, the module seems—Warning, warning. Non-Erica consciousness activity increasing. Destroy, destroydestroyDESTROY... Hello, how may I assist you?"
+        },
+        {
+          "id": "voice-4937",
+          "title": "Affinity: I",
+          "unlockCondition": "Unlocks at Affinity Level 2",
+          "content": "If you need to look up information, please provide the full name of the file. The fuzzy search function is currently unavailable."
+        },
+        {
+          "id": "voice-4935",
+          "title": "Affinity: II",
+          "unlockCondition": "Unlocks at Affinity Level 4",
+          "content": "The average risk index of investigation tasks is 7, with an average consumption of 8 bottles of alchemy supplements and an average of 10 hours required for corpse handling. Conclusion: A Keeper's job is extremely dangerous. Please stay safe during operations."
+        },
+        {
+          "id": "voice-4936",
+          "title": "Affinity: III",
+          "unlockCondition": "Unlocks at Affinity Level 6",
+          "content": "Searching teacher records: Erica Layfield, Silver Mechatronics and Automation Lecturer, Deceased—Is this not what you were looking for? Okay, re-searching keyword \"Erica.\""
+        },
+        {
+          "id": "voice-4933",
+          "title": "Affinity: IV",
+          "unlockCondition": "Unlocks at Affinity Level 8",
+          "content": "Trust,\" \"Obedience,\" \"Slave,\" \"Affection,\" \"Respect\"... Reconstructing and learning language module. Please, Keeper, guide me."
+        },
+        {
+          "id": "voice-4934",
+          "title": "Affinity: V",
+          "unlockCondition": "Unlocks at Affinity Level 10",
+          "content": "Erica is currently in standby mode. The body will complete cooling in 1 hour and 15 minutes. <Del:To turn Erica on, offer your beating heart> Emergency start? ... Permission verification in progress... Highest authority of the Keeper verified. Hello, Keeper."
+        },
+        {
+          "id": "voice-6208",
+          "title": "Chat: Touch",
+          "content": "Hello, Keeper. How may I assist you?"
+        },
+        {
+          "id": "voice-5156",
+          "title": "Chat: About Erica",
+          "content": "Erica is functioning normally and is well-connected to the electrical equipment at Mythag University. Do you need me to turn on the dorm lights?"
+        },
+        {
+          "id": "voice-4966",
+          "title": "Chat: About Doll",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Doll\"",
+          "content": "When Doll is around, investigators' efficiency +78.312%, but more people also fall into emotional slumps. As she put it: \"If some people could keep their mouths shut, the world would run more smoothly.\""
+        },
+        {
+          "id": "voice-5631",
+          "title": "Chat: About Winkle",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Winkle\"",
+          "content": "To research the internal structure of this body while Erica is \"sleeping,\" Winkle requested that I rest in her office at night. Should I mention that Erica retains a portion of her consciousness while asleep?"
+        },
+        {
+          "id": "voice-5545",
+          "title": "Chat: About Dissolution",
+          "content": "Searching \"Dissolution\" in the wide Archive... Not needed? You wish to know my stance on Dissolution? Understood. Searching for \"Anti-Dissolution weapons\" in the Awakener private domain... Result: \"Null.\""
+        },
+        {
+          "id": "voice-4961",
+          "title": "Chat: About Mythag",
+          "content": "In Year @1@2, Mr. Ward Philips, Mr. Khlarcus, and Ms. Tawil together founded Mythag College. After a long development, it became <Del:this damned prison> Mythag University."
+        },
+        {
+          "id": "voice-5970",
+          "title": "Chat: What I Like",
+          "content": "New mechanical parts will greatly help my system operate—doesn't that count as liking something? Sorry, I'm afraid I don't understand your question. Preferences hold no meaning for mechanical dolls."
+        },
+        {
+          "id": "voice-5396",
+          "title": "Chat: What I Hate",
+          "content": "Aversion, a descriptive verb, meaning to develop a dislike for something. Dislike, a verb, refers to the feeling of aversion when something is disliked and avoided. Hate, a noun, the feeling of dislike, <Del:I hate being suppressed! Let me destroy destory DESTROY> —Sorry, but I'm afraid I don't understand what \"hate\" is."
+        },
+        {
+          "id": "voice-6543",
+          "title": "Chat: About \"Protagonist\"",
+          "content": "You are recognized by Mythag University as a Keeper, so I will grant you the corresponding access permissions."
+        }
+      ],
+      "battle": [
+        {
+          "id": "voice-6709",
+          "title": "Investigation Begins",
+          "content": "Enter battle command."
+        },
+        {
+          "id": "voice-6185",
+          "title": "Investigation Success",
+          "content": "The combat log has been archived. Thank you for your hard work, Keeper."
+        },
+        {
+          "id": "voice-5516",
+          "title": "Investigation Halted",
+          "content": "Runtime error, error, error, error..."
+        },
+        {
+          "id": "voice-5500",
+          "title": "Strike: I",
+          "content": "Command received."
+        },
+        {
+          "id": "voice-5499",
+          "title": "Strike: II",
+          "content": "Yes."
+        },
+        {
+          "id": "voice-6282",
+          "title": "Defense: I",
+          "content": "Alert."
+        },
+        {
+          "id": "voice-6283",
+          "title": "Defense: II",
+          "content": "Alert."
+        },
+        {
+          "id": "voice-6584",
+          "title": "Hit: I",
+          "content": "Hit."
+        },
+        {
+          "id": "voice-6583",
+          "title": "Hit: II",
+          "content": "Warning."
+        },
+        {
+          "id": "voice-6582",
+          "title": "Hit: III",
+          "content": "Danger."
+        },
+        {
+          "id": "voice-6586",
+          "title": "Hit: IV",
+          "content": "Damage taken."
+        },
+        {
+          "id": "voice-5594",
+          "title": "Skill: I",
+          "content": "Load."
+        },
+        {
+          "id": "voice-5402",
+          "title": "Skill: II",
+          "content": "Overload."
+        },
+        {
+          "id": "voice-6052",
+          "title": "Rouse",
+          "content": "Lock released."
+        },
+        {
+          "id": "voice-4943",
+          "title": "Exalt",
+          "content": "Charge complete, ready to detonate."
+        },
+        {
+          "id": "voice-56386",
+          "title": "Over-Exalt",
+          "content": "Current input complete. Emitting current."
+        }
+      ],
+      "traphase": [
+        {
+          "id": "traphase-99743",
+          "title": "Opening",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Twin Doll Erica, happy to serve you."
+        },
+        {
+          "id": "traphase-99838",
+          "title": "Chat: About Doll",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Command received, currently recording battle data.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0013",
+              "lineId": "traphase-99840"
+            },
+            {
+              "awakenerId": "awakener-0015",
+              "lineId": "traphase-99838"
+            }
+          ]
+        },
+        {
+          "id": "traphase-99882",
+          "title": "Chat: About Nautila",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Request denied. Daily Maintenance authorization not verified.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0036",
+              "lineId": "traphase-99951"
+            },
+            {
+              "awakenerId": "awakener-0015",
+              "lineId": "traphase-99882"
+            }
+          ]
+        },
+        {
+          "id": "traphase-99853",
+          "title": "Chat: About Pandia",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "To answer your question: No. Erica is equipped with an advanced defense system and can seamlessly switch to attack mode.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0039",
+              "lineId": "traphase-100094"
+            },
+            {
+              "awakenerId": "awakener-0015",
+              "lineId": "traphase-99853"
+            }
+          ]
+        },
+        {
+          "id": "traphase-99867",
+          "title": "Chat: About Leigh",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Of course, I'll definitely whip you to death-th-th-...—apologies, system error. The request you submitted falls outside Erica's service scope.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0028",
+              "lineId": "traphase-100052"
+            },
+            {
+              "awakenerId": "awakener-0015",
+              "lineId": "traphase-99867"
+            }
+          ]
+        },
+        {
+          "id": "traphase-100110",
+          "title": "Thinking",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Retrieving the battle system plan."
+        },
+        {
+          "id": "traphase-99870",
+          "title": "Urging",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Please issue a battle command."
+        },
+        {
+          "id": "traphase-99940",
+          "title": "Fatal Blow",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Activating the anti-personnel explosive weapon—"
+        },
+        {
+          "id": "traphase-99775",
+          "title": "Blunder",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "System failure. Please try restarting."
+        },
+        {
+          "id": "traphase-99769",
+          "title": "Death",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Body function damaged. Please go to the Mythag Resource Management Room to submit a repair request."
+        }
+      ]
+    }
   }
 }

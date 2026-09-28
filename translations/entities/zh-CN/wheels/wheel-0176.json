@@ -9,8 +9,8 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者打出施加弱化的指令卡后，下一张装备指令卡产生的基础护盾提高 40%，无法叠加。",
-      "sourceHash": "sha256:081947a7e62d198d1bb6902302f8129b18752808fc99520c84cf5a6244a8e57b",
+      "value": "队伍唯一：装备者打出施加弱化的指令卡后，下一张装备指令卡产生的基础护盾增加 40，无法叠加。",
+      "sourceHash": "sha256:3192ae40780ff8577886a686889390d0d0d040db58bfc0946e98992b9fd3f958",
       "status": "machine"
     }
   }

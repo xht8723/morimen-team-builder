@@ -1019,6 +1019,23 @@
         ]
       }
     },
+    "asset-awakener-0061-icon": {
+      "id": "asset-awakener-0061-icon",
+      "slot": "icon",
+      "kind": "awakener",
+      "ownerId": "awakener-0061",
+      "assetId": "ogier-oathbound",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/awk-cards/ogier-oathbound.webp",
+        "candidates": [
+          "src/assets/awk-cards/ogier-oathbound.webp",
+          "src/assets/awk-cards/ogier-oathbound.png",
+          "src/assets/awk-portraits/ogier-oathbound.webp",
+          "src/assets/awk-portraits/ogier-oathbound.png"
+        ]
+      }
+    },
     "asset-wheel-0001-icon": {
       "id": "asset-wheel-0001-icon",
       "slot": "icon",
@@ -2733,6 +2750,42 @@
         "status": "available",
         "path": "src/assets/wheels/Weapon_Full_JP10.webp",
         "candidates": ["src/assets/wheels/Weapon_Full_JP10.webp", "src/assets/wheels/Weapon_Full_JP10.png"]
+      }
+    },
+    "asset-wheel-0178-icon": {
+      "id": "asset-wheel-0178-icon",
+      "slot": "icon",
+      "kind": "wheel",
+      "ownerId": "wheel-0178",
+      "assetId": "Weapon_Full_C03EX",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/wheels/Weapon_Full_C03EX.webp",
+        "candidates": ["src/assets/wheels/Weapon_Full_C03EX.webp", "src/assets/wheels/Weapon_Full_C03EX.png"]
+      }
+    },
+    "asset-wheel-0179-icon": {
+      "id": "asset-wheel-0179-icon",
+      "slot": "icon",
+      "kind": "wheel",
+      "ownerId": "wheel-0179",
+      "assetId": "Weapon_Full_SR51",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/wheels/Weapon_Full_SR51.webp",
+        "candidates": ["src/assets/wheels/Weapon_Full_SR51.webp", "src/assets/wheels/Weapon_Full_SR51.png"]
+      }
+    },
+    "asset-wheel-0180-icon": {
+      "id": "asset-wheel-0180-icon",
+      "slot": "icon",
+      "kind": "wheel",
+      "ownerId": "wheel-0180",
+      "assetId": "Weapon_Full_JP11",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/wheels/Weapon_Full_JP11.webp",
+        "candidates": ["src/assets/wheels/Weapon_Full_JP11.webp", "src/assets/wheels/Weapon_Full_JP11.png"]
       }
     },
     "asset-relic-0001-icon": {
@@ -7784,6 +7837,1062 @@
         ]
       }
     },
+    "asset-relic-0317-icon": {
+      "id": "asset-relic-0317-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0317",
+      "assetId": "Icon_Creation_010",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_010.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_010.webp",
+          "src/assets/relics/Icon_Creation_010.png",
+          "src/assets/relics/portraits/Icon_Creation_010.webp",
+          "src/assets/relics/portraits/Icon_Creation_010.png"
+        ]
+      }
+    },
+    "asset-relic-0318-icon": {
+      "id": "asset-relic-0318-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0318",
+      "assetId": "Icon_Creation_133",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_133.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_133.webp",
+          "src/assets/relics/Icon_Creation_133.png",
+          "src/assets/relics/portraits/Icon_Creation_133.webp",
+          "src/assets/relics/portraits/Icon_Creation_133.png"
+        ]
+      }
+    },
+    "asset-relic-0319-icon": {
+      "id": "asset-relic-0319-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0319",
+      "assetId": "Icon_Creation_156",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_156.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_156.webp",
+          "src/assets/relics/Icon_Creation_156.png",
+          "src/assets/relics/portraits/Icon_Creation_156.webp",
+          "src/assets/relics/portraits/Icon_Creation_156.png"
+        ]
+      }
+    },
+    "asset-relic-0320-icon": {
+      "id": "asset-relic-0320-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0320",
+      "assetId": "Icon_Creation_141",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_141.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_141.webp",
+          "src/assets/relics/Icon_Creation_141.png",
+          "src/assets/relics/portraits/Icon_Creation_141.webp",
+          "src/assets/relics/portraits/Icon_Creation_141.png"
+        ]
+      }
+    },
+    "asset-relic-0321-icon": {
+      "id": "asset-relic-0321-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0321",
+      "assetId": "Icon_Creation_010",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_010.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_010.webp",
+          "src/assets/relics/Icon_Creation_010.png",
+          "src/assets/relics/portraits/Icon_Creation_010.webp",
+          "src/assets/relics/portraits/Icon_Creation_010.png"
+        ]
+      }
+    },
+    "asset-relic-0322-icon": {
+      "id": "asset-relic-0322-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0322",
+      "assetId": "Icon_Creation_155",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_155.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_155.webp",
+          "src/assets/relics/Icon_Creation_155.png",
+          "src/assets/relics/portraits/Icon_Creation_155.webp",
+          "src/assets/relics/portraits/Icon_Creation_155.png"
+        ]
+      }
+    },
+    "asset-relic-0323-icon": {
+      "id": "asset-relic-0323-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0323",
+      "assetId": "Icon_Creation_150",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_150.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_150.webp",
+          "src/assets/relics/Icon_Creation_150.png",
+          "src/assets/relics/portraits/Icon_Creation_150.webp",
+          "src/assets/relics/portraits/Icon_Creation_150.png"
+        ]
+      }
+    },
+    "asset-relic-0324-icon": {
+      "id": "asset-relic-0324-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0324",
+      "assetId": "Icon_Creation_169",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_169.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_169.webp",
+          "src/assets/relics/Icon_Creation_169.png",
+          "src/assets/relics/portraits/Icon_Creation_169.webp",
+          "src/assets/relics/portraits/Icon_Creation_169.png"
+        ]
+      }
+    },
+    "asset-relic-0325-icon": {
+      "id": "asset-relic-0325-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0325",
+      "assetId": "Icon_Creation_166",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_166.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_166.webp",
+          "src/assets/relics/Icon_Creation_166.png",
+          "src/assets/relics/portraits/Icon_Creation_166.webp",
+          "src/assets/relics/portraits/Icon_Creation_166.png"
+        ]
+      }
+    },
+    "asset-relic-0326-icon": {
+      "id": "asset-relic-0326-icon",
+      "slot": "icon",
+      "kind": "relic",
+      "ownerId": "relic-0326",
+      "assetId": "Icon_Creation_Unique_C03EX",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/relics/Icon_Creation_Unique_C03EX.webp",
+        "candidates": [
+          "src/assets/relics/Icon_Creation_Unique_C03EX.webp",
+          "src/assets/relics/Icon_Creation_Unique_C03EX.png",
+          "src/assets/relics/portraits/Icon_Creation_Unique_C03EX.webp",
+          "src/assets/relics/portraits/Icon_Creation_Unique_C03EX.png"
+        ]
+      }
+    },
+    "asset-orison-0001-icon": {
+      "id": "asset-orison-0001-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0001",
+      "assetId": "UI_Rune_3_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_3_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_3_Big.webp", "src/assets/icons/UI_Rune_3_Big.png"]
+      }
+    },
+    "asset-orison-variant-0001-icon": {
+      "id": "asset-orison-variant-0001-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0001",
+      "variantId": "orison-variant-0001",
+      "assetId": "UI_Rune_3_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_3_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_3_Big.webp", "src/assets/icons/UI_Rune_3_Big.png"]
+      }
+    },
+    "asset-orison-variant-0002-icon": {
+      "id": "asset-orison-variant-0002-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0001",
+      "variantId": "orison-variant-0002",
+      "assetId": "UI_Rune_3_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_3_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_3_Big_High.webp", "src/assets/icons/UI_Rune_3_Big_High.png"]
+      }
+    },
+    "asset-orison-0002-icon": {
+      "id": "asset-orison-0002-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0002",
+      "assetId": "UI_Rune_4_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_4_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_4_Big.webp", "src/assets/icons/UI_Rune_4_Big.png"]
+      }
+    },
+    "asset-orison-variant-0003-icon": {
+      "id": "asset-orison-variant-0003-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0002",
+      "variantId": "orison-variant-0003",
+      "assetId": "UI_Rune_4_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_4_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_4_Big.webp", "src/assets/icons/UI_Rune_4_Big.png"]
+      }
+    },
+    "asset-orison-variant-0004-icon": {
+      "id": "asset-orison-variant-0004-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0002",
+      "variantId": "orison-variant-0004",
+      "assetId": "UI_Rune_4_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_4_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_4_Big_High.webp", "src/assets/icons/UI_Rune_4_Big_High.png"]
+      }
+    },
+    "asset-orison-0003-icon": {
+      "id": "asset-orison-0003-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0003",
+      "assetId": "UI_Rune_5_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_5_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_5_Big.webp", "src/assets/icons/UI_Rune_5_Big.png"]
+      }
+    },
+    "asset-orison-variant-0005-icon": {
+      "id": "asset-orison-variant-0005-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0003",
+      "variantId": "orison-variant-0005",
+      "assetId": "UI_Rune_5_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_5_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_5_Big.webp", "src/assets/icons/UI_Rune_5_Big.png"]
+      }
+    },
+    "asset-orison-variant-0006-icon": {
+      "id": "asset-orison-variant-0006-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0003",
+      "variantId": "orison-variant-0006",
+      "assetId": "UI_Rune_5_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_5_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_5_Big_High.webp", "src/assets/icons/UI_Rune_5_Big_High.png"]
+      }
+    },
+    "asset-orison-0004-icon": {
+      "id": "asset-orison-0004-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0004",
+      "assetId": "UI_Rune_1_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_1_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_1_Big.webp", "src/assets/icons/UI_Rune_1_Big.png"]
+      }
+    },
+    "asset-orison-variant-0007-icon": {
+      "id": "asset-orison-variant-0007-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0004",
+      "variantId": "orison-variant-0007",
+      "assetId": "UI_Rune_1_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_1_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_1_Big.webp", "src/assets/icons/UI_Rune_1_Big.png"]
+      }
+    },
+    "asset-orison-variant-0008-icon": {
+      "id": "asset-orison-variant-0008-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0004",
+      "variantId": "orison-variant-0008",
+      "assetId": "UI_Rune_1_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_1_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_1_Big_High.webp", "src/assets/icons/UI_Rune_1_Big_High.png"]
+      }
+    },
+    "asset-orison-0005-icon": {
+      "id": "asset-orison-0005-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0005",
+      "assetId": "UI_Rune_2_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_2_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_2_Big.webp", "src/assets/icons/UI_Rune_2_Big.png"]
+      }
+    },
+    "asset-orison-variant-0009-icon": {
+      "id": "asset-orison-variant-0009-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0005",
+      "variantId": "orison-variant-0009",
+      "assetId": "UI_Rune_2_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_2_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_2_Big.webp", "src/assets/icons/UI_Rune_2_Big.png"]
+      }
+    },
+    "asset-orison-variant-0010-icon": {
+      "id": "asset-orison-variant-0010-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0005",
+      "variantId": "orison-variant-0010",
+      "assetId": "UI_Rune_2_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_2_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_2_Big_High.webp", "src/assets/icons/UI_Rune_2_Big_High.png"]
+      }
+    },
+    "asset-orison-0006-icon": {
+      "id": "asset-orison-0006-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0006",
+      "assetId": "UI_Rune_6_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_6_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_6_Big.webp", "src/assets/icons/UI_Rune_6_Big.png"]
+      }
+    },
+    "asset-orison-variant-0011-icon": {
+      "id": "asset-orison-variant-0011-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0006",
+      "variantId": "orison-variant-0011",
+      "assetId": "UI_Rune_6_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_6_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_6_Big.webp", "src/assets/icons/UI_Rune_6_Big.png"]
+      }
+    },
+    "asset-orison-variant-0012-icon": {
+      "id": "asset-orison-variant-0012-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0006",
+      "variantId": "orison-variant-0012",
+      "assetId": "UI_Rune_6_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_6_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_6_Big_High.webp", "src/assets/icons/UI_Rune_6_Big_High.png"]
+      }
+    },
+    "asset-orison-0007-icon": {
+      "id": "asset-orison-0007-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0007",
+      "assetId": "UI_Rune_7_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_7_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_7_Big.webp", "src/assets/icons/UI_Rune_7_Big.png"]
+      }
+    },
+    "asset-orison-variant-0013-icon": {
+      "id": "asset-orison-variant-0013-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0007",
+      "variantId": "orison-variant-0013",
+      "assetId": "UI_Rune_7_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_7_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_7_Big.webp", "src/assets/icons/UI_Rune_7_Big.png"]
+      }
+    },
+    "asset-orison-variant-0014-icon": {
+      "id": "asset-orison-variant-0014-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0007",
+      "variantId": "orison-variant-0014",
+      "assetId": "UI_Rune_7_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_7_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_7_Big_High.webp", "src/assets/icons/UI_Rune_7_Big_High.png"]
+      }
+    },
+    "asset-orison-0008-icon": {
+      "id": "asset-orison-0008-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0008",
+      "assetId": "UI_Rune_8_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_8_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_8_Big.webp", "src/assets/icons/UI_Rune_8_Big.png"]
+      }
+    },
+    "asset-orison-variant-0015-icon": {
+      "id": "asset-orison-variant-0015-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0008",
+      "variantId": "orison-variant-0015",
+      "assetId": "UI_Rune_8_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_8_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_8_Big.webp", "src/assets/icons/UI_Rune_8_Big.png"]
+      }
+    },
+    "asset-orison-variant-0016-icon": {
+      "id": "asset-orison-variant-0016-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0008",
+      "variantId": "orison-variant-0016",
+      "assetId": "UI_Rune_8_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_8_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_8_Big_High.webp", "src/assets/icons/UI_Rune_8_Big_High.png"]
+      }
+    },
+    "asset-orison-0009-icon": {
+      "id": "asset-orison-0009-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0009",
+      "assetId": "UI_Rune_9_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_9_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_9_Big.webp", "src/assets/icons/UI_Rune_9_Big.png"]
+      }
+    },
+    "asset-orison-variant-0017-icon": {
+      "id": "asset-orison-variant-0017-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0009",
+      "variantId": "orison-variant-0017",
+      "assetId": "UI_Rune_9_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_9_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_9_Big.webp", "src/assets/icons/UI_Rune_9_Big.png"]
+      }
+    },
+    "asset-orison-variant-0018-icon": {
+      "id": "asset-orison-variant-0018-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0009",
+      "variantId": "orison-variant-0018",
+      "assetId": "UI_Rune_9_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_9_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_9_Big_High.webp", "src/assets/icons/UI_Rune_9_Big_High.png"]
+      }
+    },
+    "asset-orison-0010-icon": {
+      "id": "asset-orison-0010-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0010",
+      "assetId": "UI_Rune_10_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_10_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_10_Big.webp", "src/assets/icons/UI_Rune_10_Big.png"]
+      }
+    },
+    "asset-orison-variant-0019-icon": {
+      "id": "asset-orison-variant-0019-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0010",
+      "variantId": "orison-variant-0019",
+      "assetId": "UI_Rune_10_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_10_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_10_Big.webp", "src/assets/icons/UI_Rune_10_Big.png"]
+      }
+    },
+    "asset-orison-variant-0020-icon": {
+      "id": "asset-orison-variant-0020-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0010",
+      "variantId": "orison-variant-0020",
+      "assetId": "UI_Rune_10_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_10_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_10_Big_High.webp", "src/assets/icons/UI_Rune_10_Big_High.png"]
+      }
+    },
+    "asset-orison-0011-icon": {
+      "id": "asset-orison-0011-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0011",
+      "assetId": "UI_Rune_11_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_11_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_11_Big.webp", "src/assets/icons/UI_Rune_11_Big.png"]
+      }
+    },
+    "asset-orison-variant-0021-icon": {
+      "id": "asset-orison-variant-0021-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0011",
+      "variantId": "orison-variant-0021",
+      "assetId": "UI_Rune_11_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_11_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_11_Big.webp", "src/assets/icons/UI_Rune_11_Big.png"]
+      }
+    },
+    "asset-orison-variant-0022-icon": {
+      "id": "asset-orison-variant-0022-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0011",
+      "variantId": "orison-variant-0022",
+      "assetId": "UI_Rune_11_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_11_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_11_Big_High.webp", "src/assets/icons/UI_Rune_11_Big_High.png"]
+      }
+    },
+    "asset-orison-0012-icon": {
+      "id": "asset-orison-0012-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0012",
+      "assetId": "UI_Rune_12_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_12_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_12_Big.webp", "src/assets/icons/UI_Rune_12_Big.png"]
+      }
+    },
+    "asset-orison-variant-0023-icon": {
+      "id": "asset-orison-variant-0023-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0012",
+      "variantId": "orison-variant-0023",
+      "assetId": "UI_Rune_12_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_12_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_12_Big.webp", "src/assets/icons/UI_Rune_12_Big.png"]
+      }
+    },
+    "asset-orison-variant-0024-icon": {
+      "id": "asset-orison-variant-0024-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0012",
+      "variantId": "orison-variant-0024",
+      "assetId": "UI_Rune_12_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_12_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_12_Big_High.webp", "src/assets/icons/UI_Rune_12_Big_High.png"]
+      }
+    },
+    "asset-orison-0013-icon": {
+      "id": "asset-orison-0013-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0013",
+      "assetId": "UI_Rune_13_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_13_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_13_Big.webp", "src/assets/icons/UI_Rune_13_Big.png"]
+      }
+    },
+    "asset-orison-variant-0025-icon": {
+      "id": "asset-orison-variant-0025-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0013",
+      "variantId": "orison-variant-0025",
+      "assetId": "UI_Rune_13_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_13_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_13_Big.webp", "src/assets/icons/UI_Rune_13_Big.png"]
+      }
+    },
+    "asset-orison-variant-0026-icon": {
+      "id": "asset-orison-variant-0026-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0013",
+      "variantId": "orison-variant-0026",
+      "assetId": "UI_Rune_13_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_13_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_13_Big_High.webp", "src/assets/icons/UI_Rune_13_Big_High.png"]
+      }
+    },
+    "asset-orison-0014-icon": {
+      "id": "asset-orison-0014-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0014",
+      "assetId": "UI_Rune_14_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_14_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_14_Big.webp", "src/assets/icons/UI_Rune_14_Big.png"]
+      }
+    },
+    "asset-orison-variant-0027-icon": {
+      "id": "asset-orison-variant-0027-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0014",
+      "variantId": "orison-variant-0027",
+      "assetId": "UI_Rune_14_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_14_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_14_Big.webp", "src/assets/icons/UI_Rune_14_Big.png"]
+      }
+    },
+    "asset-orison-variant-0028-icon": {
+      "id": "asset-orison-variant-0028-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0014",
+      "variantId": "orison-variant-0028",
+      "assetId": "UI_Rune_14_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_14_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_14_Big_High.webp", "src/assets/icons/UI_Rune_14_Big_High.png"]
+      }
+    },
+    "asset-orison-0015-icon": {
+      "id": "asset-orison-0015-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0015",
+      "assetId": "UI_Rune_15_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_15_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_15_Big.webp", "src/assets/icons/UI_Rune_15_Big.png"]
+      }
+    },
+    "asset-orison-variant-0029-icon": {
+      "id": "asset-orison-variant-0029-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0015",
+      "variantId": "orison-variant-0029",
+      "assetId": "UI_Rune_15_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_15_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_15_Big.webp", "src/assets/icons/UI_Rune_15_Big.png"]
+      }
+    },
+    "asset-orison-variant-0030-icon": {
+      "id": "asset-orison-variant-0030-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0015",
+      "variantId": "orison-variant-0030",
+      "assetId": "UI_Rune_15_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_15_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_15_Big_High.webp", "src/assets/icons/UI_Rune_15_Big_High.png"]
+      }
+    },
+    "asset-orison-0016-icon": {
+      "id": "asset-orison-0016-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0016",
+      "assetId": "UI_Rune_16_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_16_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_16_Big.webp", "src/assets/icons/UI_Rune_16_Big.png"]
+      }
+    },
+    "asset-orison-variant-0031-icon": {
+      "id": "asset-orison-variant-0031-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0016",
+      "variantId": "orison-variant-0031",
+      "assetId": "UI_Rune_16_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_16_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_16_Big.webp", "src/assets/icons/UI_Rune_16_Big.png"]
+      }
+    },
+    "asset-orison-variant-0032-icon": {
+      "id": "asset-orison-variant-0032-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0016",
+      "variantId": "orison-variant-0032",
+      "assetId": "UI_Rune_16_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_16_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_16_Big_High.webp", "src/assets/icons/UI_Rune_16_Big_High.png"]
+      }
+    },
+    "asset-orison-0017-icon": {
+      "id": "asset-orison-0017-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0017",
+      "assetId": "UI_Rune_17_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_17_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_17_Big.webp", "src/assets/icons/UI_Rune_17_Big.png"]
+      }
+    },
+    "asset-orison-variant-0033-icon": {
+      "id": "asset-orison-variant-0033-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0017",
+      "variantId": "orison-variant-0033",
+      "assetId": "UI_Rune_17_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_17_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_17_Big.webp", "src/assets/icons/UI_Rune_17_Big.png"]
+      }
+    },
+    "asset-orison-variant-0034-icon": {
+      "id": "asset-orison-variant-0034-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0017",
+      "variantId": "orison-variant-0034",
+      "assetId": "UI_Rune_17_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_17_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_17_Big_High.webp", "src/assets/icons/UI_Rune_17_Big_High.png"]
+      }
+    },
+    "asset-orison-0018-icon": {
+      "id": "asset-orison-0018-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0018",
+      "assetId": "UI_Rune_18_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_18_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_18_Big.webp", "src/assets/icons/UI_Rune_18_Big.png"]
+      }
+    },
+    "asset-orison-variant-0035-icon": {
+      "id": "asset-orison-variant-0035-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0018",
+      "variantId": "orison-variant-0035",
+      "assetId": "UI_Rune_18_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_18_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_18_Big.webp", "src/assets/icons/UI_Rune_18_Big.png"]
+      }
+    },
+    "asset-orison-variant-0036-icon": {
+      "id": "asset-orison-variant-0036-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0018",
+      "variantId": "orison-variant-0036",
+      "assetId": "UI_Rune_18_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_18_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_18_Big_High.webp", "src/assets/icons/UI_Rune_18_Big_High.png"]
+      }
+    },
+    "asset-orison-0019-icon": {
+      "id": "asset-orison-0019-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0019",
+      "assetId": "UI_Rune_19_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_19_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_19_Big.webp", "src/assets/icons/UI_Rune_19_Big.png"]
+      }
+    },
+    "asset-orison-variant-0037-icon": {
+      "id": "asset-orison-variant-0037-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0019",
+      "variantId": "orison-variant-0037",
+      "assetId": "UI_Rune_19_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_19_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_19_Big.webp", "src/assets/icons/UI_Rune_19_Big.png"]
+      }
+    },
+    "asset-orison-variant-0038-icon": {
+      "id": "asset-orison-variant-0038-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0019",
+      "variantId": "orison-variant-0038",
+      "assetId": "UI_Rune_19_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_19_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_19_Big_High.webp", "src/assets/icons/UI_Rune_19_Big_High.png"]
+      }
+    },
+    "asset-orison-0020-icon": {
+      "id": "asset-orison-0020-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0020",
+      "assetId": "UI_Rune_20_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_20_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_20_Big_High.webp", "src/assets/icons/UI_Rune_20_Big_High.png"]
+      }
+    },
+    "asset-orison-variant-0039-icon": {
+      "id": "asset-orison-variant-0039-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0020",
+      "variantId": "orison-variant-0039",
+      "assetId": "UI_Rune_20_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_20_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_20_Big_High.webp", "src/assets/icons/UI_Rune_20_Big_High.png"]
+      }
+    },
+    "asset-orison-0021-icon": {
+      "id": "asset-orison-0021-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0021",
+      "assetId": "UI_Rune_21_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_21_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_21_Big_High.webp", "src/assets/icons/UI_Rune_21_Big_High.png"]
+      }
+    },
+    "asset-orison-variant-0040-icon": {
+      "id": "asset-orison-variant-0040-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0021",
+      "variantId": "orison-variant-0040",
+      "assetId": "UI_Rune_21_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_21_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_21_Big_High.webp", "src/assets/icons/UI_Rune_21_Big_High.png"]
+      }
+    },
+    "asset-orison-variant-0041-icon": {
+      "id": "asset-orison-variant-0041-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0021",
+      "variantId": "orison-variant-0041",
+      "assetId": "UI_Rune_21_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_21_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_21_Big_High.webp", "src/assets/icons/UI_Rune_21_Big_High.png"]
+      }
+    },
+    "asset-orison-0022-icon": {
+      "id": "asset-orison-0022-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0022",
+      "assetId": "UI_Rune_22_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_22_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_22_Big_High.webp", "src/assets/icons/UI_Rune_22_Big_High.png"]
+      }
+    },
+    "asset-orison-variant-0042-icon": {
+      "id": "asset-orison-variant-0042-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0022",
+      "variantId": "orison-variant-0042",
+      "assetId": "UI_Rune_22_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_22_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_22_Big_High.webp", "src/assets/icons/UI_Rune_22_Big_High.png"]
+      }
+    },
+    "asset-orison-variant-0043-icon": {
+      "id": "asset-orison-variant-0043-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0022",
+      "variantId": "orison-variant-0043",
+      "assetId": "UI_Rune_22_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_22_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_22_Big_High.webp", "src/assets/icons/UI_Rune_22_Big_High.png"]
+      }
+    },
+    "asset-orison-0023-icon": {
+      "id": "asset-orison-0023-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0023",
+      "assetId": "UI_Rune_23_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_23_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_23_Big_High.webp", "src/assets/icons/UI_Rune_23_Big_High.png"]
+      }
+    },
+    "asset-orison-variant-0044-icon": {
+      "id": "asset-orison-variant-0044-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0023",
+      "variantId": "orison-variant-0044",
+      "assetId": "UI_Rune_23_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_23_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_23_Big_High.webp", "src/assets/icons/UI_Rune_23_Big_High.png"]
+      }
+    },
+    "asset-orison-variant-0045-icon": {
+      "id": "asset-orison-variant-0045-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0023",
+      "variantId": "orison-variant-0045",
+      "assetId": "UI_Rune_23_Big_High",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_23_Big_High.webp",
+        "candidates": ["src/assets/icons/UI_Rune_23_Big_High.webp", "src/assets/icons/UI_Rune_23_Big_High.png"]
+      }
+    },
+    "asset-orison-0024-icon": {
+      "id": "asset-orison-0024-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0024",
+      "assetId": "UI_Rune_7_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_7_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_7_Big.webp", "src/assets/icons/UI_Rune_7_Big.png"]
+      }
+    },
+    "asset-orison-variant-0046-icon": {
+      "id": "asset-orison-variant-0046-icon",
+      "slot": "icon",
+      "kind": "orison",
+      "ownerId": "orison-0024",
+      "variantId": "orison-variant-0046",
+      "assetId": "UI_Rune_7_Big",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/UI_Rune_7_Big.webp",
+        "candidates": ["src/assets/icons/UI_Rune_7_Big.webp", "src/assets/icons/UI_Rune_7_Big.png"]
+      }
+    },
     "asset-covenant-0001-icon": {
       "id": "asset-covenant-0001-icon",
       "slot": "icon",
@@ -10268,6 +11377,42 @@
         "candidates": ["src/assets/posse/Icon/KeyToken_Skill_56.webp", "src/assets/posse/Icon/KeyToken_Skill_56.png"]
       }
     },
+    "asset-posse-0063-badge": {
+      "id": "asset-posse-0063-badge",
+      "slot": "badge",
+      "kind": "posse",
+      "ownerId": "posse-0063",
+      "assetId": "KeyToken_Props_57",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/posse/Badge/KeyToken_Props_57.webp",
+        "candidates": ["src/assets/posse/Badge/KeyToken_Props_57.webp", "src/assets/posse/Badge/KeyToken_Props_57.png"]
+      }
+    },
+    "asset-posse-0063-crystal": {
+      "id": "asset-posse-0063-crystal",
+      "slot": "crystal",
+      "kind": "posse",
+      "ownerId": "posse-0063",
+      "assetId": "KeyToken_Crystal_57",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/posse/FullArt/KeyToken_Crystal_57.webp",
+        "candidates": ["src/assets/posse/FullArt/KeyToken_Crystal_57.webp", "src/assets/posse/FullArt/KeyToken_Crystal_57.png"]
+      }
+    },
+    "asset-posse-0063-icon": {
+      "id": "asset-posse-0063-icon",
+      "slot": "icon",
+      "kind": "posse",
+      "ownerId": "posse-0063",
+      "assetId": "KeyToken_Skill_57",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/posse/Icon/KeyToken_Skill_57.webp",
+        "candidates": ["src/assets/posse/Icon/KeyToken_Skill_57.webp", "src/assets/posse/Icon/KeyToken_Skill_57.png"]
+      }
+    },
     "asset-overlay.aigis.petrify-icon": {
       "id": "asset-overlay.aigis.petrify-icon",
       "slot": "icon",
@@ -10482,6 +11627,18 @@
         "status": "available",
         "path": "src/assets/icons/IconS_Buff_013.webp",
         "candidates": ["src/assets/icons/IconS_Buff_013.webp", "src/assets/icons/IconS_Buff_013.png"]
+      }
+    },
+    "asset-overlay.global.blackened-flame-icon": {
+      "id": "asset-overlay.global.blackened-flame-icon",
+      "slot": "icon",
+      "kind": "overlay",
+      "ownerId": "overlay.global.blackened-flame",
+      "assetId": "IconS_Buff_008",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/IconS_Buff_008.webp",
+        "candidates": ["src/assets/icons/IconS_Buff_008.webp", "src/assets/icons/IconS_Buff_008.png"]
       }
     },
     "asset-overlay.global.bleed-icon": {
@@ -10904,6 +12061,30 @@
         "candidates": ["src/assets/icons/IconS_Buff_079.webp", "src/assets/icons/IconS_Buff_079.png"]
       }
     },
+    "asset-overlay.ogier-oathbound.guilt-icon": {
+      "id": "asset-overlay.ogier-oathbound.guilt-icon",
+      "slot": "icon",
+      "kind": "overlay",
+      "ownerId": "overlay.ogier-oathbound.guilt",
+      "assetId": "IconS_Buff_094",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/IconS_Buff_094.webp",
+        "candidates": ["src/assets/icons/IconS_Buff_094.webp", "src/assets/icons/IconS_Buff_094.png"]
+      }
+    },
+    "asset-overlay.ogier-oathbound.undertow-icon": {
+      "id": "asset-overlay.ogier-oathbound.undertow-icon",
+      "slot": "icon",
+      "kind": "overlay",
+      "ownerId": "overlay.ogier-oathbound.undertow",
+      "assetId": "IconS_Buff_093",
+      "availability": {
+        "status": "available",
+        "path": "src/assets/icons/IconS_Buff_093.webp",
+        "candidates": ["src/assets/icons/IconS_Buff_093.webp", "src/assets/icons/IconS_Buff_093.png"]
+      }
+    },
     "asset-overlay.pickman.creativity-icon": {
       "id": "asset-overlay.pickman.creativity-icon",
       "slot": "icon",
@@ -11253,6 +12434,9 @@
     },
     "awakener-0060": {
       "icon": "asset-awakener-0060-icon"
+    },
+    "awakener-0061": {
+      "icon": "asset-awakener-0061-icon"
     },
     "wheel-0001": {
       "icon": "asset-wheel-0001-icon"
@@ -11682,6 +12866,15 @@
     },
     "wheel-0177": {
       "icon": "asset-wheel-0177-icon"
+    },
+    "wheel-0178": {
+      "icon": "asset-wheel-0178-icon"
+    },
+    "wheel-0179": {
+      "icon": "asset-wheel-0179-icon"
+    },
+    "wheel-0180": {
+      "icon": "asset-wheel-0180-icon"
     },
     "relic-0001": {
       "icon": "asset-relic-0001-icon"
@@ -12574,6 +13767,108 @@
     "relic-0316": {
       "icon": "asset-relic-0316-icon"
     },
+    "relic-0317": {
+      "icon": "asset-relic-0317-icon"
+    },
+    "relic-0318": {
+      "icon": "asset-relic-0318-icon"
+    },
+    "relic-0319": {
+      "icon": "asset-relic-0319-icon"
+    },
+    "relic-0320": {
+      "icon": "asset-relic-0320-icon"
+    },
+    "relic-0321": {
+      "icon": "asset-relic-0321-icon"
+    },
+    "relic-0322": {
+      "icon": "asset-relic-0322-icon"
+    },
+    "relic-0323": {
+      "icon": "asset-relic-0323-icon"
+    },
+    "relic-0324": {
+      "icon": "asset-relic-0324-icon"
+    },
+    "relic-0325": {
+      "icon": "asset-relic-0325-icon"
+    },
+    "relic-0326": {
+      "icon": "asset-relic-0326-icon"
+    },
+    "orison-0001": {
+      "icon": "asset-orison-0001-icon"
+    },
+    "orison-0002": {
+      "icon": "asset-orison-0002-icon"
+    },
+    "orison-0003": {
+      "icon": "asset-orison-0003-icon"
+    },
+    "orison-0004": {
+      "icon": "asset-orison-0004-icon"
+    },
+    "orison-0005": {
+      "icon": "asset-orison-0005-icon"
+    },
+    "orison-0006": {
+      "icon": "asset-orison-0006-icon"
+    },
+    "orison-0007": {
+      "icon": "asset-orison-0007-icon"
+    },
+    "orison-0008": {
+      "icon": "asset-orison-0008-icon"
+    },
+    "orison-0009": {
+      "icon": "asset-orison-0009-icon"
+    },
+    "orison-0010": {
+      "icon": "asset-orison-0010-icon"
+    },
+    "orison-0011": {
+      "icon": "asset-orison-0011-icon"
+    },
+    "orison-0012": {
+      "icon": "asset-orison-0012-icon"
+    },
+    "orison-0013": {
+      "icon": "asset-orison-0013-icon"
+    },
+    "orison-0014": {
+      "icon": "asset-orison-0014-icon"
+    },
+    "orison-0015": {
+      "icon": "asset-orison-0015-icon"
+    },
+    "orison-0016": {
+      "icon": "asset-orison-0016-icon"
+    },
+    "orison-0017": {
+      "icon": "asset-orison-0017-icon"
+    },
+    "orison-0018": {
+      "icon": "asset-orison-0018-icon"
+    },
+    "orison-0019": {
+      "icon": "asset-orison-0019-icon"
+    },
+    "orison-0020": {
+      "icon": "asset-orison-0020-icon"
+    },
+    "orison-0021": {
+      "icon": "asset-orison-0021-icon"
+    },
+    "orison-0022": {
+      "icon": "asset-orison-0022-icon"
+    },
+    "orison-0023": {
+      "icon": "asset-orison-0023-icon"
+    },
+    "orison-0024": {
+      "icon": "asset-orison-0024-icon"
+    },
     "covenant-0001": {
       "icon": "asset-covenant-0001-icon"
     },
@@ -12947,6 +14242,11 @@
       "crystal": "asset-posse-0062-crystal",
       "badge": "asset-posse-0062-badge"
     },
+    "posse-0063": {
+      "icon": "asset-posse-0063-icon",
+      "crystal": "asset-posse-0063-crystal",
+      "badge": "asset-posse-0063-badge"
+    },
     "overlay.aigis.petrify": {
       "icon": "asset-overlay.aigis.petrify-icon"
     },
@@ -13000,6 +14300,9 @@
     },
     "overlay.global.barrier": {
       "icon": "asset-overlay.global.barrier-icon"
+    },
+    "overlay.global.blackened-flame": {
+      "icon": "asset-overlay.global.blackened-flame-icon"
     },
     "overlay.global.bleed": {
       "icon": "asset-overlay.global.bleed-icon"
@@ -13105,6 +14408,12 @@
     },
     "overlay.murphy-fauxborn.birth-ritual": {
       "icon": "asset-overlay.murphy-fauxborn.birth-ritual-icon"
+    },
+    "overlay.ogier-oathbound.guilt": {
+      "icon": "asset-overlay.ogier-oathbound.guilt-icon"
+    },
+    "overlay.ogier-oathbound.undertow": {
+      "icon": "asset-overlay.ogier-oathbound.undertow-icon"
     },
     "overlay.pickman.creativity": {
       "icon": "asset-overlay.pickman.creativity-icon"

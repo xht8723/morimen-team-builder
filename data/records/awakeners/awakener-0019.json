@@ -55,6 +55,7 @@
   "profile": {
     "title": "Helot: Catena",
     "birthday": "25-Dec",
+    "voiceActor": "Kunimi Kuruko",
     "gender": "Female",
     "height": "1.07bēma",
     "weight": "71mina",
@@ -64,32 +65,343 @@
         "kind": "introduction",
         "title": "Basic Information",
         "unlockCondition": "Awakener Level 1",
-        "content": "Since the day she entered the prison, her memories have been stained with blood. \n\nThe once mundane and warm recollections now feel like false dreams, blurred and cracked, turning into sharp Fragments embedded in her Caro. \n\nShe can no longer recall the gentle embrace or caring faces; only eternal hatred and Question remain in her heart. \n\nPain, humiliation, Betrayal... What caused all this suffering? \n\nShe asks herself daily, but until freedom arrives, no one answers. \n\nSo, she decides to seek the answers herself, interrogating every dirty heart torn from their screaming chests."
+        "content": "Her memory has been steeped in blood since the day she was taken to prison. \nWhatever was ordinary and warm before feels like a lying dream now, blurred and split apart, driven into her flesh as so many sharp pieces. \nShe can't recall the gentle arms or the worried face anymore; all that stays in her is hatred, and a question, and no end to either. \nPain, humiliation, betrayal... what was any of it for? \nShe asked, day after day, and no one ever answered, right up to the day freedom came. \nSo she will find the answer herself: she will put the question to every filthy heart, one at a time, tearing it from the wailing, screaming chest that holds it."
       },
       {
         "kind": "story",
         "title": "Story: I",
         "unlockCondition": "Awakener Level 3",
-        "content": "I seem to be involved in some supernatural event, recording all my findings here...\n\nWe were finishing our archaeology at Evrotas when I woke up and found the rest of the team had vanished, and the town looked like it reverted to a thousand years ago overnight.\n\nAncient ruins had risen, restoring the town to its original state, including countless residents turned to skeletons.\n\nExcitement, shock, and fear gripped my mind. Despite having seen countless skeletons, I tremble at the sight before me. Anyone experiencing this would be even more terrified.\n\nEveryone in this town seemed to have been brutally massacred by one person. Skeletons lay in the streets, in houses. The town gate is inexplicably tightly closed, and bodies trying to escape but brutally killed piled up by the gate, forming a small hill of bones.\n\nI found no exceptions, men, women, old people, children... so many were killed by a massive blunt weapon, their bodies or heads smashed. Staring at the dry bones, I almost saw the blood flowing.\n\nWhat happened here?\n\n...\n\nI searched aimlessly, found no clues until I entered the prison.\n\nThe sight there was particularly gruesome, the perpetrator destroyed the entire prison in great anger. The walls had twisted, brownish words, seeming to be written in blood by someone dying, I carefully distinguished, it seemed to read \"evil spirit\".\n\nEvil spirit? Does this refer to the killer, or did the town truly experience some supernatural event?\n\nIndeed, slaughtering the entire town alone is unimaginable, only a true ghost could ruthlessly take so many lives.\n\nAfter leaving the prison, the town seemed to have subtly changed, I could smell a faint bloody scent.\n\nWhile I sought a way out, the sudden sound of chains echoed through the town, as if someone was dragging something heavy forward.\n\nEvil spirit! It's the evil spirit... it's after me! I ran desperately, but the horrifying chain sound followed me everywhere.\n\nI was exhausted, hid under a table in a home, locked the door, but the chain sound still chased me. I heard it coming closer...\n\nI wish this were just a dream, that everything would disappear when I wake up, wait... the sound seems to be gone, maybe the spirit has left?\n\n...\n\nResearcher Note: The normal handwriting ends here, only three twisted words remain, roughly deciphered as:\nThe door opened\n—Excerpt from a deceased archaeologist's diary in the Evrotas Archaeological Team"
+        "content": "I seem to have fallen into something supernatural. I will set down everything I find here...\nWe were wrapping up the last of the excavation at Evrotas. I woke to find every other member of the team gone, and the town itself thrown back a thousand years overnight.\nBuildings that collapsed ages ago stand whole again, the place restored exactly as it once was—down to the countless residents, all of them bones now.\nExcitement, shock, and terror seized me at once. I have seen more bones than I can count, and still I cannot stop shaking at the sight. Anyone else in my place would be far more frightened than I am.\nEvery soul in this town appears to have been butchered by a single killer. Bones sprawl across the streets and lie heaped inside the houses. The town gate is shut fast, for reasons I cannot explain, and the ground before it is choked with those who tried to flee and were cut down anyway—a small hill built of bone.\nThere are no exceptions. Men, women, the old, children... all of them broken, bodies or skulls smashed in by some enormous blunt weapon. Standing over these dried bones, for a moment I could see the blood running through the whole town.\nWhat happened here?\n...\nI searched everywhere, dazed, and found nothing—until I entered the town prison.\nThe carnage here is worse than anywhere else. Whoever did this tore the place apart in a towering rage. There is writing on one wall, dry and brown and twisted, as though someone dying had scrawled an accusation in blood. I studied it carefully. I believe it reads: evil spirit.\nAn evil spirit? Does that name the killer, or did this town truly suffer something supernatural?\nOne person slaughtering an entire town is beyond belief. Perhaps only a real demon could reap so many lives so cruelly.\nAfter I left the prison, something about the town had subtly changed. I keep catching the smell of blood, faint, then gone, then faint again.\nAs I searched for a way out, chains rang through the town without warning, as if something heavy were being dragged along behind them.\nThe evil spirit! It's the evil spirit... it has found me! I ran until my lungs burned, but wherever I went, that awful dragging of chains followed.\nI cannot run anymore. I am under a table in someone's house with the door locked, and still the chains come after me. I can hear it. It is getting closer...\nI want so badly for this to be a dream, for all of it to be gone the moment I wake. Wait... the sound has stopped. Perhaps it has left?\n...\nResearcher's note: The legible handwriting ends here. All that remains are three final words, badly distorted. Our best reading of them is:\nThe door opened\n—Excerpt from the diary of a deceased member of the Evrotas archaeological team"
       },
       {
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "Those who meet her for the first time have no desire to approach or communicate, as their survival instincts fervently warn them to stay away.\n\nShe is completely mad, or rather, a wild beast through and through.\n\nIf given the choice again, she might prefer to be a beast rather than endure everything as a human.\n\nShe trusts no one, and when her scarlet eyes gaze upon you, what you see is not suspicion but indifference and murderous intent.\n\nShe has long since scorned suspicion, seeing all people as equally base.\n\nIf you need advice on dealing with her, do not attempt to tame a true beast, for it is anything but docile. At the slightest opportunity, her claws and fangs will pierce your throat.\n\nLeave her presence before she focuses on you, and pray that her next prey is not you."
+        "content": "No one who meets her for the first time thinks of coming closer or saying a word; instinct screams at them to get away.\nShe is utterly mad—or rather, a beast, wholly and completely.\nGiven the choice again, she would probably rather be a beast than live through what she lived through as a person.\nShe trusts no one. When those crimson eyes turn on you, there is no suspicion in them, only indifference and the intent to kill.\nSuspicion is beneath her now. Everyone is equally vile in her eyes.\nIf you want one piece of advice for dealing with her, it is this: never try to tame a real beast. There is nothing tame in her, and at the first opening, her claws and fangs will go straight through your throat.\nRun before she notices you, and pray her next prey is someone else."
       },
       {
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "Under the care and tutelage of that lady, she grew into someone kind and gentle, like a true noblewoman. Yet a single act of unwitting kindness toward a Slave was all it took for her \"parents\" to cast her aside without mercy.\n\nThe Spartans had never accepted her, and all her own kin despised her to the bone.\n\nIn an instant, she became a traitor in Everyone's eyes, stripped of any place where she could belong.\n\nIn that prison, every person radiated a thick malice, like some contagious plague—even though none of them had ever met before.\n\nThe endless torment in that sunless hell felt like eternity. She grew neurotically terrified of anyone approaching, unable to sleep each night. Only when she occasionally Fainted could she close her eyes in peace—yet upon opening them, she would plunge once more into an endless nightmare.\n\nWhat had she done wrong? How had everything come to this?\n\nHer Resentment drifted aimlessly with nowhere to settle, unable to untangle the logic of Fate.\n\nWas it because she was guilty?\n\nBut if she was guilty, then the guilt of Everyone else was tenfold.\n\nThat hatred accumulated day by day into bitter fury, and the endless Anger Burning through her Blood night after night finally, one day, incinerated the cage that held her.\n\nThe chains that had been Entwined around her for years now coiled around one screaming throat after another. Over the years, the chains had long since merged with her body—they fit her hands perfectly. Gripping those blood-soaked chains, she hunted down one filthy soul after another.\n\nRed, red, warm red, reeking red.\n\nSee? She knew it all along—not a single soul among them was pure."
+        "content": "Under that lady's care and teaching she grew up kind and gentle, every inch a noblewoman's daughter. Then, for a single thoughtless kindness shown to a slave, her \"parents\" cast her out without a second thought.\nThe Spartans had never accepted her, and her own people hated her to the marrow.\nOvernight she was a traitor to everyone, with no place left in the world that was hers.\nIn the prison, malice came off every one of them, thick as a contagion—and not one of them had ever met another before.\nThe torment in that lightless place felt eternal. She came to dread anyone drawing near, and sleep never came; only when she blacked out could her eyes close in peace, and opening them dropped her straight back into the nightmare.\nWhat had she done wrong? How had it all come to this?\nHer resentment had nowhere to settle, and she could find no logic in her fate.\nWas it because she was guilty?\nBut if she was guilty, then everyone else was ten times guiltier.\nHatred piled up day after day into rancor, and rage burned through her blood night and day until, at last, it burned away the cage that held her.\nThe chains that had bound her for years now wound around one screaming throat after another. They had long since become part of her body, and they served beautifully. Blood-slick chain in hand, she went hunting filthy souls, one by one.\nRed. Red. Warm red, reeking red.\nSee? She had always known. Not one soul among them was clean."
       },
       {
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "Her life's experiences seemed crafted to bring her suffering. Kindness, tolerance, compassion, trust—all the tender aspects of her humanity were torn away, discarded along with gory flesh. \n\nThe word \"forgiveness\" was absent from her vocabulary; only the blood and hatred of others could resolve her own. \n\nBlood for blood, the fairest law revered by both warriors and slaves. \n\nA volcano that had simmered for a thousand years erupted in one night, and a hand crawled out of the underworld onto human soil. \n\nIt was a vengeful spirit, seeking to flood the world with rivers of crimson."
+        "content": "Everything she met in this world seemed arranged to hurt her. Kindness, forbearance, pity, trust—every soft thing was cut out of her and thrown away, still trailing raw flesh.\nForgiveness was never in her vocabulary. Blood and hatred can be answered with only one thing: someone else's blood and hatred.\nBlood for blood—the fairest law there is, and one that warriors and slaves alike hold to.\nA volcano silent for a thousand years erupted in a single night. A hand reached up out of the underworld and hauled itself onto the soil of the living.\nA vengeful spirit, come to run rivers of red through the world of men."
       }
-    ]
+    ],
+    "voiceLines": {
+      "daily": [
+        {
+          "id": "voice-6289",
+          "title": "Awaken",
+          "content": "Such a clumsy trick... Hmph. You naive fool. Did you truly think you could bind me so easily?"
+        },
+        {
+          "id": "voice-6565",
+          "title": "Upgrade: I",
+          "content": "The flames of hatred burn fiercely, never to be extinguished."
+        },
+        {
+          "id": "voice-5510",
+          "title": "Upgrade: II",
+          "content": "Those arrogant, despicable fools will die by my hand."
+        },
+        {
+          "id": "voice-5511",
+          "title": "Upgrade: III",
+          "content": "My blade of vengeance grows ever sharper."
+        },
+        {
+          "id": "voice-5965",
+          "title": "Enlighten: Observe",
+          "unlockCondition": "Unlocks at Enlighten Level 1",
+          "content": "What? You want to exploit my anger too?"
+        },
+        {
+          "id": "voice-6399",
+          "title": "Enlighten: Ponder",
+          "unlockCondition": "Unlocks at Enlighten Level 2",
+          "content": "The scorching flames burn in my chest... Yes, I have never forgotten, nor can I ever forget."
+        },
+        {
+          "id": "voice-6397",
+          "title": "Enlighten: Reflect",
+          "unlockCondition": "Unlocks at Enlighten Level 3",
+          "content": "Such sweet hatred, when seasoned with the blood of foes, is surely the most exquisite dish in the world."
+        },
+        {
+          "id": "voice-4971",
+          "title": "Enlighten: Insight",
+          "unlockCondition": "Unlocks at Enlighten Level 7",
+          "content": "I think I just heard those who claimed to be my masters wailing again. How delightful."
+        },
+        {
+          "id": "voice-6395",
+          "title": "Enlighten: Elevate",
+          "unlockCondition": "Unlocks at Enlighten Level 11",
+          "content": "I want them to experience what it feels like to have their lives turned upside down, lose everything, and be trampled by everyone."
+        },
+        {
+          "id": "voice-6396",
+          "title": "Enlighten: Florish",
+          "unlockCondition": "Unlocks at Enlighten Level 15",
+          "content": "The humiliation I've endured, everything I've lost... I will make them pay. I will make them all pay."
+        },
+        {
+          "id": "voice-5263",
+          "title": "Affinity: I",
+          "unlockCondition": "Unlocks at Affinity Level 2",
+          "content": "All who tried to control or use me ended up in the underworld at my own hands—I don't mind sending you there as well."
+        },
+        {
+          "id": "voice-5262",
+          "title": "Affinity: II",
+          "unlockCondition": "Unlocks at Affinity Level 4",
+          "content": "Do you think a few honeyed words and a few days of false kindness will make me willingly don the shackles again and become your plaything?"
+        },
+        {
+          "id": "voice-5261",
+          "title": "Affinity: III",
+          "unlockCondition": "Unlocks at Affinity Level 6",
+          "content": "Yes, I did grovel before those people; there's no denying it. They took advantage of my ignorance, and I made them pay for it."
+        },
+        {
+          "id": "voice-5260",
+          "title": "Affinity: IV",
+          "unlockCondition": "Unlocks at Affinity Level 8",
+          "content": "I only regret not impaling their corpses on stakes and hanging them on the walls! I will spare none who betrayed, trampled, or insulted me!"
+        },
+        {
+          "id": "voice-5259",
+          "title": "Affinity: V",
+          "unlockCondition": "Unlocks at Affinity Level 10",
+          "content": "You have always clung to that amusing trust and stayed by my side... Fine, perhaps putting you to use isn't a bad idea. But remember this: I cannot tolerate any betrayal, especially from you."
+        },
+        {
+          "id": "voice-5344",
+          "title": "Chat: Touch",
+          "content": "Hands off me."
+        },
+        {
+          "id": "voice-6748",
+          "title": "Chat: About Myself",
+          "content": "The Bloody Chain of Slaughter, Tisiphone's Messenger, Blade of Hatred... I don't care. That's just what they called me. Well, I certainly don't mind living up to them."
+        },
+        {
+          "id": "voice-5811",
+          "title": "Chat: About Lily",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Lily\"",
+          "content": "Coward! You possess a mighty power akin to mine, yet you restrain yourself. How is that any different from willingly donning a collar?"
+        },
+        {
+          "id": "voice-6197",
+          "title": "Chat: About Agrippa",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Agrippa\"",
+          "content": "That \"slave master,\" \"owner of gladiators\"... Ha. She is just a worthless insect."
+        },
+        {
+          "id": "voice-5877",
+          "title": "Chat: About Dissolution",
+          "content": "Capable of corroding everything, erasing all... It was quite a weapon. If only I had known back then... Heh."
+        },
+        {
+          "id": "voice-6389",
+          "title": "Chat: About Mythag",
+          "content": "Don't deceive yourself. Mental shackles are still shackles and cannot be called fair."
+        },
+        {
+          "id": "voice-6230",
+          "title": "Chat: What I Like",
+          "content": "Whenever I recall those traitors kneeling and crying for mercy, I feel a wave of satisfaction, and the flames in my heart seem to subside."
+        },
+        {
+          "id": "voice-5011",
+          "title": "Chat: What I Hate",
+          "content": "Look at these shackles on me—they're not decorations, but reminders. Reminders of betrayal and humiliation."
+        },
+        {
+          "id": "voice-6522",
+          "title": "Chat: About the Keeper",
+          "content": "Every time I see you, I think of the invisible shackles you've placed on me. Allowing you to live is my greatest act of tolerance."
+        }
+      ],
+      "battle": [
+        {
+          "id": "voice-6115",
+          "title": "Investigation Begins",
+          "content": "Pay the price for your actions."
+        },
+        {
+          "id": "voice-5161",
+          "title": "Investigation Success",
+          "content": "Hatred may be alleviated, but it can never be erased."
+        },
+        {
+          "id": "voice-6623",
+          "title": "Investigation Halted",
+          "content": "No mercy, no mercy...!"
+        },
+        {
+          "id": "voice-5985",
+          "title": "Strike: I",
+          "content": "Die."
+        },
+        {
+          "id": "voice-5525",
+          "title": "Strike: II",
+          "content": "Disappear."
+        },
+        {
+          "id": "voice-5838",
+          "title": "Defense: I",
+          "content": "Move aside."
+        },
+        {
+          "id": "voice-5837",
+          "title": "Defense: II",
+          "content": "Back off."
+        },
+        {
+          "id": "voice-5464",
+          "title": "Hit: I",
+          "content": "Heh."
+        },
+        {
+          "id": "voice-5465",
+          "title": "Hit: II",
+          "content": "Just as expected."
+        },
+        {
+          "id": "voice-6100",
+          "title": "Skill: I",
+          "content": "Prepare to meet your doom!"
+        },
+        {
+          "id": "voice-5728",
+          "title": "Skill: II",
+          "content": "Be stained with blood!"
+        },
+        {
+          "id": "voice-5849",
+          "title": "Rouse",
+          "content": "Feel my wrath!"
+        },
+        {
+          "id": "voice-6442",
+          "title": "Exalt",
+          "content": "This is the will of the Three Goddesses of Vengeance!"
+        },
+        {
+          "id": "voice-57846",
+          "title": "Over-Exalt",
+          "content": "Tremble under the chains of blood... Perish under the chains of blood!"
+        }
+      ],
+      "traphase": [
+        {
+          "id": "traphase-100142",
+          "title": "Opening",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Here I am. Be prepared for the destruction that follows."
+        },
+        {
+          "id": "traphase-99945",
+          "title": "Chat: About Doll: Inferno",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Those who dare to control me meet but one fate. Are you prepared for that?",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0018",
+              "lineId": "traphase-100172"
+            },
+            {
+              "awakenerId": "awakener-0019",
+              "lineId": "traphase-99945"
+            }
+          ]
+        },
+        {
+          "id": "traphase-99935",
+          "title": "Chat: About Helot",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Naive, weak, incompetent—you can't defeat me!",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0019",
+              "lineId": "traphase-99935"
+            },
+            {
+              "awakenerId": "awakener-0023",
+              "lineId": "traphase-100032"
+            }
+          ]
+        },
+        {
+          "id": "traphase-100047",
+          "title": "Chat: About Leigh",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "How can there be something so persistently annoying? And I can't ever truly break her! It's disgusting...",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0019",
+              "lineId": "traphase-100047"
+            },
+            {
+              "awakenerId": "awakener-0028",
+              "lineId": "traphase-100184"
+            }
+          ]
+        },
+        {
+          "id": "traphase-100151",
+          "title": "Chat: About Clementine",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "I hate your gentle pretense. Your gentle demeanor is as hypocritical as my foster mother.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0019",
+              "lineId": "traphase-100151"
+            },
+            {
+              "awakenerId": "awakener-0010",
+              "lineId": "traphase-100045"
+            }
+          ]
+        },
+        {
+          "id": "traphase-100207",
+          "title": "Thinking",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Shall I break their neck, or pierce the heart first..."
+        },
+        {
+          "id": "traphase-99822",
+          "title": "Urging",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "I can't wait to coat my chains with your blood..."
+        },
+        {
+          "id": "traphase-99792",
+          "title": "Fatal Blow",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Begging for mercy is useless. From the moment you laid eyes on me, you should have known death would be your end!"
+        },
+        {
+          "id": "traphase-100109",
+          "title": "Blunder",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "This time I didn't crush your skull, but next time won't be so lenient..."
+        },
+        {
+          "id": "traphase-99841",
+          "title": "Death",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "I'll never forgive..."
+        }
+      ]
+    }
   }
 }

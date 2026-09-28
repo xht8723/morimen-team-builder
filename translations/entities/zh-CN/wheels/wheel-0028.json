@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者造成的基础伤害提高 35%，造成的力量提高 12%。打出装备者指令卡后获得装备者攻击力 20% 的临时力量，每回合最多触发 5 次。",
-      "sourceHash": "sha256:eb77e2a8e1278c4dad2496342ce619a62ad3a7303f2aca7a650f8f224ace8760",
+      "sourceHash": "sha256:29f30592914e6b1d837464629bd36a4f796cb7ab56f49f69d502bf8132b8faa3",
       "status": "reference"
     }
   }

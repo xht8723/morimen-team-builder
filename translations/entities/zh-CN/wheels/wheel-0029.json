@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者狂气爆发和追击基础伤害提高 60%。本回合打出任意唤醒体的「打击」后，装备者「打击」伤害临时提高装备者攻击力的 25%，每回合最多生效 8 次。",
-      "sourceHash": "sha256:16057e6a8ae71840e7a8a8d37de237404c716281a1c605ed8e452f7a4cf038bf",
+      "sourceHash": "sha256:ae8b64b2ba7cb9f5022c98c93499da1b4b98afe74ed5871debe4678409d8d73c",
       "status": "reference"
     }
   }

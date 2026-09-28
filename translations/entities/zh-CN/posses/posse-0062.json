@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "获得 Arg1 点护盾，并使界域精通提高 Arg2。若「卡拉布」在队伍中，下一次「卡拉布的祝福」不会触发“负面效果”。数值随原初精通成长。",
-      "sourceHash": "sha256:8faa8d42a3fbf93694e2006d05ff32eb7ca57957d9d251782928996d51a90893",
+      "value": "获得 Arg1 点护盾，并使界域精通提高 Arg2。若「卡拉布」在队伍中，下一次「卡拉布的祝福」不会附带代价。数值随原初精通成长。",
+      "sourceHash": "sha256:63310b52eb08741edd4da612cad1bd70d5614c907e0843395a3f083bdb7d4d86",
       "status": "machine"
     }
   }

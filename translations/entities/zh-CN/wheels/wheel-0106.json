@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：战斗开始时，装备者获得等同于 100% 装备者狂气回充的狂气。装备者每场战斗首次释放狂气爆发后，重复一次该效果。",
-      "sourceHash": "sha256:8017700d7aeb5580b10ad58e094adc66779ddd9f9edb47ae9a43b11004e05313",
+      "sourceHash": "sha256:caa9d0021573412c38ce66dcd58323da7464592b4947fba76f4ac6e9d2effe42",
       "status": "reference"
     }
   }

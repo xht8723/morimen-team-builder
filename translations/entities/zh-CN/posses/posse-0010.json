@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "从抽牌堆中抽 3 张算力消耗最低的卡牌。若当前界域为「深海」，则额外使触腕伤害提高 x 点。",
-      "sourceHash": "sha256:b38639b6aeda2729c8ea848e5293397a49bfa39618b304846a6133764c353610",
+      "sourceHash": "sha256:af9643d4fb1e269ccc3de65da786611596f5e7bf427d79fe03ab22e99478f27d",
       "status": "reference"
     }
   }

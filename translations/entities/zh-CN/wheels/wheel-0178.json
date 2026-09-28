@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0178",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "向阳而生",
+      "sourceHash": "sha256:5a00e999f301e3c741b271aa72fe1f6be1b1568fd6457db7065694fcbb7f6c8d",
+      "status": "reference"
+    },
+    "description": {
+      "value": "队伍唯一：装备者的「狂气爆发」产生的基础护盾和固定力量提高 30%。装备者的「防御」产生的基础护盾提高 50%。装备者打出「防御」后，获得相当于其攻击力 5% 的力量。",
+      "sourceHash": "sha256:786d365ec265ea001242e3a8d7c1a0b9755ce0ee5f386c26b1bb4655bb9d8ce6",
+      "status": "machine"
+    }
+  }
+}

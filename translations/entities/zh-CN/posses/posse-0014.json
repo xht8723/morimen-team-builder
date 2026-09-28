@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "获得 1 点算力，下回合开始时获得 x 点护盾。若当前界域为「深海」且处于「潮涌」姿态，则效果变为生成 1 条触腕。",
-      "sourceHash": "sha256:cd1546133fd266aa2068ba713e8f23ab32a1e64d2d5392617d4b7db3a5a701ce",
+      "sourceHash": "sha256:eb1adef7cbd6d043b17cd9e3f461788bb8573a18d56764a6175d08b54b2833d1",
       "status": "reference"
     }
   }

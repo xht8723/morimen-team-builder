@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者生命回复效果提高 15%。回合开始时，获得等同于上回合损失生命 15% 的临时力量和护盾。",
-      "sourceHash": "sha256:13305df4bb3f53ea6b87392495632d7d6ffd046d4bc39565c99591f8fcd9843e",
+      "sourceHash": "sha256:9b78a8f831f69f11bf46832ec55cac008e06a7ed7e06432d90e70266e780d6ee",
       "status": "reference"
     }
   }

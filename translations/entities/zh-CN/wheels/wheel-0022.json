@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者造成的 中毒 提高 25%，装备者释放狂气爆发前，先对所有敌人施加等同于装备者攻击力 30% 的中毒。使用钥令后，装备者获得 8 点狂气。",
-      "sourceHash": "sha256:8fe847980369c75491a9c0dbaab26f4b1823b8e510e8b0200bafc3479a542d91",
+      "sourceHash": "sha256:03356162b724d6c1423a85ee6a407eadd6981ee103e960160040b66d7f491950",
       "status": "reference"
     }
   }

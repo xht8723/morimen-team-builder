@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0179",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "往日如影随形",
+      "sourceHash": "sha256:9e2cecd298763eda8c306d1a671e3c42280f496b877ba81b0017bdcf81ef37cc",
+      "status": "reference"
+    },
+    "description": {
+      "value": "队伍唯一：装备者的「狂气爆发」产生的基础护盾和固定力量提高 15%。",
+      "sourceHash": "sha256:4a084c55108caf675f77dc008ebcdac62b8f77321dc2226ab422e22ed089e86c",
+      "status": "machine"
+    }
+  }
+}

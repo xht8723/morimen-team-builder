@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0180",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "从黑暗到黑暗",
+      "sourceHash": "sha256:6ee17f332410c4304056c76360c90ab60d3eaf7220708dcf3c6ed5e9f1cc0c5c",
+      "status": "reference"
+    },
+    "description": {
+      "value": "队伍唯一：调查开始时，将 1 张「坠入长夜」加入牌组。",
+      "sourceHash": "sha256:a1c751349888382f4216cca753805a3fca11b1b451f433a687c3dc2a68b2627a",
+      "status": "machine"
+    }
+  }
+}

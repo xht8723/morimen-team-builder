@@ -42,4 +42,19 @@ describe("entity localization", () => {
     expect(view.searchTerms).toContain("Agrippa");
     for (const alias of entity.aliases) expect(view.searchTerms).toContain(alias);
   });
+
+  it("makes the new Ogier roster selectable and searchable in both languages", () => {
+    const ids = ["awakener-0061", "wheel-0178", "wheel-0179", "wheel-0180", "posse-0063"];
+    const entities = Object.values(gameCatalog.entities)
+      .flat()
+      .filter((entity) => ids.includes(entity.id));
+
+    expect(entities.map((entity) => entity.id)).toEqual(ids);
+    for (const entity of entities) {
+      expect(entity.selectable).toBe(true);
+      const localized = localizeEntities([entity], "zh-CN")[0];
+      expect(localized.searchTerms).toContain(entity.name);
+      expect(localized.searchTerms).toContain(localized.text.name);
+    }
+  });
 });

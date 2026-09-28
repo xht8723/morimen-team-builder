@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者造成的基础伤害提高 15%。若当前界域为「血肉」，装备者击杀敌方时积攒装备者攻击力 20%的猩红熔炉。",
-      "sourceHash": "sha256:c575ac632ec25dd18600fe821085239fbefdf07848f138f29eab99ec69bff615",
+      "sourceHash": "sha256:8f0b9df7fc0730469e9a95daf19b10d385b0bca19ea1f6b0989eaa15f9f63e98",
       "status": "reference"
     }
   }

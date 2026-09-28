@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者造成的基础伤害提高 15%。打出 5 张装备者的指令卡后，装备者获得 20% 临时暴击率，该效果每回合只能触发 1 次。",
-      "sourceHash": "sha256:204a8f2d389733706035e8074ec0e871161a11709b2bd046d14de4885ce11c5f",
+      "sourceHash": "sha256:d830316133ee3cf0816d77d894a852e641def5313c6041b0871ecc0e5f8be5fa",
       "status": "reference"
     }
   }

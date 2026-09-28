@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者造成的固定中毒和触发中毒效果提高 30%，血肉界域自动回复的胚胎融合提高 30%。装备者每回合首次触发共振打出自身指令卡或回合结束后重置自身共振计数。时其他唤醒体获得 10 点狂气。",
-      "sourceHash": "sha256:04c1bd8efd3ddc94abac31f1f95984a8ec967adcb5fe302ebb5bf9cb97c831aa",
+      "sourceHash": "sha256:a514cadcb02cdf43ad09862e00133781aa5b3fc878a8a4d776aa6d36e852b904",
       "status": "reference"
     }
   }

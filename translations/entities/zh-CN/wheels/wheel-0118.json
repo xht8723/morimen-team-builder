@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者造成固定中毒和触发中毒效果提高 10%。装备者每回合首次触发共振打出自身指令卡或回合结束后重置自身共振计数。时获得 10 点狂气。",
-      "sourceHash": "sha256:a4f21615ed0d0dd592461a2874063cffd9f81301232cbf2f437e680933b15f17",
+      "sourceHash": "sha256:193e175679e1075e5b8d949b9ea1c9e4ef1e87a4006b48b634da5c269501a95b",
       "status": "reference"
     }
   }

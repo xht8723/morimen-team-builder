@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "3件套：界域精通 +12。6件套：队伍唯一：战斗开始时，获得等同于装备者攻击力 12% 的力量。若当前界域为「深海」，效果改为：每回合开始时，有（50 + 0.25 × 队伍界域精通）% 的概率获得 1 层触腕集结；概率超过 100% 时可获得多层，在首领战中概率翻倍。",
-      "sourceHash": "sha256:9b9d38e87e9ccbf74f1a9fbf23d8ac31a3595201362a13823c533580e1788e02",
+      "sourceHash": "sha256:fcb3c277d6ccd26adb536f3a6d4e225943d0deacc6e4dd64deac22efadf76201",
       "status": "machine"
     }
   }

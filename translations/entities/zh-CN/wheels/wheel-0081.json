@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者的反击提高 12%。「防御」获得等同于装备者防御力 30% 的临时反击；在首领战中，改为获得 3 倍临时反击。死亡抵抗触发后，对所有敌人触发 100% 反击。",
-      "sourceHash": "sha256:78e20fa2baa3cbbaacff583099de5833b84b8d5b4e772350a874357f325425cd",
+      "sourceHash": "sha256:ecdd596fbde995722bf82b06304dd98af18efcbef5ec384188c239ff4990376a",
       "status": "machine"
     }
   }

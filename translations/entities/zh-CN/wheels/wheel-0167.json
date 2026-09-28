@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：算力上限 +1，无法和其他命轮提供的算力上限叠加。装备者每有 10 点基础狂气，造成的侵蚀提高 5%，造成的胚胎融合提高 1.5%。",
-      "sourceHash": "sha256:50725e060a93a41daa1e6ce849c4e6ad8328a7065e30e08d142d2b6cf58382df",
+      "sourceHash": "sha256:f6d636394dade433f8730ec2cca7d7feba50cb7e7ba18fbe6fba29df7ecd893f",
       "status": "reference"
     }
   }

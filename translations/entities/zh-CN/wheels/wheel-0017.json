@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者的「狂气爆发」造成的护盾提高 25%。装备者释放「狂气爆发」后，获得等同于装备者防御力 25% 层数的临时 力量。若我方队伍处于 脆弱状态，效果翻倍。",
-      "sourceHash": "sha256:be3e3c1c811f1c584cc20f64a04fa6480bc91b266786037818f9549728ff3171",
+      "sourceHash": "sha256:a64602d6c0ed8441c1b02b862026de03915d6ffd5dd5a94ec57ac1e2e145c2d5",
       "status": "reference"
     }
   }

@@ -55,6 +55,7 @@
   "profile": {
     "title": "Alva",
     "birthday": "20-Jan",
+    "voiceActor": "Ninomiya Yukino",
     "gender": "Female",
     "height": "5'8''",
     "weight": "143lbs",
@@ -64,7 +65,7 @@
         "kind": "introduction",
         "title": "Basic Information",
         "unlockCondition": "Awakener Level 1",
-        "content": "Alva is very satisfied with her prosthetic limb.\n\n\"After that battle, I never imagined I would stand again. It's an honor to have the chance to fight for justice once more.\"\n\nAs for the low moans coming from the dormitory at midnight, just consider them non-existent when the new sun rises above the horizon."
+        "content": "Alva is very happy with her prosthetic.\n\"After that battle, I never expected to stand again. Getting another chance to fight for what's right is an honor.\"\nAs for the low moans that come from her room at midnight—once the sun clears the horizon, let them be as if they never happened."
       },
       {
         "kind": "story",
@@ -76,20 +77,337 @@
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "Hannah: Ms. Alva, you've been at Mythag University for quite a while. You're very popular; some girls even handed me love letters for you! Want me to read them?\n\nAlva: That's really... cough, I mean, thank you everyone? But wasn't I here to share my day?\n\nHannah: Didn't know the instructor had such a cute side! I might hide outside campus after this interview publishes, to avoid jealous girls! So, back to the point, can you share a day of the charming instructor's life?\n\nAlva: I'm afraid you'll be disappointed; my day is ordinary. I get up at 4 AM for exercises to adapt my leg to activity.\n\nAt 6 AM I go to the cafeteria. Though I don't need to eat as an Awakener, it's a habit.\n\n8-12 AM, I guide investigators in combat, sometimes extra training for Keepers. Afternoon training adjusts with the schedule, sometimes at 1 PM, sometimes at 3 PM.\n\nWeekly, I go to Nautila for prosthetic tuning. Though she forgets things, she does good work; every maintenance lessens my pain.\n\nHannah: What do you do for fun?\n\nAlva: Fun... an unfamiliar concept to me. Recently, I went to the beach with Aurita and the others; spending time with these innocent kids relaxes me. Swimming also benefits physical strength. Back when I was a recruit, my instructor—\nHannah: That's all for today! For more of Alva's stories, stay tuned for the next \"Mythag Daily Share\"!\n\n—Excerpt from Mythag Daily's \"Special Interview Column: Mythag Daily Share\""
+        "content": "Hannah: Ms. Alva, you've been with Mythag University for quite some time now. The students adore you—a good many girls have pushed love letters at me to pass along. Shall I read them out?\nAlva: That's really... ahem. I mean, thank you, everyone? But wasn't I here to talk about my day?\nHannah: Who knew our instructor had such an adorable side! I may have to hide off campus once this runs, or the jealous girls will corner me. All right, back on topic. Would you tell our readers what a day in the life of Mythag's most charming instructor looks like?\nAlva: I'm afraid I'll disappoint you. My day is very ordinary. I'm up at four to train, so the leg gets used to moving.\nAt six I go to the dining hall. An Awakener's body doesn't need food, but I still... call it a habit.\nFrom eight to noon I drill the investigators in combat technique, and sometimes I put the Keeper through extra work. Afternoon training shifts with the class schedule—some days it starts at one, some days at three.\nOnce a week I find time to go see Nautila and have her tune the prosthetic. She forgets things easily, but her work is excellent. After every service, the pain eases a great deal.\nHannah: And what do you do for fun?\nAlva: Fun... that's honestly a bit of a foreign concept to me. Though lately I've gone down to the sea with Aurita and the others. Being around kids that uncomplicated always leaves me relaxed. And swimming does wonders for physical conditioning. Back when I was a recruit, my drill instructor—\nHannah: And that's all we have room for today! If you want to hear more about Ms. Alva's past, keep an eye out for the next issue of \"Daily Life in Mythag\"!\n—Excerpted from \"Daily Life in Mythag,\" a special interview column in the Mythag Daily"
       },
       {
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "Her teenage years were spent in a military camp. \n\nLike all children raised in military camps, she firmly believes in the glory of the legion and regards it as her life. Her world is simple: what the commander acknowledges is right, and what the commander forbids is wrong. \n\n\"Swing your sword towards the enemy; we will grant true freedom to this land; strike down the invading army; do not feel sympathy for them; current sacrifices are all for future stability and prosperity.\"\n\nShe trained under such slogans and entered the battlefield with them. After a desperate rescue mission, she received an injured leg and the title of a war hero. From then on, she retired with medals and became a new recruit instructor, completely unaware of how this injured leg would reveal a new world to her. \n\nHumbled by her injury, Alva angrily left the army. Once on the streets, she truly discovered how the commander's glorious speeches were nothing but lies—liberation was merely a pretext for invasion, and people in foreign lands suffered greatly. \n\nThis was not her ideal nation; this was not a radiant future without blood and tears. \n\nThus, she raised the blade of atonement against her former comrades and vowed to fight for true justice."
+        "content": "She spent her girlhood in an army camp.\nLike every child raised among soldiers, she believed in the glory of the legion without question and made it her whole life. Her world was simple: what the commander approved was right, and what the commander forbade was wrong.\n\"Turn your swords on the enemy, and we will give this land its true freedom. Cut down the armies that march against us, and spare them no pity. What we sacrifice now buys the peace and prosperity of tomorrow.\"\nShe trained on those words, and she went to war on them. One desperate rescue left her with a ruined leg and the title of war hero. Decorated, she was pulled back from the front to train recruits, with no idea what that ruined leg was about to show her about the world.\nWhen her maimed leg was made a thing to sneer at, Alva left the army in a fury. Only out on the streets did she see what the commander's shining speeches had really been: liberation was a pretext for invasion, and in those foreign lands people were being torn apart.\nThis was not the country she had dreamed of. This was not the bright future without blood or tears.\nSo she raised an atoning blade against her old comrades, and swore to fight for justice that was real."
       },
       {
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "Alva had doubted her righteousness, but those bewildered days and nights brought her profound enlightenment.\n\nIllusions are tangible.\n\nThe initial starting point never changed; the justice she fights for is not an organization turned aggressor, not an individual shouting slogans, but a genuine existence within her beliefs.\n\nAll life, all innocence, all dreams, aspirations, and beautiful yearnings can easily turn to ash under gunfire.\n\nWhat is lost in war will never return, like hellish demons devouring all goodness.\n\nThus, those who start wars for selfish desires must also taste the ashes of destruction. There will be true heroes, with noble intentions, selflessly fighting for the bright future of all.\n\nThis is the value called justice.\n\n......\n\nWrong, then correct it.\n\nMake the sacrifices worthwhile, make this phantom pain of severed legs and limbs worthwhile.\n\nIf there is anything unfortunate destroyed, reclaim it with these new prosthetics.\n\nThose small and fragile things will never lose their shine.\n\nEverything is for that truly bloodless, tearless utopia."
+        "content": "It isn't that Alva never doubted her own justice—but those dazed days and nights left her with perfect clarity.\nWhat seems unreal is real.\nWhere she began has never changed. The justice she fights for was never an organization that became an invader, never some man shouting slogans. It stands, plain and upright, inside her own conviction.\n\nEvery life, every innocence, every dream and ambition and small bright hope turns to ash the moment the guns open up.\nWhat war takes never comes back; it gnaws through everything good like a devil out of hell.\nSo those who start wars to feed their own appetites must taste that same annihilation. There will be true heroes, carrying a greater cause, fighting selflessly for a future bright enough for everyone.\nThat is what justice is worth.\n...\n\nWhat's wrong gets corrected.\nThe sacrifices have to be worth something. These severed legs and the phantom ache of what's missing have to be worth something.\nWhatever was destroyed, she will take back with these new limbs.\nThe small, fragile things will never lose their light.\nAll of it for the utopia that truly holds no blood and no tears."
       }
-    ]
+    ],
+    "voiceLines": {
+      "daily": [
+        {
+          "id": "voice-5007",
+          "title": "Awaken",
+          "content": "Need me to accompany you as a guard? If your pursuit is just, I will assist you."
+        },
+        {
+          "id": "voice-6736",
+          "title": "Upgrade: I",
+          "content": "I am more agile now."
+        },
+        {
+          "id": "voice-6735",
+          "title": "Upgrade: II",
+          "content": "Training must not be neglected!"
+        },
+        {
+          "id": "voice-6734",
+          "title": "Upgrade: III",
+          "content": "The blade has not lost its edge yet."
+        },
+        {
+          "id": "voice-5079",
+          "title": "Enlighten: Observe",
+          "unlockCondition": "Unlocks at Enlighten Level 1",
+          "content": "Is this some kind of new technology? My prosthetic limb feels much lighter."
+        },
+        {
+          "id": "voice-6213",
+          "title": "Enlighten: Ponder",
+          "unlockCondition": "Unlocks at Enlighten Level 2",
+          "content": "The honor of being a warrior is being restored."
+        },
+        {
+          "id": "voice-6210",
+          "title": "Enlighten: Reflect",
+          "unlockCondition": "Unlocks at Enlighten Level 3",
+          "content": "Can you believe it? I can feel my broken leg bone healing."
+        },
+        {
+          "id": "voice-6209",
+          "title": "Enlighten: Insight",
+          "unlockCondition": "Unlocks at Enlighten Level 7",
+          "content": "One day, I will return to the battlefield as the leader at the vanguard."
+        },
+        {
+          "id": "voice-6212",
+          "title": "Enlighten: Elevate",
+          "unlockCondition": "Unlocks at Enlighten Level 11",
+          "content": "The day is fast approaching for another expedition, and my blood is boiling with purpose."
+        },
+        {
+          "id": "voice-6211",
+          "title": "Enlighten: Florish",
+          "unlockCondition": "Unlocks at Enlighten Level 15",
+          "content": "Thank you sincerely for your trust in training me to this level. You must also be someone who pursues justice; thus, I will continue to bring glory to our cause here."
+        },
+        {
+          "id": "voice-5064",
+          "title": "Affinity: I",
+          "unlockCondition": "Unlocks at Affinity Level 2",
+          "content": "My title? Are you truly that interested in my personal affairs? You just want to chat... Very well.\nIn the army, we don't differentiate between comrades based on gender—that includes strength, speed, and naturally, hairstyles and titles. Over time, I've grown accustomed to this way of expression."
+        },
+        {
+          "id": "voice-5061",
+          "title": "Affinity: II",
+          "unlockCondition": "Unlocks at Affinity Level 4",
+          "content": "This injured leg? I didn't expect you'd care. I got it on the battlefield before I became an Awakener.\nDon't worry, it doesn't interfere with my combat ability anymore, now that I'm an Awakener.\nDoes it hurt, you ask? No. I haven't thought about it."
+        },
+        {
+          "id": "voice-5062",
+          "title": "Affinity: III",
+          "unlockCondition": "Unlocks at Affinity Level 6",
+          "content": "Sylvia asked about my mental state. You sent her, did you not? I admit the phantom pain flares up occasionally. But don't worry about it. I am your sword, your blade. As long as I can fight for justice, minor pain won't matter."
+        },
+        {
+          "id": "voice-6304",
+          "title": "Affinity: IV",
+          "unlockCondition": "Unlocks at Affinity Level 8",
+          "content": "I got your schedule from Sylvia, and it's too demanding for newcomers. I understand you're doing the right thing, but overburdening rookies might cause unnecessary trouble for the team.\nYou say you're not a rookie? No, I can tell by the look in your eyes; there are many things you haven't experienced yet."
+        },
+        {
+          "id": "voice-5924",
+          "title": "Affinity: V",
+          "unlockCondition": "Unlocks at Affinity Level 10",
+          "content": "After glimpsing the real world beyond the front lines, I once questioned the value of \"heroes.\" But luckily, I met you—honest, brave, and pure. Under your command, I will fight tirelessly for peace and stability. This time, I will secure my redemption."
+        },
+        {
+          "id": "voice-5873",
+          "title": "Chat: Touch",
+          "content": "Show some respect, junior. In the army, seniority is absolute, and orders are followed without exception. Such improper behavior will be punished."
+        },
+        {
+          "id": "voice-5789",
+          "title": "Chat: About @2",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Helot\" or \"Lily\"",
+          "content": "I encountered some unsettling individuals in the corridor. You may need to cooperate with them due to the circumstances, but remain vigilant! The human heart is crueler than war, and the worst betrayals often come from within."
+        },
+        {
+          "id": "voice-6331",
+          "title": "Chat: About Nautila",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Nautila\"",
+          "content": "Every so often, the girl on the motorcycle helps me maintain my prosthetic limb. However, recently, hasn't the frequency of maintenance checks been excessively high?"
+        },
+        {
+          "id": "voice-5654",
+          "title": "Chat: About Sorel",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Sorel\"",
+          "content": "Keeper, I must speak with you. Before we achieve final victory, some individuals should not be so extravagant. Remember, I am not fighting for the luxurious lives of such people!"
+        },
+        {
+          "id": "voice-5311",
+          "title": "Chat: About Dissolution",
+          "content": "War always brings pain, and enduring suffering is a warrior's duty. Even if I lose my hands, my feet, and everything else, I will still fight for you and for justice."
+        },
+        {
+          "id": "voice-5533",
+          "title": "Chat: About Mythag",
+          "content": "Mythag University is no different from the military. Each of us stands on the front line, polishing our weapons and preparing for battle."
+        },
+        {
+          "id": "voice-4962",
+          "title": "Chat: What I Like",
+          "content": "Justice, loyalty, resilience, discipline. These have long been engraved in my heart."
+        },
+        {
+          "id": "voice-6670",
+          "title": "Chat: What I Hate",
+          "content": "I oppose all acts of injustice; betrayal is the worst. In the army, if you cannot or dare not trust your comrades to guard your back, the entire unit will fall apart."
+        },
+        {
+          "id": "voice-5846",
+          "title": "Chat: About the Keeper",
+          "content": "As long as you can uphold this justice, I will always shoulder the duty of the blade."
+        }
+      ],
+      "battle": [
+        {
+          "id": "voice-6691",
+          "title": "Investigation Begins",
+          "content": "It's time to head to the battlefield!"
+        },
+        {
+          "id": "voice-6258",
+          "title": "Investigation Success",
+          "content": "Not bad; this is a warrior's glory!"
+        },
+        {
+          "id": "voice-6021",
+          "title": "Investigation Halted",
+          "content": "Don't fret; scars are a warrior's badge of honor!"
+        },
+        {
+          "id": "voice-5417",
+          "title": "Strike: I",
+          "content": "As you command!"
+        },
+        {
+          "id": "voice-5686",
+          "title": "Defense: I",
+          "content": "Be careful!"
+        },
+        {
+          "id": "voice-5800",
+          "title": "Defense: II",
+          "content": "Don't worry!"
+        },
+        {
+          "id": "voice-5003",
+          "title": "Hit: I",
+          "content": "Useless!"
+        },
+        {
+          "id": "voice-5616",
+          "title": "Hit: II",
+          "content": "(Scornful Endurance)"
+        },
+        {
+          "id": "voice-5001",
+          "title": "Hit: III",
+          "content": "(Exclamation)"
+        },
+        {
+          "id": "voice-5004",
+          "title": "Hit: IV",
+          "content": "(Endure)"
+        },
+        {
+          "id": "voice-5242",
+          "title": "Skill: I",
+          "content": "Sound the horn!"
+        },
+        {
+          "id": "voice-5387",
+          "title": "Skill: II",
+          "content": "For peace!"
+        },
+        {
+          "id": "voice-5675",
+          "title": "Rouse",
+          "content": "Fight to the end!"
+        },
+        {
+          "id": "voice-6762",
+          "title": "Exalt",
+          "content": "The light of justice is lit here!"
+        },
+        {
+          "id": "voice-54622",
+          "title": "Over-Exalt",
+          "content": "In the abyss... there will be a light of justice."
+        }
+      ],
+      "traphase": [
+        {
+          "id": "traphase-100057",
+          "title": "Opening",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "I am prepared for battle at any time."
+        },
+        {
+          "id": "traphase-99763",
+          "title": "Chat: About Ogier",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Ogier, seize the moment! Don't hold back. Remember what you learned in the special training class!",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0004",
+              "lineId": "traphase-99763"
+            },
+            {
+              "awakenerId": "awakener-0038",
+              "lineId": "traphase-99928"
+            }
+          ]
+        },
+        {
+          "id": "traphase-100073",
+          "title": "Chat: About Uvhash",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Turning a warrior into such an existence is a desecration of the military.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0004",
+              "lineId": "traphase-100073"
+            },
+            {
+              "awakenerId": "awakener-0051",
+              "lineId": "traphase-99999"
+            }
+          ]
+        },
+        {
+          "id": "traphase-100012",
+          "title": "Chat: About Nautila",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Thank you for your concern, but didn't we just perform daily maintenance two days ago?",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0036",
+              "lineId": "traphase-99747"
+            },
+            {
+              "awakenerId": "awakener-0004",
+              "lineId": "traphase-100012"
+            }
+          ]
+        },
+        {
+          "id": "traphase-99959",
+          "title": "Chat: About Winkle",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "I don't understand the purpose of your request, but I'm more than willing to lend a hand.",
+          "exchange": [
+            {
+              "awakenerId": "awakener-0053",
+              "lineId": "traphase-100055"
+            },
+            {
+              "awakenerId": "awakener-0004",
+              "lineId": "traphase-99959"
+            }
+          ]
+        },
+        {
+          "id": "traphase-99828",
+          "title": "Thinking",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Adjust the layout now, based on the battle situation."
+        },
+        {
+          "id": "traphase-100035",
+          "title": "Urging",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Seize the moment, the battlefield waits for no one."
+        },
+        {
+          "id": "traphase-100113",
+          "title": "Fatal Blow",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "With this one strike!"
+        },
+        {
+          "id": "traphase-100019",
+          "title": "Blunder",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "It seems this tactic failed us."
+        },
+        {
+          "id": "traphase-100197",
+          "title": "Death",
+          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "content": "Failure is a common occurrence in war..."
+        }
+      ]
+    }
   }
 }

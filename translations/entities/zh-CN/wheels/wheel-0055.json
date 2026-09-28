@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者释放狂气爆发后，其本回合暴击伤害提高 60% ，手中所有装备者的卡牌都有 35% 概率本回合内算力消耗降低 1 点。",
-      "sourceHash": "sha256:075bfee16a907a66708b624c9b9b183e85e8f16124dedf6a03c7f322563b414c",
+      "sourceHash": "sha256:7a1908a90361dca78ad22142b4a505c451cc70c643d882eabfa58e37c0a9e1de",
       "status": "reference"
     }
   }

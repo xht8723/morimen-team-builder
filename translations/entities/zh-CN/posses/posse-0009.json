@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "获得 25% 临时暴击率和 x 点临时力量。若在首领战中且本回合尚未打出过任何牌，则尝试触发 1 次死亡抵抗，若成功则获得 x 点护盾，此效果只能触发 1 次。",
-      "sourceHash": "sha256:3acc961ac9b2bf63cb8be521bac2c3017ef76d3545bd20cb3f777112a80cc9ec",
+      "sourceHash": "sha256:c1dff920c662c69dcab6910d11bd71869a9b6abb2994cc4b5922b46af1d78dd6",
       "status": "reference"
     }
   }

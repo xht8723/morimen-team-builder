@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "装备者造成的中毒、获得的狂气和生命回复各提高 10%。装备者释放狂气爆发后，获得等同于本次狂气爆发消耗狂气 20% 的狂气。（包括本命轮在内的狂气获取加成会影响该数值。）",
-      "sourceHash": "sha256:ec2c1567fea85df08e890d71d4c5469d56d057185c8530d4fbc8e3b413cd9d93",
+      "sourceHash": "sha256:e5e3805676a19ca5dd61bf08ae9dd6bb7dbb08b976460e6e7004093ca4e1edce",
       "status": "machine"
     }
   }

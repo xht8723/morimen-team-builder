@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者造成的护盾提高 15%，并且造成护盾时，己方全员获得 8% 临时暴击率，每回合最多生效 2 次。若当前界域为「深海」，每当有 1 条触腕攻击时，装备者获得 1 点狂气，每回合最多获得 10点。",
-      "sourceHash": "sha256:11fd161c9fddefcdcf4f6b84e19be325d954278f3d48ec87eaaeab9b74d1d7bc",
+      "sourceHash": "sha256:eb406371a51c438a09f02cd8c5567958d9197095a3df662785c250a7a1a368fa",
       "status": "reference"
     }
   }

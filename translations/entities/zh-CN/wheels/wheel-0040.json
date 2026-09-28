@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "探索开始时，将 1 张附加销毁的「银钥曦光」洗入抽牌堆。每次释放钥令后，装备者暴击伤害提高 5%。每次装备者造成主动伤害时，本回合暴击率提高 8%，并获得等同于装备者银钥充能 80% 的银钥能量，每回合最多生效 5 次。",
-      "sourceHash": "sha256:323bbd9a56b4f09655e1ae1d67d3ef3fb1502445c4dd873d2f61d8f46a766709",
+      "sourceHash": "sha256:2cac27456c5052ba8baaea717975546badc90993a3ab457859da84e46bb68f4c",
       "status": "machine"
     }
   }

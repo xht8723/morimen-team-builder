@@ -5,12 +5,12 @@
   "fields": {
     "name": {
       "value": "门扉的答案",
-      "sourceHash": "sha256:6a581ee673ea7751f01aef2c0c7f3b8a79cb586325f866de0e8fe0ed26d56b9b",
+      "sourceHash": "sha256:5e617822b8f4cb6f6f7c9a68ae321c8fb059e7b45061fd40f6adafd9210afc19",
       "status": "reference"
     },
     "description": {
       "value": "发现 3 个随机的钥令，选择其中 1 个触发其效果并获得 200 点银钥能量。",
-      "sourceHash": "sha256:a0ead7c67a5a79b492929c3f38ed60aa3a4ca7bc7a504298316a0c36984222c8",
+      "sourceHash": "sha256:e7272da912020ec678f03882818dde9cf670a1fe4799117e539106a0986976c0",
       "status": "reference"
     }
   }

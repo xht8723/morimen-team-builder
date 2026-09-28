@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者造成的 中毒提高 12%。「打击」对目标敌人造成等同于攻击力 15% 的 中毒。该效果每回合最多生效 3 次。",
-      "sourceHash": "sha256:a765a3126c4d580a9b3542fcd5dc387d270cb52356d990d2bfae8d6a0bb8d51b",
+      "sourceHash": "sha256:98dcc9dc4acd27e45667ada00f9dcac796e71ee90245ec51c4f40996669352ed",
       "status": "reference"
     }
   }

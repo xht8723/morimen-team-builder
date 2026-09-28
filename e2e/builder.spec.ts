@@ -4,7 +4,7 @@ async function importSampleTeam(page: Page) {
   await page.getByRole("button", { name: "Import" }).click();
   await page
     .getByRole("textbox", { name: "Morimens share code" })
-    .fill("@@xivNuyTxhvRxXro6vBnw2@@");
+    .fill("@@xhvNuyRxhvRxXro6vBnw2@@");
   await page.getByRole("button", { name: "Preview import" }).click();
   await expect(page.getByText("No cross-team conflicts.")).toBeVisible();
   await page.getByRole("button", { name: "Import team" }).click();
@@ -150,7 +150,7 @@ test("browses and copies recommended teams without changing the builder", async 
   await firstCard.getByRole("button", { name: "Copy code" }).click();
   await expect(firstCard.getByRole("button", { name: "Copied" })).toBeVisible();
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
-    "@@xsV3lzcXxJy5yi7aabkka7@@",
+    "@@xqV3ly9XxJy1yi7aabkka7@@",
   );
 
   await page.getByRole("button", { name: "Switch to Simplified Chinese" }).click();
@@ -261,7 +261,7 @@ test("previews and imports a documented game share code", async ({ page }) => {
 
 test("imports the complete 2.6 lineup with localized working artwork", async ({ page }) => {
   await page.getByRole("button", { name: "Import" }).click();
-  await page.getByRole("textbox", { name: "Morimens share code" }).fill("@@4aaayjyAzfaaaaaaaaa8@@");
+  await page.getByRole("textbox", { name: "Morimens share code" }).fill("@@4aaayjyAzbaaaaaaaaa8@@");
   await page.getByRole("button", { name: "Preview import" }).click();
   await expect(page.getByText("Caraboo", { exact: true })).toBeVisible();
   await expect(page.getByText("That Which is No Lie", { exact: true })).toBeVisible();
@@ -289,6 +289,40 @@ test("imports the complete 2.6 lineup with localized working artwork", async ({ 
   await expect(page.locator(".loadout-card").nth(0)).toContainText("恬美真相");
   await expect(page.locator(".loadout-card").nth(1)).toContainText("魂灵同调");
   await expect(page.locator(".posse-slot")).toContainText("绝非谎言之物");
+});
+
+test("imports the new Ogier lineup in both languages with working artwork", async ({ page }) => {
+  await page.getByRole("button", { name: "Import" }).click();
+  await page
+    .getByRole("textbox", { name: "Morimens share code" })
+    .fill("@@xsaaazczdzeaaaaaaaaa0@@");
+  await page.getByRole("button", { name: "Preview import" }).click();
+  await expect(page.getByText("Ogier: Oathbound", { exact: true })).toBeVisible();
+  await expect(page.getByText("Pages Ever New", { exact: true })).toBeVisible();
+  await page.getByRole("button", { name: "Import team" }).click();
+
+  await expect(page.locator(".loadout-card").nth(0)).toContainText("Ogier: Oathbound");
+  await expect(page.locator(".loadout-card").nth(0)).toContainText("Ever Sunward");
+  await expect(page.locator(".loadout-card").nth(0)).toContainText("Shadowed by the Past");
+  await expect(page.locator(".loadout-card").nth(1)).toContainText("Darker than Darkness");
+  await expect(page.locator(".posse-slot")).toContainText("Pages Ever New");
+
+  const artwork = page.locator(".loadout-card .entity-artwork img, .posse-slot__icon img");
+  await expect(artwork).toHaveCount(5);
+  for (let index = 0; index < 5; index += 1) {
+    const image = artwork.nth(index);
+    await image.scrollIntoViewIfNeeded();
+    await expect
+      .poll(() => image.evaluate((element: HTMLImageElement) => element.naturalWidth))
+      .toBeGreaterThan(0);
+  }
+
+  await page.getByRole("button", { name: "Switch to Simplified Chinese" }).click();
+  await expect(page.locator(".loadout-card").nth(0)).toContainText("负誓·奥吉尔");
+  await expect(page.locator(".loadout-card").nth(0)).toContainText("向阳而生");
+  await expect(page.locator(".loadout-card").nth(0)).toContainText("往日如影随形");
+  await expect(page.locator(".loadout-card").nth(1)).toContainText("从黑暗到黑暗");
+  await expect(page.locator(".posse-slot")).toContainText("永续新篇");
 });
 
 test("supports a keyboard-first mobile picker flow", async ({ page }, testInfo) => {

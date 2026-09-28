@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者护盾提高 25%，装备者造成追击时 + 40% 临时强效，每回合最多生效 5 次。每当触发维度穿梭时，装备者获得 10 点狂气。",
-      "sourceHash": "sha256:dbd43f7a2a1a9c4b603f3c7ea9be3c1cf69e224da1d0389217caf4b9b551d01d",
+      "sourceHash": "sha256:446def202bf1c6227de46585506d62bba3c63f609ca494a9a5d553b449d764a1",
       "status": "reference"
     }
   }

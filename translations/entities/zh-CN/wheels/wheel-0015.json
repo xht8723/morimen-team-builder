@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者指令卡造成的治疗提高 17%。装备者释放「狂气爆发」前，其他唤醒体获得 6 点狂气。若我方队伍处于 易伤 状态，效果翻倍。",
-      "sourceHash": "sha256:dd7e95f0ee6a1b51d95386204203816d0a594e7a37206e4de00d9b5538b79826",
+      "sourceHash": "sha256:1dc135217daef7dbebc9cd02fdbc32b842962e129f83c3920e68e6e7afaf7e31",
       "status": "reference"
     }
   }

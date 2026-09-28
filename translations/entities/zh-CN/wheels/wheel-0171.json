@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者的力量降低效果提高 35%。本次探索中每击杀 1 个敌人，装备者回合结束时固定回复的狂气 +2，最多叠加 10 次。切换至怒涛姿态后，临时暴击伤害提高基础暴击伤害的 35%，冷却 3 回合。",
-      "sourceHash": "sha256:026465af586cef6b4f1e701bcbaa59df48c86f835ab4ae25206ba988b0601489",
+      "sourceHash": "sha256:6a33eca5000cfdaa8e23c365e3b876850e8806868bc4cabe4e55cf68bf491b2f",
       "status": "machine"
     }
   }

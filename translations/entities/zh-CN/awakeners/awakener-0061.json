@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "awakener-0061",
+  "kind": "awakener",
+  "fields": {
+    "name": {
+      "value": "负誓·奥吉尔",
+      "sourceHash": "sha256:5a70bc745b1c6087a32a80b0ab21edd6f2d04cc0dc94e607e98ef087e9c5d832",
+      "status": "reference"
+    },
+    "description": {
+      "value": "虽然外形相同，但这个少年与人们熟悉的小骑士显然判若两人。\n他眼中的光芒已经消逝，白衣也沾染了污迹。更令人不安的是，他刻意与所有生灵保持距离。\n但不必畏惧。在那可怖的黏液之下，仍跳动着你熟悉的心——它依旧为忠诚与正义而搏动。\n他一度背弃誓言，如今终于重拾信条。\n他将继续抗争：对抗体内回响的另一个声音，也对抗一切威胁他珍视之物的力量。",
+      "sourceHash": "sha256:2da12115b190e1b35cf1893bf0b5a4ce39f9c7632ee9fb5a94c537d3d3348529",
+      "status": "machine"
+    }
+  }
+}

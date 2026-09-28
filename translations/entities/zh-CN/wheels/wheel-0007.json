@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者造成的护盾提高 10%。装备者的「防御」对生命最高敌人造成装备者防御力 24% 的中毒。若当前界域为「血肉」，施加中毒时胚胎融合增加 12%，该效果每回合最多触发 3 次。",
-      "sourceHash": "sha256:8e84320167533cb318b0d41d4f4302a1f7bafc20dbbd132104632fc67ace532c",
+      "sourceHash": "sha256:16d9e216a1f62d80ed3e2ac5fe41127c58c176120632ffb09172f94bf7727fc0",
       "status": "reference"
     }
   }

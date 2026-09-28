@@ -13,7 +13,7 @@ describe("share-code codec", () => {
   });
 
   it("round-trips the documented real-game sample exactly", () => {
-    const sample = "@@xivNuyTxhvRxXro6vBnw2@@";
+    const sample = "@@xhvNuyRxhvRxXro6vBnw2@@";
     const decoded = decodeTeam(sample);
 
     expect(decoded.ok).toBe(true);
@@ -29,7 +29,7 @@ describe("share-code codec", () => {
     team.posseId = "posse-0062";
 
     const encoded = encodeTeam(team);
-    expect(encoded).toEqual({ ok: true, code: "@@4aaayjyAzfaaaaaaaaa8@@" });
+    expect(encoded).toEqual({ ok: true, code: "@@4aaayjyAzbaaaaaaaaa8@@" });
     if (!encoded.ok) return;
 
     const decoded = decodeTeam(encoded.code);
@@ -41,6 +41,27 @@ describe("share-code codec", () => {
     });
     expect(decoded.team.slots[1].wheelIds[0]).toBe("wheel-0177");
     expect(decoded.team.posseId).toBe("posse-0062");
+  });
+
+  it("round-trips the new Ogier, wheels, and posse", () => {
+    const team = createDefaultTeams()[0];
+    team.slots[0].awakenerId = "awakener-0061";
+    team.slots[0].wheelIds = ["wheel-0178", "wheel-0179"];
+    team.slots[1].wheelIds[0] = "wheel-0180";
+    team.posseId = "posse-0063";
+
+    const encoded = encodeTeam(team);
+    expect(encoded).toEqual({ ok: true, code: "@@xsaaazczdzeaaaaaaaaa0@@" });
+    if (!encoded.ok) return;
+    const decoded = decodeTeam(encoded.code);
+    expect(decoded.ok).toBe(true);
+    if (!decoded.ok) return;
+    expect(decoded.team.slots[0]).toMatchObject({
+      awakenerId: "awakener-0061",
+      wheelIds: ["wheel-0178", "wheel-0179"],
+    });
+    expect(decoded.team.slots[1].wheelIds[0]).toBe("wheel-0180");
+    expect(decoded.team.posseId).toBe("posse-0063");
   });
 
   it("rejects trailing data and case-changed tokens", () => {
