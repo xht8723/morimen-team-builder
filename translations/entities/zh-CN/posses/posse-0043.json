@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 x 点护盾和等同于当前护盾 10% 的临时力量。",
-      "sourceHash": "sha256:a4c7f694f267f543c647615dfe6e7945c38561df075311dd441c7860a1fd26b4",
-      "status": "reference"
+      "value": "获得 X 点护盾，再获得相当于当前护盾 10% 的临时力量。数值随原初精通成长。",
+      "sourceHash": "sha256:f713c8f60a91b7d6a679f5c2b86edb2088966dc2eabf0337da4b2e77f700cf35",
+      "status": "machine"
     }
   }
 }

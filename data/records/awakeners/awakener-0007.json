@@ -65,19 +65,19 @@
         "kind": "introduction",
         "title": "Basic Information",
         "unlockCondition": "Awakener Level 1",
-        "content": "Let’s dance! Dance a merry dance, dance a wild dance! Laugh along with her, and stoke the atmosphere to fever pitch.\n\nAnd then—it's time for the star to take the stage.\n\nThere, where the spotlights converge, the mad magician has already slipped her hand into her top hat. As for what she will pull from that endless void—be it a cascade of colorful ribbons, a flock of white doves taking flight, or the razor-sharp claws of some dreadful monster... I'm afraid only she can tell."
+        "content": "Let's dance! Dance a merry dance, dance a wild dance! Laugh along with her, and stoke the atmosphere to fever pitch.\n\nAnd then—it's time for the star to take the stage.\n\nThere, where the spotlights converge, the mad magician has already slipped her hand into her top hat. As for what she will pull from that endless void—be it a cascade of colorful ribbons, a flock of white doves taking flight, or the razor-sharp claws of some dreadful monster... I'm afraid only she can tell."
       },
       {
         "kind": "story",
         "title": "Story: I",
         "unlockCondition": "Affinity Level 3",
-        "content": "April 1, A.F. 3@2, Silver Core Storage and Management Room, Mythag University Awakener Department, Londinium\nSilver Core G411, along with Silver Core G410, was purchased by Lord Dexter from the \"Lady Narcissus.\" The core measures 1.85 cm in length and 0.4 cm at its widest point, with a shape resembling a rhombohedron. Regardless of the angle or position from which it is observed, G411 emits bright yellow rhomboid ripples that radiate outward from the observer's visual focal point.\n\nProlonged observation may cause the observer to experience mental disorientation, diminished emotional responsiveness, and even lead to Puppetman Syndrome (potential symptoms include complete emotional apathy, loss of volition, severe malnutrition or even death resulting from suppressed appetite). Prompt psychological and emotional intervention is required should such symptoms manifest.\n\nAlthough its negative effects are milder compared to most Silver Cores, hermetic containment is strongly advised. Direct observation upon retrieval should be strictly avoided to mitigate the risk of G411-induced affective disorder.\n\n—Excerpt from <Italic:Mythag University Silver Core Storage Records>"
+        "content": "April 1, A.F. 3@2, Silver Core Storage and Management Room, Mythag University Awakener Department, Londinium\nSilver Core G411, along with Silver Core G410, was purchased by Lord Dexter from the \"Lady Narcissus.\" The core measures 0.73 inches in length and 0.16 inches at its widest point, with a shape resembling a rhombohedron. Regardless of the angle or position from which it is observed, G411 emits bright yellow rhomboid ripples that radiate outward from the observer's visual focal point.\n\nProlonged observation may cause the observer to experience mental disorientation, diminished emotional responsiveness, and even lead to Puppetman Syndrome (potential symptoms include complete emotional apathy, loss of volition, severe malnutrition or even death resulting from suppressed appetite). Prompt psychological and emotional intervention is required should such symptoms manifest.\n\nAlthough its negative effects are milder compared to most Silver Cores, hermetic containment is strongly advised. Direct observation upon retrieval should be strictly avoided to mitigate the risk of G411-induced affective disorder.\n\n—Excerpt from <Italic:Mythag University Silver Core Storage Records>"
       },
       {
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "\"Tired of the mundane parks? Bored with dull animal exhibitions? Then come to Casiah's Magical Carnival! For kids who love animals, there are tenor-singing lions, ballet-dancing flamingos, acrobatic elephants, and the world's one and only donkey tamer! For couples looking to rekindle the spark, try our unique Live-Horse Carousel for a rare romantic experience! And for the brave souls who crave genuine thrills in their lives, we dare you to challenge the Mirror Maze, hand-designed by the carnival's very own mistress! If you manage to take away those 41 mischievous visitors who never came out, you can win great prizes!\n\nBesides these exclusive entertainment facilities, Magician Casiah will usher you into a spectacular world of revelry, featuring sawing-in-half illusions, human vanishings, extreme escapes, and more magic! Lucky audience members may even be invited on stage to experience Master Casiah's exquisitely refined cutting techniques up close and personal. Guaranteed to shatter your perception of reality and render your ordinary daily life utterly flavorless! And best of all? Every last bit of it is absolutely free—FREE! Your joy is all the reward Master Casiah could ever ask for!\n\nTo all at the Mythag—Master Casiah will be waiting for you this weekend on the open ground behind the cafeteria. Don't you dare miss it!\n\nNote: Once entering the carnival, attendees must fully experience it; mid-way exits are not allowed. Those with low stress tolerance or fragile mental and cardiac conditions should enter with extreme caution.\n\nThe carnival is not responsible for any symptoms such as loss of appetite, missing limbs, lost eyes, or abdominal ruptures that occur afterward.\"\n\n—<Italic:Grand Opening: Master Casiah’s Magical Carnival!>"
+        "content": "\"Tired of the mundane parks? Bored with dull animal exhibitions? Then come to Casiah's Magical Carnival! For kids who love animals, there are tenor-singing lions, ballet-dancing flamingos, acrobatic elephants, and the world's one and only donkey tamer! For couples looking to rekindle the spark, try our unique Live-Horse Carousel for a rare romantic experience! And for the brave souls who crave genuine thrills in their lives, we dare you to challenge the Mirror Maze, hand-designed by the carnival's very own mistress! If you manage to take away those 41 mischievous visitors who never came out, you can win great prizes!\n\nBesides these exclusive entertainment facilities, Magician Casiah will usher you into a spectacular world of revelry, featuring sawing-in-half illusions, human vanishings, extreme escapes, and more magic! Lucky audience members may even be invited on stage to experience Master Casiah's exquisitely refined cutting techniques up close and personal. Guaranteed to shatter your perception of reality and render your ordinary daily life utterly flavorless! And best of all? Every last bit of it is absolutely free—FREE! Your joy is all the reward Master Casiah could ever ask for!\n\nTo all at the Mythag—Master Casiah will be waiting for you this weekend on the open ground behind the cafeteria. Don't you dare miss it!\n\nNote: Once entering the carnival, attendees must fully experience it; mid-way exits are not allowed. Those with low stress tolerance or fragile mental and cardiac conditions should enter with extreme caution.\n\nThe carnival is not responsible for any symptoms such as loss of appetite, missing limbs, lost eyes, or abdominal ruptures that occur afterward.\"\n\n—<Italic:Grand Opening: Master Casiah's Magical Carnival!>"
       },
       {
         "kind": "story",
@@ -146,7 +146,7 @@
         },
         {
           "id": "voice-5583",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "Hehe, do you want to see a universe being destroyed? Oh, it's too late to back out now!"
         },
@@ -206,7 +206,7 @@
         {
           "id": "voice-5947",
           "title": "Chat: About Dissolution",
-          "content": "A hollow? I often create similar stuff during telekinesis. The ones I make link to another dimension; would the Dissolution ones do the same?"
+          "content": "A hollow? I make hollows like that all the time when I pull things out of thin air! The ones Casiah makes link to another dimension. Do the Dissolution ones, too?"
         },
         {
           "id": "voice-6612",
@@ -226,7 +226,7 @@
         {
           "id": "voice-5957",
           "title": "Chat: About the Keeper",
-          "content": "I know, you're a special audience. I can't just zap you into another dimension; that would cause big trouble. Hey, have you ever done that to someone else? You mustn't ask, it is my secret!"
+          "content": "I know, you're a special audience member. I can't just zap you off to another dimension. That would get me into big trouble. Huh? Have I ever done it to anyone else? Ugh, don't ask! That's a secret!"
         }
       ],
       "battle": [
@@ -305,13 +305,13 @@
         {
           "id": "traphase-100134",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Boom—Master of Magic makes his grand entrance!"
         },
         {
           "id": "traphase-99937",
           "title": "Chat: About Daffodil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Got it, Manager! Casiah will do as you say!",
           "exchange": [
             {
@@ -327,7 +327,7 @@
         {
           "id": "traphase-100185",
           "title": "Chat: About Winkle",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Huh? Magic is just something to make everyone laugh. Casiah can't do anything that impressive.",
           "exchange": [
             {
@@ -343,7 +343,7 @@
         {
           "id": "traphase-100176",
           "title": "Chat: About Clementine",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh? Am I supposed to be angry here? Even if you say that, I don't feel anything at all.",
           "exchange": [
             {
@@ -359,7 +359,7 @@
         {
           "id": "traphase-99881",
           "title": "Chat: About Wanda",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Wow, you're going to teach Casiah fear? I want to try, I want to try!",
           "exchange": [
             {
@@ -375,31 +375,31 @@
         {
           "id": "traphase-99992",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Can you guess which hat has the ball hidden underneath?"
         },
         {
           "id": "traphase-99803",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Come on, take a guess! Magic loses its meaning without audience interaction!"
         },
         {
           "id": "traphase-99983",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Let me draw back the curtain on this performance!"
         },
         {
           "id": "traphase-99767",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oops, that was close! Almost got caught!"
         },
         {
           "id": "traphase-100199",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh no, my performance..."
         }
       ]

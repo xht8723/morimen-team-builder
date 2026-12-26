@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：探索中视野+1，地图视野全开后获得 30 点黑印。首领战开始时，虚弱和易伤所有敌人 1 回合。在星辰篇中，效果改为「使装备者的维度影像造物出现的可能性提高100%」。",
-      "sourceHash": "sha256:8fe47bb5f1a861f8ef74be11ac276cc6e531b4aea8e88f2f76feeafb4e92c84f",
-      "status": "reference"
+      "value": "队伍唯一：探索中视野+1，地图视野全开后获得 30 点黑印。首领战开始时，虚弱和易伤所有敌人 1 回合。在星辰篇中，效果改为装备者的维度影像造物出现概率提高 100%，且「深海」套装计数 +1。",
+      "sourceHash": "sha256:3d656638aab47fc7dd9cc91c1d3d52317063bd526415bc970230cd62e16bdf5d",
+      "status": "machine"
     }
   }
 }

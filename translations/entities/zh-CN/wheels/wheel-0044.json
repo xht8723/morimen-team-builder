@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：「融痕」和「灰烬遗迹」刷新后使装备者获得 45 点狂气。",
-      "sourceHash": "sha256:cdbf02e639e1183a52e80176eacb7cb1b0ba847c0169ef5dbae0a5a82c8521c3",
-      "status": "reference"
+      "value": "队伍唯一：「融痕」和「灰烬遗迹」刷新后使装备者获得 50 点狂气。",
+      "sourceHash": "sha256:5a0187c1d5a11bf8262b488e0a3c90ecf00e9b198334bf500ba68e18db38821d",
+      "status": "machine"
     }
   }
 }

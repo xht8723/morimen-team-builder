@@ -9,8 +9,8 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 Arg1 点反击，并使所有敌人暂时降低 Arg2 点力量。若当前处于「超维回合」，则不再降低力量，改为对所有敌人触发 100% 反击。数值随原初精通成长。",
-      "sourceHash": "sha256:6c90ce2b8e20944c9093847f38374ff395cf73453b57ea475f478f3e10a0f1eb",
+      "value": "获得 X 点反击，使所有敌人的力量临时降低 X 点。若处于超维回合，改为对所有敌人触发 100% 反击，不再降低力量。旺达获得 2 层梦引。数值随原初精通成长。",
+      "sourceHash": "sha256:f86fd737cd00a35697e04056d6d1f2c64632749518fbc1309ade1b5cbe6b2b65",
       "status": "machine"
     }
   }

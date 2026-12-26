@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者的「打击」有 100% 概率获得 1 算力并触发所有敌人 10% 的中毒，若当前界域为「深海」，触发该效果时使 1 条触腕攻击 1 次。该效果单个回合只生效 1 次。",
-      "sourceHash": "sha256:9a2aa2910233abb5199afa8b9b9c1aa495ae9a91a06948d29b4bd35a270408e6",
+      "sourceHash": "sha256:c338d92bfd505335acbd22ee1844ec7c61c5a831eb3c434d0a073c240587b709",
       "status": "reference"
     }
   }

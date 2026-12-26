@@ -9,8 +9,8 @@
       "status": "reference"
     },
     "description": {
-      "value": "选择一名唤醒体获得 Arg1 点狂气，其他唤醒体获得 Arg2 点狂气。若「涡流」在队伍中，她会释放追击「涡！流！弹！」。数值随原初精通成长。",
-      "sourceHash": "sha256:bcf3a9b7d512f45e380990b66f770fa25d1fb7996eec71bc4498e44090c2a662",
+      "value": "选择 1 名唤醒体获得 15 点狂气，其他唤醒体各获得 5 点狂气。莫丝在队时发动追击「涡！流！弹！」。数值随原初精通成长。",
+      "sourceHash": "sha256:231cbafabebf6c11b6c660670bfd76c56d693c3d16bdf332674d17059a8aecda",
       "status": "machine"
     }
   }

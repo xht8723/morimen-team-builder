@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者造成的护盾和反击提高 10%。每当受到攻击时，有 100% 概率使所有唤醒体获得 1 点狂气。",
-      "sourceHash": "sha256:b66ef07a9e2a1ddd3f9951ba313fc174b59a849487688f4cd0758d4d94a3c67e",
-      "status": "reference"
+      "value": "队伍唯一：装备者造成的护盾和反击提高 10%。每当受到攻击时，有 100% 概率使所有唤醒体获得 1 点狂气。若由「旺达」装备，调查成功后获得的同调率提高 25%，该加成在「燃烧的群宴」活动期间翻倍。",
+      "sourceHash": "sha256:023af22117f56e20888fb23204f6aabc27684f98f449c04e03b6eaa1685b7d61",
+      "status": "machine"
     }
   }
 }

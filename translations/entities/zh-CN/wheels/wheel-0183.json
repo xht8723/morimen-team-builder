@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0183",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "伊玛戈的诊室",
+      "sourceHash": "sha256:cbea918d811ccc8852aac2d1aaa4c4a527f0516ffbe603eac25a37fd10db035b",
+      "status": "reference"
+    },
+    "description": {
+      "value": "队伍唯一：探索开始时，将 1 张衍生卡「伊玛戈的诊室」加入牌库。关联衍生卡「昆虫标本」。",
+      "sourceHash": "sha256:8a0c45d7691a398beedc0b32e06228698fc7a1e6210ae149494015a234b4e0e9",
+      "status": "machine"
+    }
+  }
+}

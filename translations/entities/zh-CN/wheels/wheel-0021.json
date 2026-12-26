@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者造成的护盾提高 20%。回合开始时，保留 50% 剩余护盾，保留的护盾至多为 20% 最大生命护盾。",
-      "sourceHash": "sha256:e858bde8f486a39cd06defa373419c6de48e25ae46d71d6971c1e1997655470d",
-      "status": "reference"
+      "value": "队伍唯一：装备者造成的护盾提高 20%。回合开始时保留 50% 的剩余护盾，最多保留相当于最大生命 20% 的护盾。",
+      "sourceHash": "sha256:76ffd5043d7fed16a60eb0d2749c849703f3131b2e625aaceb2921d5153c3578",
+      "status": "machine"
     }
   }
 }

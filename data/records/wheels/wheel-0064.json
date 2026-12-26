@@ -10,16 +10,19 @@
   "assets": {
     "icon": "asset-wheel-0064-icon"
   },
+  "availabilityType": "PERMANENT",
+  "hasShopSource": false,
+  "acquisitionSource": "Included in the permanent Wheel summon pool.",
   "rarity": "R",
   "realm": "NEUTRAL",
   "mainstatKey": "SIGIL_YIELD",
   "lineupToken": "xp",
-  "descriptionTemplate": "{Team Unique}: D-Mark Store refresh attempts +1, refresh cost reduced by [StateArg1] Black Sigils. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\"",
+  "descriptionTemplate": "{Team Unique}: {D-Mark} Store refresh attempts +1, refresh cost reduced by [StateArg1] {plural:[StateArg1]|Black Sigil|Black Sigils}. In {Astral Reign}, this effect changes to \"Increases the chance for the wielder's Dimensional Image Relic to appear by 100%.\" In {Astral Reign}, also increase the Dominion set count by 1.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["2", "3", "4", "5"]
     }
   },
-  "lore": "After a great many years of amassing tremendous power, we hereby declare—"
+  "lore": "Ages of labour, oceans of knowledge. Now, we hereby decree—"
 }

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "选择一名唤醒体，使其指令卡暴击率和暴击伤害临时提高 15% 并获得 15 点狂气。若「莉兹」在队伍中，还会将 1 张附加消耗的「腐化绿炎」置入手中。",
-      "sourceHash": "sha256:46856823882234bc7fd9dfe722b9163f3d3b880dafb192f9facb0881615cb301",
-      "status": "reference"
+      "value": "选择 1 名唤醒体获得 15 点狂气，其指令卡本回合暴击率和暴击伤害各提高 25%。若莉兹在队，将 1 张附加消耗的「腐化绿炎」置入手中。数值随原初精通成长。",
+      "sourceHash": "sha256:6ba2377a1378f912d04c3ecdd09968acc738ee5ba2b260f673e44d8d3e27f134",
+      "status": "machine"
     }
   }
 }

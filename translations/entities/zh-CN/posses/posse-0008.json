@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "所有唤醒体获得 15 点狂气，下回合开始时，获得 5% 最大生命献祭战斗结束时，剩余的献祭层数会继承至下一场战斗。。",
-      "sourceHash": "sha256:006c82ab1ea05ff3cc678770404c254e2484f63d9148536fa31ae31f1506ee75",
-      "status": "reference"
+      "value": "所有唤醒体各获得 15 点狂气，承受相当于最大生命 5% 的延迟献祭。墨菲在队时，抽 1 张「螺湮逆流」。数值随原初精通成长。",
+      "sourceHash": "sha256:1c35fd72a9e2b2099fa84768b5ae9e17c449efea7b02fe7018ba5a6abe3746ae",
+      "status": "machine"
     }
   }
 }

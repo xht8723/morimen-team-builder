@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "3件套： 暴击率 +4.8% 6件套： 装备者造成伤害时获得 35 点银钥能量，若造成暴击伤害，改为获得 70 点银钥能量，每回合最多触发 3 次。",
-      "sourceHash": "sha256:5eb50b51abefbb16711c2da3d36eee0924310ce8df00ed84a293b09577037ecc",
-      "status": "reference"
+      "value": "3件套：暴击率 +4.8%。6件套：装备者造成主动伤害时获得 70 点银钥能量，每回合至多触发 3 次。",
+      "sourceHash": "sha256:7e1cfd7c5a1b3e752c27929abac0028bd32164458b2678449c71db5e5117c385",
+      "status": "machine"
     }
   }
 }

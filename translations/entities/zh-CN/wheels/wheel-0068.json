@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：关卡开始后，获得 1000 点银钥能量。首领战开始后，获得 2 点算力。在星辰篇中，效果改为「使装备者的维度影像造物出现的可能性提高100%」。",
-      "sourceHash": "sha256:37d070faafa29708e54f7c147b4d7c6a7db22ac580970a5ef07790aa6c3ed6fe",
-      "status": "reference"
+      "value": "队伍唯一：关卡开始后，获得 1000 点银钥能量。首领战开始后，获得 2 点算力。在星辰篇中，效果改为装备者的维度影像造物出现概率提高 100%，且「凋亡」套装计数 +1。",
+      "sourceHash": "sha256:62a32afc9fa6e5f40be43f4515b951d6800df4a8b74394777d3ebe6ea64e2c72",
+      "status": "machine"
     }
   }
 }

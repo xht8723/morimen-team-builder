@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者银钥充能、狂气爆发造成的最终伤害、护盾提高 8%。",
-      "sourceHash": "sha256:60f4efb80aa9513dc05fa84c6a7f5385145e48995e0658d9861b8695ede8f331",
-      "status": "reference"
+      "value": "队伍唯一：装备者银钥充能、狂气爆发造成的最终伤害、护盾提高 8%。若由「诞妄·墨菲」装备，调查成功后获得的同调率提高 25%，该加成在「神诞的祭礼」活动期间翻倍。",
+      "sourceHash": "sha256:630a61f404356d408c0cd5b7aa1e559989d9470e7432f8b192c026991a3ba45a",
+      "status": "machine"
     }
   }
 }

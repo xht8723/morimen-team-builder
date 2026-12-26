@@ -10,12 +10,15 @@
   "assets": {
     "icon": "asset-wheel-0028-icon"
   },
+  "availabilityType": "LIMITED_ASTRAL_REIGN",
+  "hasShopSource": false,
+  "acquisitionSource": "Astral Reign signature Wheel; featured in certain limited Wheel banners.",
   "rarity": "SSR",
   "realm": "CHAOS",
   "mainstatKey": "CRIT_DMG",
   "ownerAwakenerId": "awakener-0027",
   "ownerAwakenerName": "Kathigu-Ra",
-  "lineupToken": "yn",
+  "lineupToken": "ym",
   "descriptionTemplate": "{Team Unique}: The wielder's Base DMG +[StateArg1]%, and {STR} Generation +[StateArg2]%. Whenever one of the wielder's Command Cards is played, gain Temporary {STR} equal to [StateArg3]% of their ATK. (This effect stacks up to 5 times.)",
   "descriptionArgs": {
     "StateArg1": {

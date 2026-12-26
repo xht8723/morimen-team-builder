@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "posse-0065",
+  "kind": "posse",
+  "fields": {
+    "name": {
+      "value": "未曾陷落的王座",
+      "sourceHash": "sha256:4160f4bcee6cb235eb487f18218fca2801b576df3cc0f802152aa131f1377429",
+      "status": "reference"
+    },
+    "description": {
+      "value": "选择手中 1 张非衍生指令卡，使其算力消耗降低 1，下次打出前获得保留和预备 1。神王·图鲁在场时，获得 15 点狂气，本回合下次共振效果翻倍。退场时，下次「星潮奔涌」额外命中 3 次。",
+      "sourceHash": "sha256:83c17de6a94d130fd2a997f0f2e370b457a74d1521697fee91181a8c973a5899",
+      "status": "machine"
+    }
+  }
+}

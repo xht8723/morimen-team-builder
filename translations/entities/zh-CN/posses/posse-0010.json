@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "从抽牌堆中抽 3 张算力消耗最低的卡牌。若当前界域为「深海」，则额外使触腕伤害提高 x 点。",
-      "sourceHash": "sha256:af9643d4fb1e269ccc3de65da786611596f5e7bf427d79fe03ab22e99478f27d",
-      "status": "reference"
+      "value": "从抽牌堆中抽取算力消耗最低的 3 张牌。若界域包含「深海」，触腕伤害提高 X 点。奥瑞塔本回合下一次「腺体分裂」额外生效 2 次。数值随原初精通成长。",
+      "sourceHash": "sha256:8f07fd06ffba972655a7c85310f037a1c577fcc5a4711acb59c49e7c2080317a",
+      "status": "machine"
     }
   }
 }

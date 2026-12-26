@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "获得 Arg1 点力量。数值随原初精通成长。",
-      "sourceHash": "sha256:087dedc925f02dbce0135506b09aabab57766fbf99153d74248bd1a9d22f0c0c",
+      "value": "获得 X 点力量。数值随原初精通成长。",
+      "sourceHash": "sha256:00dfa2ad909f33d8505d0672e66d9621b02b6b8f277c08906354c0f02307211c",
       "status": "machine"
     }
   }

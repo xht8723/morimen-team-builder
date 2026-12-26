@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：战斗开始时，装备者获得等同于 100% 装备者狂气回充的狂气。装备者每场战斗首次释放狂气爆发后，重复一次该效果。",
-      "sourceHash": "sha256:caa9d0021573412c38ce66dcd58323da7464592b4947fba76f4ac6e9d2effe42",
-      "status": "reference"
+      "value": "队伍唯一：战斗开始时，装备者获得等同于 100% 装备者狂气回充的狂气。装备者每场战斗首次释放狂气爆发后，重复一次该效果。若由「熔毁·朵尔」装备，调查成功后获得的同调率提高 25%，该加成在「半步之隔」活动期间翻倍。",
+      "sourceHash": "sha256:097ddf4e0f52ac30536ff42f48c315ccd54a26984478780ae5beb2cf1781c8fd",
+      "status": "machine"
     }
   }
 }

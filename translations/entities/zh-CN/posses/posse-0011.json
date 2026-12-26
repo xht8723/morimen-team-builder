@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "选择 1 名唤醒体使其获得 20 点狂气，获得 x 点力量，若当前界域为「血肉」，额外使胚胎融合 +20，但失去 10% 当前生命。",
-      "sourceHash": "sha256:5c9b596ca33ab24fa996850525a38d255423a70eed65615b5dc2b96fa717f1a6",
-      "status": "reference"
+      "value": "选择 1 名唤醒体获得 20 点狂气，获得 X 点力量。若界域包含「血肉」，消耗 10% 生命，胚胎融合 +40。尤乌哈希本场战斗后续的「血与沙的赞歌」额外获得 1 倍力量倍率。数值随原初精通成长。",
+      "sourceHash": "sha256:000e16da6b569178ec271c56869cd1b2ed095d03f08b25d8daa4dc379dab6c83",
+      "status": "machine"
     }
   }
 }

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "抽 1 张牌并使其算力消耗 -1，若抽到指令卡则使其拥有者获得 25% 临时暴击伤害。若「波吕克斯」在队伍中，获得 5 层罪印。",
-      "sourceHash": "sha256:2ccc7784125aa1cf24e9869de672516ce7158c583e31a06e4642ff273019fee6",
-      "status": "reference"
+      "value": "抽 1 张牌，使其算力消耗降低 1。若为指令卡，其所属唤醒体获得 25% 临时暴击伤害。波吕克斯获得 5 层罪印。数值随原初精通成长。",
+      "sourceHash": "sha256:109e259c925e1429cb94c233b1315820d156592543696badaf609cf848f524c4",
+      "status": "machine"
     }
   }
 }

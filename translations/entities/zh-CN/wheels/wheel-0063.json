@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：关卡开始后，所有唤醒体获得 20 点狂气。首领战开始后，抽 2 张牌。在星辰篇中，效果改为「使装备者的维度影像造物出现的可能性提高100%」。",
-      "sourceHash": "sha256:84e463d7b0265da70d3e7153ecef558fef2b07a68681c51964b9462ba57485ba",
-      "status": "reference"
+      "value": "队伍唯一：关卡开始后，所有唤醒体获得 20 点狂气。首领战开始后，抽 2 张牌。在星辰篇中，效果改为装备者的维度影像造物出现概率提高 100%，且「潜能」套装计数 +1。",
+      "sourceHash": "sha256:7c765b550f142900ab47d6eddceb04758e1d55ad2f99682a3ab5492511a98a4d",
+      "status": "machine"
     }
   }
 }

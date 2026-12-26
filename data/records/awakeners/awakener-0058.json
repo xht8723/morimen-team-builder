@@ -12,15 +12,15 @@
   },
   "numericId": 58,
   "ingameId": "O13",
-  "lineupToken": "xo",
+  "lineupToken": "xn",
   "realm": "AEQUOR",
   "rarity": "SSR",
   "type": "WARDEN",
   "availabilityType": "LIMITED_ASTRAL_REIGN",
   "releaseDate": "2026-06-29",
-  "faction": "TBD",
+  "faction": "Out of the Aeon",
   "aliases": ["pontos"],
-  "searchTags": ["STR Down", "Tentacle DMG", "Fixed DMG", "Dispel", "Divine Realm"],
+  "searchTags": ["STR Down", "Tentacle DMG", "Fixed DMG", "Aftershock", "Prepare", "Dispel", "Divine Realm"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 42,
@@ -70,20 +70,20 @@
       {
         "kind": "story",
         "title": "Story: I",
-        "unlockCondition": "Awakener Level 3",
-        "content": "In August of A.F. 2@17, a series of anomalous spiritual events manifested within a three-mile radius of Nara@1Bay.\n@1 recorded emergency calls reported sightings of several individuals, previously registered as deceased, lingering near the ruins of @3. These individuals were later verified to have all perished in the explosion that struck @2 Port Town in 1@19. The cause of that explosion remains unconfirmed to this day, and all individuals involved exhibited varying degrees of amnesia.\n<Italic:\"I saw her, I swear... she was as young as the day we parted. But that's impossible.\">\n<Italic:\"It's been @2 years since she bade me farewell, yet she remained as beautiful as ever. She just stood there on the cliffside with the others, smiling at me from afar.\">\n<Italic:\"...When we are cherished, we will always be granted a second chance. EBWYN@2OS... Ebwy@1noss...\">\nThe recording concluded with an unidentified static resembling the churning of seawater. Twenty hours later, the witness died at home of organ failure at the age of 76.\nThe day after this material reached Mythag University, Irene Caldwell—a retired researcher from the Awakening Studies Department and distant relative of the witness, Chambers Caldwell—received an O-@1 Silver Core that Chambers had delivered to her.\nAccording to Irene, Chambers looked no different from his younger self.\nHe left only one sentence before vanishing:\n\"Please take Him to Mythag. He shall wait there for the last wanderer of Ebwynnos to return.\"\n—Excerpt from <Italic:Mythag University Silver Core Storage Records>"
+        "unlockCondition": "Affinity Level 3",
+        "content": "In August of A.F. 2@17, a series of anomalous spiritual events manifested within a @3-mile radius of Nara@1 Bay.\n@1 recorded emergency calls reported sightings of several individuals, previously registered as deceased, lingering near the ruins of @3. These individuals were later verified to have all perished in the explosion that struck @2 Port Town in 1@19. The cause of that explosion remains unconfirmed to this day, and all individuals involved exhibited varying degrees of amnesia.\n<Italic:\"I saw her, I swear... she was as young as the day we parted. But that's impossible.\">\n<Italic:\"It's been @2 years since she bade me farewell, yet she remained as beautiful as ever. She just stood there on the cliffside with the others, smiling at me from afar.\">\n<Italic:\"...When we are cherished, we will always be granted a second chance. EBWYN@2OS... Ebwy@1noss...\">\nThe recording ended in a burst of unidentified static resembling the churning of seawater. Twenty hours later, the witness died at home of organ failure at the age of 76.\nThe day after this material reached Mythag University, Irene Caldwell—a retired researcher from the Awakener Department and distant relative of the witness, Chambers Caldwell—received an O-@1 Silver Core that Chambers had delivered to her.\nAccording to Irene, Chambers looked no different from his younger self.\nHe left only one sentence before vanishing:\n\"Please take Him to Mythag. He shall wait there for the last wanderer of Ebwynnos to return.\"\n—Excerpt from <Italic:Mythag University Silver Core Storage Records>"
       },
       {
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "Most faculty and students at Mythag are more than happy to seek Pontos’s aid during field missions, and he never hesitates to lend a helping hand.\nGenerous, genial, and dependable—even though he is clearly at serious odds with certain members of Mythag, this Awakener leaves a staggeringly positive first impression.\nHowever, while Pontos has agreed with Mythag to stop expanding the \"population\" of Ebwynnos, a flood of migration applications have poured into the Administration Office following several field operations that ended in \"unconventional ways.\"\nWhile Sylvia conducts group counseling for the applicants, the administration has hastily added two new field regulations:\n1. Except in extreme emergencies, seeking aid from Pontos is strictly prohibited.\n2. Except in extreme circumstances, entry into Ebwynnos is strictly prohibited."
+        "content": "Most faculty and students at Mythag are more than happy to seek Pontos's aid during field missions, and he never hesitates to lend a helping hand.\nGenerous, genial, and dependable—even though he is clearly at serious odds with certain members of Mythag, this Awakener leaves a staggeringly positive first impression.\nHowever, while Pontos has agreed with Mythag to stop expanding the \"population\" of Ebwynnos, a flood of migration applications has poured into the Administration Office following several field operations that ended in \"unconventional ways.\"\nWhile Sylvia conducts group counseling for the applicants, the administration has hastily added two new field regulations:\n1. Except in extreme emergencies, seeking aid from Pontos is strictly prohibited.\n2. Except in extreme circumstances, entry into Ebwynnos is strictly prohibited."
       },
       {
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "Pontos spent a long time tracing the cause of Leisha’s death. She had endured far too many grueling battles and claimed far too many glorious victories—perhaps by poison, perhaps by some obscure sorcery; surely there had to be a reason, a reason for her to fall before such a feeble sea monster.\nIt was only much, much later, when a single strand of silver appeared in the hair of a human companion who had never joined Ebwynnos, that the truth finally dawned on him.\nThe waning stamina, the slowing responses, the unspoken but palpable longing for a peaceful, settled life... it was all so familiar.\nAnd all at once, Pontos understood the name of the enemy that had eluded him all this time: \"Aging.\"\nIt's the reason for Leisha's seclusion, her defeat, and the ruin of everything he might have lived for—it was something so commonplace, yet utterly inexorable.\nBut it mattered no longer. His own destruction had come early, and the power he gained in exchange was more than satisfactory.\nNo matter what unfathomable entity he must serve, whatever the price he must pay, the ravages of time shall never befall Ebwynnos again."
+        "content": "Pontos spent a long time tracing the cause of Leisha's death. She had endured far too many grueling battles and claimed far too many glorious victories—perhaps by poison, perhaps by some obscure sorcery; surely there had to be a reason, a reason for her to fall before such a feeble sea monster.\nIt was only much, much later, when a single strand of silver appeared in the hair of a human companion who had never joined Ebwynnos, that the truth finally dawned on him.\nThe waning stamina, the slowing responses, the unspoken but palpable longing for a peaceful, settled life... it was all so familiar.\nAnd all at once, Pontos understood the name of the enemy that had eluded him all this time: \"Aging.\"\nIt's the reason for Leisha's seclusion, her defeat, and the ruin of everything he might have lived for—it was something so commonplace, yet utterly inexorable.\nBut it mattered no longer. His own destruction had come early, and the power he gained in exchange was more than satisfactory.\nNo matter what unfathomable entity he must serve, whatever the price he must pay, the ravages of time shall never befall Ebwynnos again."
       },
       {
         "kind": "story",
@@ -102,7 +102,7 @@
         {
           "id": "voice-143535",
           "title": "Upgrade: I",
-          "content": "Smart move, kid. The followers of that foreign monster are thick enough to always toss corpses into the sea. That's not an offering. That's littering."
+          "content": "Smart move, little one. The followers of that foreign monster are thick enough to always toss corpses into the sea. That's not an offering. That's littering."
         },
         {
           "id": "voice-143529",
@@ -130,7 +130,7 @@
           "id": "voice-143527",
           "title": "Enlighten: Reflect",
           "unlockCondition": "Unlocks at Enlighten Level 3",
-          "content": "Spirituality gives rise to a new body, which is then filled with a trivial mind. Then those particularlt bright and lively ones will be gathered in one place, forever.\nRemember what I told you? The deepest part of the ocean holds everything... and keeps everything there."
+          "content": "Spirituality gives rise to a new body, which is then filled with a trivial mind. Then the bright and lively ones are gathered in one place, forever.\nRemember what I told you? The deepest part of the ocean holds everything... and keeps everything there."
         },
         {
           "id": "voice-143522",
@@ -146,7 +146,7 @@
         },
         {
           "id": "voice-143501",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "Such a pity. When you change your mind, you know where to find me."
         },
@@ -178,7 +178,7 @@
           "id": "voice-143540",
           "title": "Affinity: V",
           "unlockCondition": "Unlocks at Affinity Level 10",
-          "content": "Hahahaha—alright, alright, don't look at me like that, kid.\nJust some traditions what you call the Elder Gods tend to follow. As for you—no price, no conditions. I'm always on your side."
+          "content": "Hahahaha—alright, alright, don't look at me like that, little one.\nJust some traditions the so-called Elder Gods tend to follow. As for you—no price, no conditions. I'm always on your side."
         },
         {
           "id": "voice-143506",
@@ -187,7 +187,7 @@
         },
         {
           "id": "voice-143518",
-          "title": "Chat: About the Crisis",
+          "title": "Chat: About Dissolution",
           "content": "Erasing memory. Erasing existence. Familiar, isn't it? You know what I mean. Different origins—and yet They always breed in the dark."
         },
         {
@@ -232,7 +232,7 @@
         {
           "id": "voice-143526",
           "title": "Investigation Begins",
-          "content": "Ready, little preys?"
+          "content": "Ready, my little prey?"
         },
         {
           "id": "voice-143519",
@@ -314,43 +314,43 @@
         {
           "id": "traphase-143464",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Only dangerous prey is worth the chase."
         },
         {
           "id": "traphase-143465",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Yeah, that's it. Watch them struggle..."
         },
         {
           "id": "traphase-143459",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Move it. I've got a grand victory feast waiting."
         },
         {
           "id": "traphase-143460",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Submit to the abyss!"
         },
         {
           "id": "traphase-143454",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This shouldn't have happened."
         },
         {
           "id": "traphase-143467",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The abyss... can't be destroyed."
         },
         {
           "id": "traphase-143456",
           "title": "Chat: About Kathigu-Ra",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Yes. And for the cultists, I'm happy to get creative with the interrogation.",
           "exchange": [
             {
@@ -366,7 +366,7 @@
         {
           "id": "traphase-143457",
           "title": "Chat: About Xu",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Don't worry. I'll make sure you all beg for death.",
           "exchange": [
             {
@@ -382,7 +382,7 @@
         {
           "id": "traphase-143455",
           "title": "Chat: About Pandia",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "...I think we have very different ideas about what torture is for.",
           "exchange": [
             {
@@ -398,7 +398,7 @@
         {
           "id": "traphase-143461",
           "title": "Chat: About Vortice",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Well... Guess the deep blue still breeds a pure soul from time to time.",
           "exchange": [
             {
@@ -414,18 +414,8 @@
         {
           "id": "traphase-150090",
           "title": "Chat: About Caraboo",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
-          "content": "A pity, but I believe Ebwynnos is neither in need of, nor lacking in, faith at present.",
-          "exchange": [
-            {
-              "awakenerId": "awakener-0058",
-              "lineId": "traphase-150090"
-            },
-            {
-              "awakenerId": "awakener-0060",
-              "lineId": "traphase-150098"
-            }
-          ]
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
+          "content": "A pity, but I believe Ebwynnos is neither in need of, nor lacking in, faith at present."
         }
       ]
     }

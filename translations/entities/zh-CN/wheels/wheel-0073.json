@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：休息处的回复量提高 40%，选择回复生命后，将 2 张「灵感」加入牌库。在星辰篇中，效果改为「使装备者的维度影像造物出现的可能性提高100%」。",
-      "sourceHash": "sha256:b4bc5d9a132da90e6f5450b79735cb64ebc372d7cd092ca70c4849396bc073c1",
-      "status": "reference"
+      "value": "队伍唯一：休息处的回复量提高 40%，选择回复生命后，将 2 张「灵感」加入牌库。在星辰篇中，效果改为装备者的维度影像造物出现概率提高 100%，且「交融」套装计数 +1。",
+      "sourceHash": "sha256:e1957e75f83a5d973f9dffc52e3d3f200e230327f88e44c205f577a8d455be05",
+      "status": "machine"
     }
   }
 }

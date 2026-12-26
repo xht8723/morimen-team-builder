@@ -18,9 +18,21 @@
   "type": "CHORUS",
   "availabilityType": "LIMITED_ASTRAL_REIGN",
   "releaseDate": "2025-11-24",
-  "faction": "Out of the Aeons",
+  "faction": "Out of the Aeon",
   "aliases": ["murphy: fauxborn", "g-murphy"],
-  "searchTags": ["Tentacle DMG", "Aftershock", "Dispel", "Arithmetica", "Divine Realm", "Draw", "Keyflare", "Lemurian", "Tentacle Generation", "Sacrifice"],
+  "searchTags": [
+    "Tentacle DMG",
+    "Aftershock",
+    "Prepare",
+    "Dispel",
+    "Arithmetica",
+    "Divine Realm",
+    "Draw",
+    "Keyflare",
+    "Lemurian",
+    "Tentacle Generation",
+    "Sacrifice"
+  ],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 24,
@@ -78,13 +90,13 @@
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "After being awakened, Murphy: Fauxborn frequently has a dream of escaping. In the end of that dream, she holds her \"Mother's\" dagger and plunges it through her own chest under the brilliant moonlight. The dream then abruptly ends, and the moment she opens her eyes, they meet the gaze of the ivory statue at the foot of her bed.\n\nIn Mythag, Murphy: Fauxborn acts like a younger version of her \"Nurturer.\" She wears white mourning clothes year-round, rarely laughs or speaks lightly with others. Only when the conversation turns to her preference for sweets does a crack appear in her flawless, saintly facade.\n\n<Italic:(Archivist's Annotation: I hope next time she wishes to enjoy cupcakes, she will ask for it immediately, rather than leaving a note requesting delivery to her room after everyone's afternoon tea has ended.)>\n\nShe maintains a distance from any Awakener with relation to the Seafarers. Unlike her other-world counterpart, she never deliberately avoids contact with them; however, the frozen, emotionless expression and thinly veiled hostility in her sarcasm subconsciously drive away those who don't want a confrontation."
+        "content": "After being awakened, Murphy: Fauxborn frequently has a dream of escaping. At the end of that dream, she holds her \"Mother's\" dagger and plunges it through her own chest under the brilliant moonlight. The dream then abruptly ends, and the moment she opens her eyes, they meet the gaze of the Ivory Sculpture at the foot of her bed.\n\nIn Mythag, Murphy: Fauxborn acts like a younger version of her \"Caregiver.\" She wears white mourning clothes year-round and rarely laughs or speaks lightly with others. Only when the conversation turns to her preference for sweets does a crack appear in her flawless, saintly facade.\n\n<Italic:(Archivist's Annotation: I hope next time she wishes to enjoy cupcakes, she will ask for it immediately, rather than leaving a note requesting delivery to her room after everyone's afternoon tea has ended.)>\n\nShe maintains a distance from any Awakener with relation to the Seafarers. Unlike her other-world counterpart, she never deliberately avoids contact with them; however, the frozen, emotionless expression and thinly veiled hostility in her sarcasm subconsciously drive away those who don't want a confrontation."
       },
       {
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "Murphy: Fauxborn has died once before.\n\nIt was not a willing step through the threshold called \"Divine Descent\"; she witnessed the \"God\" being born from her own chest. How ridiculous: it was a hideous, unconscious, and unknowing mass, yet she was forced to give up her vibrant, splendid life for it.\n\nMore ironically, the twisted fate remained relentless. At the moment the God was born into the world, she accepted the unwilling sacrifice through intense pain. After a long period resembling sleep, Murphy opened her eyes in astonishment, only to find the scene before her identical to her final moments.\n\n\"Murphy\" died. \"Murphy: Fauxborn\" was Awakened.\n\nHer Linker is a squirming blood clot, deaf and mute, that she herself gave birth to.\n\nThe God gives birth to the Princess, the Princess re-conceives the God, and the God reawakens her remains. A pathological fate clings tightly to her, an endless, unbreakable cycle. Her devout mother is ecstatic, the Seafarers prostrate themselves in prayer, and her dignity is restored, more glorious than ever before.\n\nBut the original \"Murphy\" is truly gone forever. The girl who once, with a burst of foolish innocence, attempted to rebel against an unfair destiny, now embraces the crown of vanity she once despised and boards a cruise ship that can never reach the other shore."
+        "content": "Murphy: Fauxborn has died once before.\n\nIt was not a willing step through the threshold called \"Divine Descent\"; she witnessed the \"God\" being born from her own chest. How ridiculous: it was a hideous, unconscious, and unknowing mass, yet she was forced to give up her vibrant, splendid life for it.\n\nMore ironically, the twisted fate remained relentless. At the moment the God was born into the world, she accepted the unwilling sacrifice through intense pain. After a long period resembling sleep, Murphy opened her eyes in astonishment, only to find the scene before her identical to her final moments.\n\n\"Murphy\" died. \"Murphy: Fauxborn\" was Awakened.\n\nHer Linker is a squirming blood clot, deaf and mute, that she herself gave birth to.\n\nThe God gives birth to the Princess, the Princess re-conceives the God, and the God reawakens her remains. A pathological fate clings tightly to her, an endless, unbreakable cycle. Her devout mother is ecstatic, the Seafarers prostrate themselves in prayer, and her dignity is restored, more glorious than ever before.\n\nBut the original \"Murphy\" is truly gone forever. The girl who once, with a burst of foolish innocence, attempted to rebel against an unfair destiny now embraces the crown of vanity she once despised and boards a cruise ship that can never reach the other shore."
       },
       {
         "kind": "story",
@@ -131,7 +143,7 @@
           "id": "voice-5477",
           "title": "Enlighten: Reflect",
           "unlockCondition": "Unlocks at Enlighten Level 3",
-          "content": "The Throne must be built from ancient blue stone mined from the ocean's abyss, and the altar should be coated with the blood of human sacrifices... Now go prepare!"
+          "content": "The Throne must be built from ancient bluestone mined from the abyss, and the altar coated with sacrificial blood... Now go and prepare it!"
         },
         {
           "id": "voice-5478",
@@ -147,7 +159,7 @@
         },
         {
           "id": "voice-5480",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "Finally. Welcome to the ritual where we shall witness His divine birth... What? You say His demise is also destined? ...No! That can't be... I have already made such great sacrifices..."
         },
@@ -173,7 +185,7 @@
           "id": "voice-5949",
           "title": "Affinity: IV",
           "unlockCondition": "Unlocks at Affinity Level 8",
-          "content": "Seeing how deferential you are, I shall grant you an answer. In the beginning, I was indeed reluctant. But I've come to understand: I am only living this extravagant life because of Him. Death is never the end. He will in turn rebirth me, and we shall gain eternal life through this morbid cycle..."
+          "content": "Seeing how deferential you are, I shall grant you an answer. In the beginning, I did struggle against it. But I have come to understand: everything I enjoy comes from Him. Death is not the end. He will give birth to me in turn, and through this morbid cycle we shall live forever..."
         },
         {
           "id": "voice-5948",
@@ -202,7 +214,7 @@
           "id": "voice-6369",
           "title": "Chat: About Tulu",
           "unlockCondition": "Unlocks after acquiring Awakener \"Tulu\"",
-          "content": "Is that boy the fragment of Him? Not bad. He certainly has a regal bearing."
+          "content": "So that boy is a fragment of Him? Not bad. He certainly has a regal bearing."
         },
         {
           "id": "voice-5492",
@@ -234,7 +246,7 @@
         {
           "id": "voice-6154",
           "title": "Investigation Begins",
-          "content": "Hmph. Insolent crudes."
+          "content": "Hmph. How insolent."
         },
         {
           "id": "voice-4944",
@@ -249,7 +261,7 @@
         {
           "id": "voice-5418",
           "title": "Strike: I",
-          "content": "Foolish!"
+          "content": "Fool!"
         },
         {
           "id": "voice-5415",
@@ -316,13 +328,13 @@
         {
           "id": "traphase-120265",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "What triviality makes you dare interrupt the Divine Mother's rest? Present it now."
         },
         {
           "id": "traphase-120263",
           "title": "Chat: About Murphy",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Weak and naive... Just thinking about how foolish I was in the past makes me laugh.",
           "exchange": [
             {
@@ -338,7 +350,7 @@
         {
           "id": "traphase-120245",
           "title": "Chat: About Miryam",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Good. Now why don't you hurry up and hand the victory over to me?",
           "exchange": [
             {
@@ -354,7 +366,7 @@
         {
           "id": "traphase-120267",
           "title": "Chat: About Goliath",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Why would a mediocre talent, who is beneath Miryam, dare to offend the authority of me?",
           "exchange": [
             {
@@ -370,7 +382,7 @@
         {
           "id": "traphase-120282",
           "title": "Chat: About Pickman",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "What is this? Do you plan to you present me with the supreme scroll of a God's Divine Birth?",
           "exchange": [
             {
@@ -386,7 +398,7 @@
         {
           "id": "traphase-120274",
           "title": "Chat: About Castor",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I was once as stubbornly foolish as you. Why do you refuse the great, glorious fate of divine service?",
           "exchange": [
             {
@@ -402,31 +414,31 @@
         {
           "id": "traphase-120264",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "When exactly will He be born...?"
         },
         {
           "id": "traphase-120250",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A bunch of ants. Be quick. I need to go back and rest."
         },
         {
           "id": "traphase-120281",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
-          "content": "Hmph, disrespectful one."
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
+          "content": "Hmph. How insolent."
         },
         {
           "id": "traphase-120273",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "No, my fate shouldn't be this way... Something must have gone wrong!"
         },
         {
           "id": "traphase-120266",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Is this... my fate?"
         }
       ]

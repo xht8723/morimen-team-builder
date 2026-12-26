@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "从抽牌堆中选择 1 张牌加入手中，并使其算力消耗降低 1。",
-      "sourceHash": "sha256:911277056cd984a0895212c3ed8fddc1def926b976f791df6d004cd1d9a92ebb",
-      "status": "reference"
+      "value": "从抽牌堆选择 1 张牌加入手中，其算力消耗降低 1。环行·拉蒙娜获得 1 层负熵。",
+      "sourceHash": "sha256:1d7780fe1291349f87f3bb777681ec5fd9894e3043f1162924c134721fbd6d42",
+      "status": "machine"
     }
   }
 }

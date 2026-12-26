@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "队伍唯一：在「D-Mark」商店首次购买「祈愿」，或在灰烬遗迹首次购买折扣商品时，有 100% 概率不消耗黑印。每次探索仅触发 1 次。",
-      "sourceHash": "sha256:273e86d73bc19e780469398ae7577641f0b924e6c9ff6d2b28f6df5ce82e4743",
+      "value": "队伍唯一：在融痕商店首次购买刻印，或在灰烬遗迹首次购买折扣商品时，有 100% 的概率不消耗黑印。每次探索仅触发 1 次。",
+      "sourceHash": "sha256:607043ccfbfec094e5a0a3060388fd7d123397d1889bf6b787a7e10aa754fb59",
       "status": "machine"
     }
   }

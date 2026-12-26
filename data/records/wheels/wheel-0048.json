@@ -10,11 +10,14 @@
   "assets": {
     "icon": "asset-wheel-0048-icon"
   },
+  "availabilityType": "EVENT",
+  "hasShopSource": false,
+  "acquisitionSource": "Commemorative event mail reward.",
   "rarity": "N",
   "realm": "NEUTRAL",
   "mainstatKey": "KEYFLARE_REGEN",
-  "lineupToken": "ya",
-  "descriptionTemplate": "{Team Unique}: If the wielder is the Awakener \"Ramona,\" the Affinity gained upon completing the stage +[StateArg1]%.",
+  "lineupToken": "x0",
+  "descriptionTemplate": "{Team Unique}: If the wielder is \"Ramona\" the Affinity gained from successful investigations +[StateArg1]%.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "fixed",

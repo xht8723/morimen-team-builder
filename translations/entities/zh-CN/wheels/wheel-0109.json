@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者造成的基础伤害提高 15%。若当前界域为「血肉」，装备者击杀敌方时积攒装备者攻击力 20%的猩红熔炉。",
-      "sourceHash": "sha256:8f0b9df7fc0730469e9a95daf19b10d385b0bca19ea1f6b0989eaa15f9f63e98",
-      "status": "reference"
+      "value": "队伍唯一：装备者造成的基础伤害提高 15%。若当前界域为「血肉」，装备者击杀敌方时积攒装备者攻击力 20%的猩红熔炉。若由「杜勒赛因」装备，调查成功后获得的同调率提高 25%，该加成在「死灵的美学」活动期间翻倍。",
+      "sourceHash": "sha256:d458c7dd4d60342c997f13d195c660e8f91fcdffc0dcaf0cd23b79a57117c2a6",
+      "status": "machine"
     }
   }
 }

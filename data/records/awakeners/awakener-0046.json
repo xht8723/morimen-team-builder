@@ -70,14 +70,14 @@
       {
         "kind": "story",
         "title": "Story: I",
-        "unlockCondition": "Affinity Level 6",
+        "unlockCondition": "Affinity Level 3",
         "content": "No one could point to the exact moment the \"salon\" wove itself into the upper crust of Londinium.\n\nIn this mysterious salon, one won the chance to have a master paint their portrait; another was granted a private supper with the Prime Minister; and yet another even received a promise from the Queen herself.\n\nThe host, the venue, the time—all remain a mystery. People only know that everyone can obtain what they desire most in the salon.\n\nYet none can say what it takes to please the hostess and earn an invitation.\n\nEven Lord Dexter, famous for his social charm, was flatly turned away.\n\n\"Our apologies, sir. The hostess currently prefers the company of artists.\"\n\n\"The nobility? Please await a future invitation.\""
       },
       {
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "It began with nothing more than a glass of grape soda standing in for red wine.\n\nIn an unnoticed corner, Sorel adopted a delicate, pitiable expression, drinking with a mere two or three students.\n\nNext came a modest afternoon tea.\n\nIn the student cafeteria, Sorel politely turned down the macarons offered by the students, her eyes lingering with a hint of genuine affection.\n\nAnd finally, it culminated in a grand salon, and the full blossoming of a rose.\n\nThe lounge was lavished with flowers and jewels; the brilliant rose and young students toasted one another, thoroughly enjoying the elegant gathering.\n\nThe newly appointed Keeper witnessed it all, silently praying that her next move would not be \"to become the principal of Mythag University.\""
+        "content": "It began with nothing more than a glass of grape soda standing in for red wine.\n\nIn an unnoticed corner, Sorel adopted a delicate, pitiable expression, drinking with a mere two or three students.\n\nNext came a modest afternoon tea.\n\nIn the student cafeteria, Sorel politely turned down the macarons offered by the students, her eyes lingering with a hint of genuine affection.\n\nAnd finally, it culminated in a grand salon, and the full blossoming of a rose.\n\nThe lounge was lavishly decorated with flowers and jewels; the brilliant rose and young students toasted one another, thoroughly enjoying the elegant gathering.\n\nThe newly appointed Keeper witnessed it all, silently praying that her next move would not be \"to become the principal of Mythag University.\""
       },
       {
         "kind": "story",
@@ -136,7 +136,7 @@
           "id": "voice-5515",
           "title": "Enlighten: Insight",
           "unlockCondition": "Unlocks at Enlighten Level 7",
-          "content": "Please allow outside guests. I need to host my salons. Tell them to make an exception for me, please?"
+          "content": "Couldn't an exception be made, so that my guests from outside may enter the academy?"
         },
         {
           "id": "voice-5512",
@@ -146,7 +146,7 @@
         },
         {
           "id": "voice-5513",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "My salon is the soil, the garden, where intoxicating beauty and power will flourish..."
         },
@@ -297,20 +297,20 @@
         {
           "id": "voice-54630",
           "title": "Over-Exalt",
-          "content": "Bow down and kiss the tips of my feet!"
+          "content": "Fall at my hem, and kiss my feet!"
         }
       ],
       "traphase": [
         {
           "id": "traphase-100108",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I've made a special effort to dress up, just for you."
         },
         {
           "id": "traphase-99742",
           "title": "Chat: About Karen",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "For Karen to be working this diligently, she must have been receiving quite a few tips from you.",
           "exchange": [
             {
@@ -326,7 +326,7 @@
         {
           "id": "traphase-100103",
           "title": "Chat: About Ryker",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Well, I'm not very fond of smooth-talkers like you.",
           "exchange": [
             {
@@ -342,7 +342,7 @@
         {
           "id": "traphase-99829",
           "title": "Chat: About Daffodil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "They should really bring the nobles from Londinium to your shop to see this. A treasure that no amount of wealth can buy—now that's what true luxury means.",
           "exchange": [
             {
@@ -358,7 +358,7 @@
         {
           "id": "traphase-99813",
           "title": "Chat: About Wanda",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If I may be frank, your approach to power is somewhat too brutal. If one relies solely on violence and fear to build a throne, that throne will inevitably collapse one day, undone by the anger born from the very fear you wield.",
           "exchange": [
             {
@@ -374,7 +374,7 @@
         {
           "id": "traphase-120271",
           "title": "Chat: About Pickman",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "You aspire to host an exhibition? Sorry, but I'm afraid the nobility of Londinium and I find you lacking in talent.",
           "exchange": [
             {
@@ -390,31 +390,31 @@
         {
           "id": "traphase-100044",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ensuring all guests are fully satisfied is the true ability of a salon host."
         },
         {
           "id": "traphase-100202",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Please continue with the banquet. Or is there something I failed to provide as a host?"
         },
         {
           "id": "traphase-100054",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Bow and kiss the hem of my red dress!"
         },
         {
           "id": "traphase-99836",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My clothes got dirty. That's not elegant at all."
         },
         {
           "id": "traphase-99898",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So ruthless... I'll be sure to remember this..."
         }
       ]

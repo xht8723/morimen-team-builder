@@ -9,8 +9,8 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者的「狂气爆发」产生的基础护盾和固定力量提高 15%。",
-      "sourceHash": "sha256:4a084c55108caf675f77dc008ebcdac62b8f77321dc2226ab422e22ed089e86c",
+      "value": "队伍唯一：装备者的「狂气爆发」产生的基础护盾和固定力量提高 15%。若由「负誓·奥吉尔」装备，调查成功后获得的同调率提高 25%，该加成在「倘若荣光不复」活动期间翻倍。",
+      "sourceHash": "sha256:f330923ad7841448e020a42bb1a391957e2c47df16b5bb71055ad2e9574d1110",
       "status": "machine"
     }
   }

@@ -4,7 +4,7 @@ async function importSampleTeam(page: Page) {
   await page.getByRole("button", { name: "Import" }).click();
   await page
     .getByRole("textbox", { name: "Morimens share code" })
-    .fill("@@xhvNuyRxhvRxXro6vBnw2@@");
+    .fill("@@xgvNuyPxhvRxXro6vBnw2@@");
   await page.getByRole("button", { name: "Preview import" }).click();
   await expect(page.getByText("No cross-team conflicts.")).toBeVisible();
   await page.getByRole("button", { name: "Import team" }).click();
@@ -150,7 +150,7 @@ test("browses and copies recommended teams without changing the builder", async 
   await firstCard.getByRole("button", { name: "Copy code" }).click();
   await expect(firstCard.getByRole("button", { name: "Copied" })).toBeVisible();
   expect(await page.evaluate(() => navigator.clipboard.readText())).toBe(
-    "@@xqV3ly9XxJy1yi7aabkka7@@",
+    "@@xpV3ly7XxJyYyh7aabkka7@@",
   );
 
   await page.getByRole("button", { name: "Switch to Simplified Chinese" }).click();
@@ -261,7 +261,7 @@ test("previews and imports a documented game share code", async ({ page }) => {
 
 test("imports the complete 2.6 lineup with localized working artwork", async ({ page }) => {
   await page.getByRole("button", { name: "Import" }).click();
-  await page.getByRole("textbox", { name: "Morimens share code" }).fill("@@4aaayjyAzbaaaaaaaaa8@@");
+  await page.getByRole("textbox", { name: "Morimens share code" }).fill("@@4aaayiyvy0aaaaaaaaa8@@");
   await page.getByRole("button", { name: "Preview import" }).click();
   await expect(page.getByText("Caraboo", { exact: true })).toBeVisible();
   await expect(page.getByText("That Which is No Lie", { exact: true })).toBeVisible();
@@ -295,7 +295,7 @@ test("imports the new Ogier lineup in both languages with working artwork", asyn
   await page.getByRole("button", { name: "Import" }).click();
   await page
     .getByRole("textbox", { name: "Morimens share code" })
-    .fill("@@xsaaazczdzeaaaaaaaaa0@@");
+    .fill("@@xraaazazbzcaaaaaaaaa0@@");
   await page.getByRole("button", { name: "Preview import" }).click();
   await expect(page.getByText("Ogier: Oathbound", { exact: true })).toBeVisible();
   await expect(page.getByText("Pages Ever New", { exact: true })).toBeVisible();
@@ -323,6 +323,54 @@ test("imports the new Ogier lineup in both languages with working artwork", asyn
   await expect(page.locator(".loadout-card").nth(0)).toContainText("往日如影随形");
   await expect(page.locator(".loadout-card").nth(1)).toContainText("从黑暗到黑暗");
   await expect(page.locator(".posse-slot")).toContainText("永续新篇");
+});
+
+test("imports the 2.7 roster and saves both new posses across languages", async ({ page }) => {
+  await page.getByRole("button", { name: "Data", exact: true }).click();
+  await expect(page.getByRole("dialog")).toContainText("2.7.0.13");
+  await page.keyboard.press("Escape");
+
+  await page.getByRole("button", { name: "Import" }).click();
+  await page
+    .getByRole("textbox", { name: "Morimens share code" })
+    .fill("@@xtxsvuzhzgzdzezfzkzlaHJIaxc@@");
+  await page.getByRole("button", { name: "Preview import" }).click();
+  await expect(page.getByRole("dialog")).toContainText("The Unfallen Throne");
+  await page.getByRole("button", { name: "Import team" }).click();
+
+  const cards = page.locator(".loadout-card");
+  await expect(cards.nth(0)).toContainText("Tulu: Godking");
+  await expect(cards.nth(0)).toContainText("A Sleepless Wish");
+  await expect(cards.nth(1)).toContainText("Vivian");
+  await expect(cards.nth(1)).toContainText("The Seer's Riddle");
+  await expect(cards.nth(2)).toContainText("Doom Recurring");
+  await expect(cards.nth(3)).toContainText("A Shore Unreached");
+  const art = page.locator(".loadout-card .entity-artwork img, .posse-slot img");
+  await expect(art).toHaveCount(16);
+  await expect
+    .poll(() =>
+      art.evaluateAll((images) =>
+        images.every((image) => (image as HTMLImageElement).naturalWidth > 0),
+      ),
+    )
+    .toBe(true);
+
+  await page.getByRole("button", { name: "Switch to Simplified Chinese" }).click();
+  await expect(cards.nth(0)).toContainText("神王·图鲁");
+  await expect(cards.nth(0)).toContainText("制造月亮");
+  await expect(cards.nth(1)).toContainText("薇薇安");
+  await expect(cards.nth(1)).toContainText("活体意志");
+  const posse = page.locator(".posse-slot");
+  await expect(posse).toContainText("未曾陷落的王座");
+  await posse.click();
+  await page.getByRole("textbox", { name: "搜索记录" }).fill("Nightborn Evil");
+  await page.locator(".picker-card", { hasText: "来自暗夜的邪恶" }).click();
+  await page.reload();
+  await expect(posse).toContainText("来自暗夜的邪恶");
+  await expect(posse).toContainText("魔药坩埚");
+  await page.getByRole("button", { name: "切换到英文" }).click();
+  await expect(posse).toContainText("Nightborn Evil");
+  await expect(posse).not.toContainText(/derived:|Arg\d/);
 });
 
 test("supports a keyboard-first mobile picker flow", async ({ page }, testInfo) => {

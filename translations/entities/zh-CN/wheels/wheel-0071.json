@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：休息处额外提供一个选项：消除至多 3 张症状，获得 20 点黑印。在星辰篇中，效果改为「使装备者的维度影像造物出现的可能性提高100%」。",
-      "sourceHash": "sha256:aad7fc814705038e6c75317d06b40d331aaea7badfe27b07f71e3f0b1d6b2fb0",
-      "status": "reference"
+      "value": "队伍唯一：休息处额外提供一个选项：消除至多 3 张症状，获得 20 点黑印。在星辰篇中，效果改为装备者的维度影像造物出现概率提高 100%，且「漫溢」套装计数 +1。",
+      "sourceHash": "sha256:9ef38c5d83c4278696600865438fa8ce86b58ec4937d4be520517b66314e53aa",
+      "status": "machine"
     }
   }
 }

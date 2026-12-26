@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者每回合使用的第一张指令卡造成的基础伤害提高 60%.若其进入了超维空间，装备者获得 8 点狂气。",
-      "sourceHash": "sha256:7311c8abf55a0f14beefe62089f841cdb36c5a63896991e1e061ee6d26a93808",
-      "status": "reference"
+      "value": "队伍唯一：装备者每回合使用的第一张指令卡造成的基础伤害提高 60%。若其进入了超维空间，装备者获得 8 点狂气。若由「达芙黛尔」装备，调查成功后获得的同调率提高 25%，该加成在「雨镇幽影」活动期间翻倍。",
+      "sourceHash": "sha256:16c2a1072b703e374b8cad6dbf7cacd02989430f71a3bea6fd3f967b99a457c8",
+      "status": "machine"
     }
   }
 }

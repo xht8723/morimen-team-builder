@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 1 点算力，下回合开始时获得 x 点护盾。若当前界域为「深海」且处于「潮涌」姿态，则效果变为生成 1 条触腕。",
-      "sourceHash": "sha256:eb1adef7cbd6d043b17cd9e3f461788bb8573a18d56764a6175d08b54b2833d1",
-      "status": "reference"
+      "value": "获得 1 点算力，下回合开始时获得 X 点护盾。若当前界域为「深海」且处于「潮涌」姿态，改为生成 1 条触腕。下次从手中打出珊的指令卡前，赋予该卡预备与保留。数值随原初精通成长。",
+      "sourceHash": "sha256:bc6063ac631834d49d4f765c00832e0affcc9f1de3f08b7c51e8b7864e6a54f2",
+      "status": "machine"
     }
   }
 }

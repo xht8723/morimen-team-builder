@@ -9,8 +9,8 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者打出施加弱化的指令卡后，下一张装备指令卡产生的基础护盾增加 40，无法叠加。",
-      "sourceHash": "sha256:3192ae40780ff8577886a686889390d0d0d040db58bfc0946e98992b9fd3f958",
+      "value": "队伍唯一：装备者打出施加虚弱的指令卡后，其下一张指令卡的基础护盾提高 40%。若由「卡拉布」装备，调查成功后获得的同调率提高 25%，该加成在「新月与深雪」活动期间翻倍。",
+      "sourceHash": "sha256:375dd471a719182442c4da8efa9d006cafa91cdb89b28cfe1fa14ce6a663c6e5",
       "status": "machine"
     }
   }

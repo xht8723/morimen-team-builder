@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 Arg1 点护盾和 Arg2 点力量。若「负誓·奥吉尔」在队伍中，则其获得 Arg3 点狂气和 1 层「暗涌」。数值随原初精通成长。",
-      "sourceHash": "sha256:84a6102322e21fa56f758eee6896d4de180e6a258deae6cbe25360f17adc613b",
-      "status": "reference"
+      "value": "获得 X 点护盾和 X 点力量。负誓·奥吉尔获得 20 点狂气和 1 层暗涌。数值随原初精通成长。",
+      "sourceHash": "sha256:199ffe215663dd80c86c44840b2aab438aa0e04d2170d27a891d33521ae98a75",
+      "status": "machine"
     }
   }
 }

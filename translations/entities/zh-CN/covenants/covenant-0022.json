@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "covenant-0022",
+  "kind": "covenant",
+  "fields": {
+    "name": {
+      "value": "制造月亮",
+      "sourceHash": "sha256:5190d40c869502b46e3b31d6accc60cbeee746c65b57a5dba5d0ed36240e2643",
+      "status": "reference"
+    },
+    "description": {
+      "value": "3件套：狂气回充等级 +2.4。6件套：队伍唯一。每回合首次触发共振后，装备者使其他唤醒体各获得 5 点狂气。",
+      "sourceHash": "sha256:dfbbdac8048b9b3017dd3a66e1ce47fb56f7b0d11c0d5d3bfc14df1907d37be4",
+      "status": "machine"
+    }
+  }
+}

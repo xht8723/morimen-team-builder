@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 x 点护盾和 50% 临时伤害强效。若「阿拉克涅」在队伍中，抽 1 张「永恒织造」并使其算力消耗 -1。",
-      "sourceHash": "sha256:211ffb439b1cc695ddc44cc8fa5a506f19e4c631e26ce3843d3dfd2ae2e3e0d6",
-      "status": "reference"
+      "value": "获得 X 点护盾和 50% 临时伤害强效。若阿拉克涅在队，抽 1 张「永恒织造」并使其算力消耗降低 1。数值随原初精通成长。",
+      "sourceHash": "sha256:ae2ee65ca9b848bdde217df04cd5e5768b27b2d939f3e968106e866da3646f0b",
+      "status": "machine"
     }
   }
 }

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "covenant-0024",
+  "kind": "covenant",
+  "fields": {
+    "name": {
+      "value": "活体意志",
+      "sourceHash": "sha256:07b4e5e59b2fcd050d3fb337679799abb32dc04a57e1dc734d61fefa6dfe61e3",
+      "status": "reference"
+    },
+    "description": {
+      "value": "3件套：暴击率 +4.8%。6件套：队伍唯一。装备者造成的固定侵蚀提高 25%。每回合首次施加侵蚀后，对所有敌人施加相当于装备者防御力 12% 的临时力量降低。",
+      "sourceHash": "sha256:2023f26109083effbe7b42f6ad153ccac8fda247b01c373dfe3b1a37009907e5",
+      "status": "machine"
+    }
+  }
+}

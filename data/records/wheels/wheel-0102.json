@@ -10,13 +10,16 @@
   "assets": {
     "icon": "asset-wheel-0102-icon"
   },
+  "availabilityType": "EVENT",
+  "hasShopSource": true,
+  "acquisitionSource": "Event reward Wheel. Also available from the Lightless exchange shop.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "KEYFLARE_REGEN",
   "ownerAwakenerId": "awakener-0034",
   "ownerAwakenerName": "Murphy",
   "lineupToken": "x4",
-  "descriptionTemplate": "{Team Unique}: The wielder's Shield Generation +[StateArg1]%. After unleashing Posse, all Awakeners gain [StateArg2]% Temporary Crit. Rate and Crit. DMG, but incur a {Sacrifice} of 3% of Max HP. If the current Realm is {Aequor}, unleashing Posse also increases {Tentacle DMG} by [StateArg3]% of the wielder's ATK.",
+  "descriptionTemplate": "{Team Unique}: The wielder's Shield Generation +[StateArg1]%. After unleashing Posse, all Awakeners gain [StateArg2]% Temporary Crit. Rate and Crit. DMG, but incur a {Sacrifice} of 3% of Max HP. If the current Realm is {Aequor}, unleashing Posse also increases {Tentacle DMG} by [StateArg3]% of the wielder's ATK. If equipped by Murphy, Affinity gained from successful investigations increases by [StateArg4]%. This Affinity bonus doubles during \"The Stars Are Right\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
@@ -32,8 +35,13 @@
       "kind": "scaling",
       "values": ["1.5", "2", "2.5", "3"],
       "suffix": "%"
+    },
+    "StateArg4": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
+      "suffix": "%"
     }
   },
   "lore": "To await \"that moment,\" the girl slept at the bottom of the glacier.\n\nThe deep ice of Elworth froze her body, but it failed to seal away her consciousness.\n\nThat wisp of consciousness belonged to a child—and a mother.\n\nWithin the dark womb of His daughter, the god dreamed an endless dream.\n\nOver those twenty-five years, did she ever think, yearn, or hope for anything?\n\nNo one can answer these questions now.\n\nAs for the girl herself... will she open her heart to those around her?\n\nOnly time and the future will tell.",
-  "searchTags": ["Tentacle DMG", "Shield", "Crit Rate", "Crit DMG"]
+  "searchTags": ["Tentacle DMG", "Shield", "Sacrifice", "Crit Rate", "Crit DMG"]
 }

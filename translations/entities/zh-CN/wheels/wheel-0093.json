@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者造成的护盾和中毒提高 10%。每当触发死亡抵抗触发后在本次调查中概率减半，获得的死亡抵抗减半。，所有唤醒体获得 15% 临时暴击率和暴击伤害。",
-      "sourceHash": "sha256:099ce774d0433e1539d8b90e3d6e1a3ad87f02e4ba16bcc671a5f18e87155cfb",
-      "status": "reference"
+      "value": "队伍唯一：装备者造成的护盾和中毒提高 10%。触发死亡抵抗时，所有唤醒体获得 15% 临时暴击率和临时暴击伤害。若由「莉莉」装备，调查成功后获得的同调率提高 25%，该加成在「故事的魔法」活动期间翻倍。",
+      "sourceHash": "sha256:a0b938629174a98311faa89eaa990fba3a09ccf9c5587010f65aacf1a3f77d72",
+      "status": "machine"
     }
   }
 }

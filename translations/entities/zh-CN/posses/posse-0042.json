@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "选择一名唤醒体获得 20 点狂气，将 1 张「灵感保留。消耗。」洗入抽牌堆。若「皮克曼」在队伍中，使其获得 1 层创意创意上限为 10 层，能够继承至下场战斗。。",
-      "sourceHash": "sha256:600e491d4a2ee8de421cd5cf9a6a82cff95e8b685795dc2d630d8d82accd0b01",
-      "status": "reference"
+      "value": "选择 1 名唤醒体获得 20 点狂气，将 1 张「灵感」洗入抽牌堆。若皮克曼在队，额外发现 1 张创作的意象并洗入抽牌堆。数值随原初精通成长。",
+      "sourceHash": "sha256:806ca72a53cb2414d6d4418514c70f78cbbcea40d80a8e0b4c297535bf58e800",
+      "status": "machine"
     }
   }
 }

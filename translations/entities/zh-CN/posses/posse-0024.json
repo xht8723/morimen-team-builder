@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "选择一名唤醒体，抽 2 张该唤醒体的指令卡。",
-      "sourceHash": "sha256:a70aff9d30538f7cb7537d0c4598a7378f25b12f9e7a09c019d29a388493635d",
-      "status": "reference"
+      "value": "选择 1 名唤醒体，抽 2 张其指令卡。希洛和血链·希洛使手中的「嗜血链球」与「破链一击」各有 1 张获得 35 层临时强化。",
+      "sourceHash": "sha256:ae36332dd94374bd23314a33194a932f991e154084414a397a457670793d4a72",
+      "status": "machine"
     }
   }
 }

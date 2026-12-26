@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "对生命最高敌人造成 x 点中毒，获得 x 点护盾。若本回合触发过吞噬，不再获得护盾，触发该敌人一半的中毒。",
-      "sourceHash": "sha256:7a2af4671a74ed80c6d5d4d2a91e4a69b3e52cbb2ab2192f64d4ce3191f1a7d1",
-      "status": "reference"
+      "value": "对生命最高的敌人施加 X 层中毒，获得 X 点护盾。若本回合触发过吞噬，额外触发该敌人 50% 的中毒。阿格里帕本回合下次「不耐的施舍」额外提供 2 次护盾。数值随原初精通成长。",
+      "sourceHash": "sha256:979552aa880fccf5f6766261ec23e3156e14e5d8a344d86e20a56cf855cd515c",
+      "status": "machine"
     }
   }
 }

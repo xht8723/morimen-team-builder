@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "抽 1 张牌，如果抽到「指令卡」或「灵知觉醒」，将其算力消耗变为 0，并使其拥有者获得 20 点狂气。否则将这张牌弃掉并重复此条效果。",
-      "sourceHash": "sha256:8c9a49a1438c2fd5ccaf1278740f0b95244361f0a228f277af60e33eb3d31a0a",
-      "status": "reference"
+      "value": "抽 1 张牌。若为指令卡或灵知觉醒，其算力消耗变为 0，所属唤醒体获得 20 点狂气。否则弃掉该牌并重复此过程。莉莉获得相当于最大生命 20% 的忍耐。数值随原初精通成长。",
+      "sourceHash": "sha256:f346f264260ba0da004662724a1fecedb2a588fefa29546c66c631ef44363d53",
+      "status": "machine"
     }
   }
 }

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "回复 x 点生命，获得 x 点力量。若克莱门汀在队伍中，使她本回合下次打出的指令卡伤害、护盾、生命回复、获得狂气、获得银钥能量的效果次数提高 1。",
-      "sourceHash": "sha256:b70fd720a486a71b62170c912442ecf2b4cd9cf34c3f65c3bc5a26bbdbd81eab",
-      "status": "reference"
+      "value": "回复 X 点生命，获得 X 点力量。克莱门汀本回合下次指令卡的伤害、护盾、生命回复、获得狂气和银钥能量效果各额外生效 2 次。数值随原初精通成长。",
+      "sourceHash": "sha256:22d0153bc5ad7f699b9f659156341a48a7409f6023467c6498987c4755d836ff",
+      "status": "machine"
     }
   }
 }

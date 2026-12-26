@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：战斗结束后，获得 1000 点银钥能量。在星辰篇中，效果改为「使装备者的维度影像造物出现的可能性提高100%」。",
-      "sourceHash": "sha256:a2d96d6ad0889be7abdae6fcc7780849d078f5d29f5b509619a3fed4e490032a",
-      "status": "reference"
+      "value": "队伍唯一：战斗结束后，获得 1000 点银钥能量。在星辰篇中，效果改为装备者的维度影像造物出现概率提高 100%，且「超维」套装计数 +1。",
+      "sourceHash": "sha256:fee42930a3dc0f78dad78903d2eeb8c4a475b96bfeed25195b8191db3a4c6347",
+      "status": "machine"
     }
   }
 }

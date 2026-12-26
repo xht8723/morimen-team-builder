@@ -23,7 +23,7 @@
       "kind": "computed",
       "formulaKey": "primordiaPosseScaled",
       "baseFormula": "esotericResearchDepth",
-      "rounding": "ceil",
+      "rounding": "floor",
       "multiplier": 0.104,
       "inputs": ["accountLevel", "ownedPosseCount", "realmMasteryFinal", "primordiaAllChaosTeam"],
       "scalingBucket": "utility"

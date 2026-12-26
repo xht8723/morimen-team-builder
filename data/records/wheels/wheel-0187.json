@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 3,
+  "kind": "wheel",
+  "id": "wheel-0187",
+  "name": "A Shore Unreached",
+  "route": {
+    "slug": "a-shore-unreached",
+    "canonicalPath": "/database/wheels/a-shore-unreached"
+  },
+  "assets": {
+    "icon": "asset-wheel-0187-icon"
+  },
+  "availabilityType": "EVENT",
+  "hasShopSource": false,
+  "acquisitionSource": "Event reward Wheel.",
+  "rarity": "SSR",
+  "realm": "NEUTRAL",
+  "mainstatKey": "CRIT_RATE",
+  "lineupToken": "zl",
+  "descriptionTemplate": "After the wielder plays their {Gnosis Rouse} card, they gain Temp. Crit. DMG based on the current turn number: +[StateArg1]% per turn. After they trigger {Keyflare Rouse}, they regain [StateArg2]% of the Keyflare spent.",
+  "descriptionArgs": {
+    "StateArg1": {
+      "kind": "scaling",
+      "values": ["7", "8", "9", "10"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["35", "40", "45", "50"],
+      "suffix": "%"
+    }
+  },
+  "lore": "What shape does time take? No one has ever seen it. Perhaps time is a spiral, yearning to return to its origin, yearning to reach its end, forever wandering between the two, searching for a path to the other side. \n\nWhen the hand reaches the next mark, bygone days surge away like flowing water, and all love and hate dissolve into the current. \n\nOne day in the future, we too shall dissolve into the eternal cycle. Yet before that moment arrives—we still harbor Hope, until we reach the other shore.",
+  "searchTags": ["Keyflare", "Crit DMG"]
+}

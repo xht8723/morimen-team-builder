@@ -12,15 +12,15 @@
   },
   "numericId": 59,
   "ingameId": "C04EX",
-  "lineupToken": "xq",
+  "lineupToken": "xp",
   "realm": "CHAOS",
   "rarity": "Genesis",
   "type": "ASSAULT",
   "availabilityType": "LIMITED_ASTRAL_REIGN",
   "releaseDate": "2026-07-27",
-  "faction": "TBD",
+  "faction": "Out of the Aeon",
   "aliases": ["lotan cetarchon", "cetarchon", "glotan", "rotan"],
-  "searchTags": ["STR Up", "Divine Realm"],
+  "searchTags": ["STR Up", "Pursuit", "Divine Realm", "Draw"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 28,
@@ -71,13 +71,13 @@
         "kind": "story",
         "title": "Story: I",
         "unlockCondition": "Affinity Level 3",
-        "content": "Mythag University Astronomical Observatory: Anomaly Report\n\nSince A.F.@3, several observatories across the northern hemisphere have reported anomalous spectral attenuation at the galactic rim. Initial data showed that at least three catalogued stars vanished from the observable range within an extremely brief span, and their residual spectra matched no known stellar death models. No supernova radiation signature, no gravitational lensing from black hole accretion. The stars were simply swallowed whole—clean, swift, leaving no trace.\nIn March of A.F.@3, the Committee's Celestial Anomaly Task Force detected a series of extremely low-frequency Gnostic Fluctuations at the coordinates of the fourth vanished star. That August, following the fifth disappearance, the observatory finally captured a fleeting visual signal through the upgraded Silver-Core Long-Range Detection Array: a colossal, whale-like creature composed of bone, its abdomen bristling with spikes, its oral cavity emitting a high-temperature spectrum incompatible with the material plane. The instant it opened its maw, the stars' light poured in like water into the abyss—gone without a sound.\nThe footage lasted only 0.7 seconds before the array overloaded and cut out. Subsequent examination revealed irreversible structural collapse in one-third of the array's Silver-Core components.\nIn the winter of A.F.@3, the observatory detected a sudden shift in the Gnostic pulse's trajectory; its destination was our exact location.\nThe Committee was put on maximum alert, yet the anticipated catastrophe never came. The signal condensed into a harmless state upon approaching low orbit, ultimately settling on an uninhabited volcanic island in the northwestern seas. When the first survey team landed, they found twin massive blades of some unknown bone-like material deeply embedded in the basalt wall of the crater, and beside them, a humanoid figure \nseated cross-legged, as if she had long been waiting.\nThe entity appeared female, clad in bone-plated armor bearing alien motifs, with heterochromatic eyes. As the team approached, she opened her eyes.\n\"Any of you worth a strike?\"\nHer tone carried no hostility, only a calm bordering on arrogance.\nThe team exchanged glances. No one answered. After a moment's silence, she closed her eyes again.\n\"Then go find one. I'll wait.\"\nThereafter, the Committee and Mythag University jointly designated the island a Special Surveillance Zone, dispatching several Awakeners to assist in the investigation. After months of remote observation and cautious contact, the entity finally concurred with a state of loose supervision and was registered in the Committee's Awakener list—on the condition of being provided \"a truly worthy opponent.\"\nThe stellar disappearances ceased entirely following her containment. But detection data suggested the energy of the devoured stars remained stored within her body. During prolonged observation, her Gnostic Index continued to climb, showing no sign of decline."
+        "content": "Mythag University Astronomical Observatory: Anomaly Report\n\nSince A.F. @3, several observatories across the Northern Hemisphere have reported anomalous spectral attenuation at the galactic rim. Initial data showed that at least three cataloged stars vanished from the observable range within an extremely brief span, and their residual spectra matched no known stellar death models. No supernova radiation signature, no gravitational lensing from black hole accretion. The stars were simply swallowed whole—clean, swift, leaving no trace.\nIn March of A.F. @3, the Committee's Celestial Anomaly Task Force detected a series of extremely low-frequency Gnostic Fluctuations at the coordinates of the fourth vanished star. That August, following the fifth disappearance, the observatory finally captured a fleeting visual signal through the upgraded Silver-Core Long-Range Detection Array: a colossal, whale-like creature composed of bone, its abdomen bristling with spikes, its oral cavity emitting a high-temperature spectrum incompatible with the material plane. The instant it opened its maw, the stars' light poured in like water into the abyss—gone without a sound.\nThe footage lasted only 0.7 seconds before the array overloaded and cut out. Subsequent examination revealed irreversible structural collapse in one-third of the array's Silver-Core components.\nIn the winter of A.F. @3, the observatory detected a sudden shift in the Gnostic pulse's trajectory; its destination was our exact location.\nThe Committee was put on maximum alert, yet the anticipated catastrophe never came. The signal condensed into a harmless state upon approaching low orbit, ultimately settling on an uninhabited volcanic island in the northwestern seas. When the first survey team landed, they found twin massive blades of some unknown bone-like material deeply embedded in the basalt wall of the crater, and beside them, a humanoid figure \nseated cross-legged, as if she had long been waiting.\nThe entity appeared female, clad in bone-plated armor bearing alien motifs, with heterochromatic eyes. As the team approached, she opened her eyes.\n\"Any of you worth a strike?\"\nHer tone carried no hostility, only a calm bordering on arrogance.\nThe team exchanged glances. No one answered. After a moment's silence, she closed her eyes again.\n\"Then go find one. I'll wait.\"\nThereafter, the Committee and Mythag University jointly designated the island a Special Surveillance Zone, dispatching several Awakeners to assist in the investigation. After months of remote observation and cautious contact, the entity finally concurred with a state of loose supervision and was registered in the Committee's Awakener list—on the condition of being provided \"a truly worthy opponent.\"\nThe stellar disappearances ceased entirely following her containment. But detection data suggested the energy of the devoured stars remained stored within her body. During prolonged observation, her Gnosis Index continued to climb, showing no sign of decline."
       },
       {
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "Upon her arrival at Mythag, Lotan: Cetarchon remained quiet for two days. At dusk on the third, she appeared at the public training grounds, bone blades in hand.\nThe Awakeners of Mythag had every reason to be proud, especially those who frequented the training grounds. Yet they remained highly wary of this insolent, uninvited guest. Word of what happened on the volcanic island had already spread among the Awakeners; they knew exactly what kind of opponent awaited them.\nTheir caution, as it turned out, wasn't nearly enough.\nWhen the first challenger was swatted out of the training grounds by a single strike, shattering a stone wall twenty meters away, the entire crowd erupted into an unprecedented frenzy. A second challenger stepped up, then a third... On that ordinary dusk in A.F.@3, nine Awakeners challenged Lotan: Cetarchon in succession.\nAccording to campus reporter Hannah, who witnessed the events firsthand, Lotan: Cetarchon did not utter a single word throughout. She stood like a silent, unbreakable lighthouse amidst the crashing tides of assault. Her twin bone blades gleamed like light through the dusk, their elegant arcs ending every offensive with absolute precision.\nBy the end of that day, over 80% of Lotan's armor was shattered. She bore two severe wounds on her shoulder and abdomen, and a massive notch was gouged into her bone blade, leaving it on the verge of snapping. At the cost of all this, she became the only one left standing on the training grounds.\nLooking at the deep gouges carved into the walls, the huge craters left on the ground, and the Awakeners watching her with conflicted expressions, she gave her first smile since arriving in this world.\n\"A pleasure meeting you all. You may call me Lotan: Cetarchon.\""
+        "content": "Upon her arrival at Mythag, Lotan: Cetarchon remained quiet for two days. At dusk on the third, she appeared at the public training grounds, bone blades in hand.\nThe Awakeners of Mythag had every reason to be proud, especially those who frequented the training grounds. Yet they remained highly wary of this insolent, uninvited guest. Word of what happened on the volcanic island had already spread among the Awakeners; they knew exactly what kind of opponent awaited them.\nTheir caution, as it turned out, wasn't nearly enough.\nWhen the first challenger was swatted out of the training grounds by a single strike, shattering a stone wall sixty feet away, the entire crowd erupted into an unprecedented frenzy. A second challenger stepped up, then a third... On that ordinary dusk in A.F.@3, nine Awakeners challenged Lotan: Cetarchon in succession.\nAccording to campus reporter Hannah, who witnessed the events firsthand, Lotan: Cetarchon did not utter a single word throughout. She stood like a silent, unbreakable lighthouse amidst the crashing tides of assault. Her twin bone blades gleamed like light through the dusk, their elegant arcs ending every offensive with absolute precision.\nBy the end of that day, over 80% of Lotan's armor was shattered. She bore two severe wounds on her shoulder and abdomen, and a massive notch was gouged into her bone blade, leaving it on the verge of snapping. At the cost of all this, she became the only one left standing on the training grounds.\nLooking at the deep gouges carved into the walls, the huge craters left on the ground, and the Awakeners watching her with conflicted expressions, she gave her first smile since arriving in this world.\n\"A pleasure meeting you all. You may call me Lotan: Cetarchon.\""
       },
       {
         "kind": "story",
@@ -146,7 +146,7 @@
         },
         {
           "id": "voice-146193",
-          "title": "Enlighten: Bloom",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "Ah, I see... there never was an end to power. The true challenge has only just begun! It was you who brought me here and showed me the reality. Soon, I shall present a more perfect warrior before you. Ensure that you return even stronger, my \"opponent.\""
         },
@@ -154,7 +154,7 @@
           "id": "voice-146197",
           "title": "Affinity: I",
           "unlockCondition": "Unlocks at Affinity Level 2",
-          "content": "Mercy, weakness, confusion... your eyes are clouded with impurities. One who wavers can never understand what strength is."
+          "content": "Mercy, weakness, confusion... your eyes are clouded with impurities. One who isn't pure can never understand what strength is."
         },
         {
           "id": "voice-146173",
@@ -178,7 +178,7 @@
           "id": "voice-146199",
           "title": "Affinity: V",
           "unlockCondition": "Unlocks at Affinity Level 10",
-          "content": "Listen well, I'll say this only once:\nI, Lotan, deem you an opponent worthy of my patience.\nUntil you reach your peak, I shall be your most reliable blade. This promise has nothing to do with feeling or loyalty. You're my most thrilling rival, and I will never let you fall along the way."
+          "content": "Listen well, I'll say this only once: I, Lotan, deem you an opponent worth waiting for. Until you reach your peak, I shall be your most reliable blade. My promise and my loyalty have nothing to do with feeling. You're my most thrilling rival, and I will never let you fall along the way."
         },
         {
           "id": "voice-146158",
@@ -187,7 +187,7 @@
         },
         {
           "id": "voice-146167",
-          "title": "Chat: About the Crisis",
+          "title": "Chat: About Dissolution",
           "content": "I care little for the fading of this world—but I will not let it hinder my pursuit of strength."
         },
         {
@@ -208,7 +208,7 @@
         {
           "id": "voice-146160",
           "title": "Chat: About the Keeper",
-          "content": "I dislike those with a divided heart, as such division usually means weakness. But you are an exception. I once believed those who carry too much could never go far. But the path you've chosen surprises me... Perhaps an opponent walking a different path is more worthy of honing and challenge. Wouldn't you agree, \"opponent\"?"
+          "content": "I dislike the impure, because impurity usually means weakness. But you are an exception. I once believed someone carrying so much could never go far. But the path you've walked surprises even me... Perhaps one who walks a different road is all the more worth honing, and challenging. Wouldn't you agree, \"opponent\"?"
         },
         {
           "id": "voice-146175",
@@ -315,43 +315,43 @@
         {
           "id": "traphase-146422",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Draw your blades. I've waited long enough for this."
         },
         {
           "id": "traphase-146423",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Where to strike next..."
         },
         {
           "id": "traphase-146424",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A hesitant blade won't pierce the enemy's heart."
         },
         {
           "id": "traphase-146416",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Perish, Leviathan!"
         },
         {
           "id": "traphase-146419",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh? Did I actually miss?"
         },
         {
           "id": "traphase-146425",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So this is... the sound of my blade shattering..."
         },
         {
           "id": "traphase-146428",
           "title": "Chat: About Tawil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Let's see if you can take my blade, goddess in white.",
           "exchange": [
             {
@@ -367,7 +367,7 @@
         {
           "id": "traphase-146421",
           "title": "Chat: About Uvhash",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "What battle lust. You might actually give me a real fight.",
           "exchange": [
             {
@@ -383,7 +383,7 @@
         {
           "id": "traphase-146417",
           "title": "Chat: About Celeste",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Peace, mercy, protection... such pathetic words make me sick.",
           "exchange": [
             {
@@ -399,7 +399,7 @@
         {
           "id": "traphase-146415",
           "title": "Chat: About Daffodil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I wonder... what kind of power a dimension-walker actually has.",
           "exchange": [
             {
@@ -415,7 +415,7 @@
         {
           "id": "traphase-147591",
           "title": "Chat: About Lotan",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Look at what you're trying to protect. You've never truly understood what pure power is.",
           "exchange": [
             {

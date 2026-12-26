@@ -317,25 +317,38 @@ function validateRecord(record, scope, file) {
   }
 }
 
+function plainText(text) {
+  return text
+    .replace(/<Italic:([^>]*)>/g, "$1")
+    .replace(/\{(?:derived|overlay|skill|ordinal):(?:[^{}|]+\|)?([^{}|]+)\}/g, "$1")
+    .replace(/[{}]/g, "");
+}
+
 function replaceDescriptionArgs(template = "", args = {}) {
-  return template
+  const resolved = template
     .replace(/\[(?:[^:\]]+:)?([A-Za-z0-9_]+)\]/g, (_match, key) => {
       const entry = args[key];
       if (!entry) return key;
       if (entry.kind === "fixed") return String(entry.value ?? "");
       if (Array.isArray(entry.values)) return String(entry.values.at(-1) ?? "");
+      // No account stats are available in the planner. Show base values or a variable.
+      if (entry.kind === "computed") {
+        const base = entry.baseFormula === "fixed" ? entry.baseValue : undefined;
+        return String(base ?? "X") + (entry.suffix ?? "");
+      }
       return key;
     })
-    .replace(/[{}]/g, "")
-    .replace(/\s+/g, " ")
-    .trim();
+    .replace(/\{plural:([^|{}]+)\|([^|{}]+)\|([^|{}]+)\}/g, (_match, count, single, plural) =>
+      count === "1" ? single : plural,
+    );
+  return plainText(resolved).replace(/\s+/g, " ").trim();
 }
 
 function getDescription(record) {
   if (record.kind === "awakener") {
-    return (
+    return plainText(
       record.profile?.storySections?.find((section) => section.kind === "introduction")?.content ??
-      `${record.rarity} ${record.type} awakener of the ${record.realm} realm.`
+        `${record.rarity} ${record.type} awakener of the ${record.realm} realm.`,
     );
   }
   if (record.kind === "covenant") {

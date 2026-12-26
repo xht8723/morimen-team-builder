@@ -18,9 +18,9 @@
   "type": "WARDEN",
   "availabilityType": "LIMITED_ASTRAL_REIGN",
   "releaseDate": "2026-08-24",
-  "faction": "TBD",
+  "faction": "Hybrid",
   "aliases": ["caraboo"],
-  "searchTags": ["Weakness", "STR Up", "STR Down", "Fixed DMG", "Dispel", "Corrosion", "Divine Realm"],
+  "searchTags": ["Weakness", "STR Up", "STR Down", "Fixed DMG", "Prepare", "Discover", "Dispel", "Arithmetica", "Corrosion", "Divine Realm", "Keyflare"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 21,
@@ -70,7 +70,7 @@
       {
         "kind": "story",
         "title": "Story: I",
-        "unlockCondition": "Awakener Level 3",
+        "unlockCondition": "Affinity Level 3",
         "content": "This Silver Core was recovered by Mythag's Keeper %player% in the aftermath of the Mount Ever@2t collapse incident. As the dimension in which it originally resided is no longer observable, the consequences of Silver Core extraction—as well as the proper awakening method—remain undetermined.\n\nThe following observations are transcribed from the paper handbook carried by Keeper %player%:\n\nUpon visual inspection, the Silver Core presents as exceptionally pure, showing no discernible impurities. In the absence of external interference, its overall structure trends toward regularity—as though some underlying will were straining to keep it appearing whole and composed, radiating a bright luster not unlike firelight.\n\nIts Gnosis Index, however, sits near the absolute lower bound. The actual internal structure is extraordinarily fragile and loosely bound. When the observation distance falls below 1/@1 inch, the Silver Core's self-protection response is triggered: the observer is abruptly confronted with a dense flow of particles resembling drifting ice crystals. It is presumed these particles were previously refracting incident light in a highly unusual manner, shielding the interior from direct observation.\nTo put it less professionally... I'd call this a Silver Core steeped in \"deception.\"\n\nOnce the self-protection mechanism is triggered, the observer's body enters a brief paralytic state, the pupils gradually fading until fully blanched. Throughout this window, the Silver Core continues to adjust itself, returning to the stable configuration it maintained prior to observation.\nRepeated trials indicate that the mechanism inflicts no lasting harm; however, the accompanying hypothermic symptoms pose a non-negligible risk. Note: prompt consumption of sweets—apple-based desserts in particular—provides a distinctly soothing effect. The reason for this... remains unclear... <Italic:Right?\n>\n\n\nLuckily, after everything, it's plain enough that this selfish, tightly-guarded little trickster bears no genuine ill will toward us.\n\n—Excerpt from <Italic:Mythag University Silver Core Storage Records>"
       },
       {
@@ -83,7 +83,7 @@
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "Caraboo was still a child when the Crusades were at their height. Alone and with no one to turn to, she resolved to travel east to the Principality of Antioch to seek out her aunt's family. Word had it that the new lands of the East stood for freedom and dreams, that even someone without a penny to their name could carve out a way there. Her Aunt Rosa had even started up a farm and was doing quite well for herself. Caraboo had been close with Aunt Rosa in her early childhood, and she made up her mind to save enough for the fare to Antioch.\n\nCaraboo drifted through the city's slums, a girl with no connections, scraping by on stealing, swindling, cheating, and conning; whatever innocence she once had was worn away completely. In time, she crossed paths with a wizard named Evagh, who made her a promise: work with him, and they'd split the offerings of his followers thirty-seventy—enough for her to save her travel fare east, and plenty left over to buy heaps of her beloved candy. And so the two formed a con artist duo, with Caraboo enshrined as a little fairy godmother in a makeshift rural temple, while Evagh gathered followers in her name as her high priest.\n\nAs Caraboo's fame in the region grew, she found herself no longer content with the current split, and threatened to walk out on the partnership, forcing Evagh to flip the arrangement into a seventy-thirty split in her favor. Now finally with the upper hand, Caraboo lived at her leisure as a false godmother, until she discovered that Evagh had been embezzling her offerings all along, secretly taking three wives and fathering four sons behind her back. Faced with this betrayal, Caraboo showed no anger. She told Evagh, in the tenderest of tones, that she had long known heading east was nothing but an empty, distant dream, that money was of no use to her, and it would be better left in his hands; her only wish was to share a meal with Evagh's family, and together discuss their future ventures in fraud.\n\nDelighted to find that Caraboo had finally come to her senses, Evagh happily extended the invitation for her to attend the banquet. As dinner drew near its end, Caraboo's expression suddenly changed, and at a single word from her, the nearby villagers—her loyal believers—came storming in, wielding farming tools and kitchenware, beating the wizard's household of eight half to death, while everything of value in the house was swept clean away. \"You're still too green to fool me\"—Caraboo departed in satisfaction, not yet noticing the small black triangle upon her own forehead..."
+        "content": "As told by Caraboo and recorded by the background investigation team of the Mythag Awakener Department:\nCaraboo was still a child when the Crusades were at their height. Alone and with no one to turn to, she resolved to travel east to the Principality of Antioch to seek out her aunt's family. Word had it that the new lands of the East stood for freedom and dreams, that even someone without a penny to their name could carve out a way there. Her Aunt Rosa had even started up a farm and was doing quite well for herself. Caraboo had been close with Aunt Rosa in her early childhood, and she made up her mind to save enough for the fare to Antioch.\n\nCaraboo drifted through the city's slums, a girl with no connections, scraping by on stealing, swindling, cheating, and conning; whatever innocence she once had was worn away completely. In time, she crossed paths with a wizard named Evagh, who made her a promise: work with him, and they'd split the offerings of his followers thirty-seventy—enough for her to save her travel fare east, and plenty left over to buy heaps of her beloved candy. And so the two formed a con artist duo, with Caraboo enshrined as a little fairy godmother in a makeshift rural temple, while Evagh gathered followers in her name as her high priest.\n\nAs Caraboo's fame in the region grew, she found herself no longer content with the current split, and threatened to walk out on the partnership, forcing Evagh to flip the arrangement into a seventy-thirty split in her favor. Now finally with the upper hand, Caraboo lived at her leisure as a false godmother, until she discovered that Evagh had been embezzling her offerings all along, secretly taking three wives and fathering four sons behind her back. Faced with this betrayal, Caraboo showed no anger. She told Evagh, in the tenderest of tones, that she had long known heading east was nothing but an empty, distant dream, that money was of no use to her, and it would be better left in his hands; her only wish was to share a meal with Evagh's family, and together discuss their future ventures in fraud.\n\nDelighted to find that Caraboo had finally come to her senses, Evagh happily extended the invitation for her to attend the banquet. As dinner drew near its end, Caraboo's expression suddenly changed, and at a single word from her, the nearby villagers—her loyal believers—came storming in, wielding farming tools and kitchenware, beating the wizard's household of eight half to death, while everything of value in the house was swept clean away. \"You're still too green to fool me\"—Caraboo departed in satisfaction, not yet noticing the small black triangle upon her own forehead..."
       },
       {
         "kind": "story",
@@ -136,7 +136,7 @@
           "id": "voice-149683",
           "title": "Enlighten: Insight",
           "unlockCondition": "Unlocks at Enlighten Level 7",
-          "content": "Wowww, this much tribute...! Ahem. Hehe, well done, you've earned a reward! Come here, I'll grants you a fairy's kiss! ...What are you thinking? On the forehead, obviously!"
+          "content": "Wowww, this much tribute...! Ahem. Hehe, well done, you've earned a reward! Come here, I'll grant you a fairy's kiss! ...What are you thinking? On the forehead, obviously!"
         },
         {
           "id": "voice-149684",
@@ -146,7 +146,7 @@
         },
         {
           "id": "voice-149671",
-          "title": "Enlighten: Bloom",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "Come, stand here beside your Fairy. What? Everyone shares the offerings and eats together? ...Well. If that's Mythag's custom... then I... I certainly have no objection at all. Come now, everyone, let's make it a party!"
         },
@@ -187,7 +187,7 @@
         },
         {
           "id": "voice-149702",
-          "title": "Chat: About the Crisis",
+          "title": "Chat: About Dissolution",
           "content": "Caraboo's blessing can cure every illness in the world—including this black plague, of course... Of course it's true! You just have to be devout enough, trust Caraboo enough, hehe."
         },
         {
@@ -304,43 +304,43 @@
         {
           "id": "traphase-150089",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The Fairy has arrived☆! Down on your knees, chop-chop~"
         },
         {
           "id": "traphase-150102",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Now, which one of you looks like an easy little snack...?"
         },
         {
           "id": "traphase-150100",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Don't think too hard! You've got the Fairy's magic to shield you—now charge~!"
         },
         {
           "id": "traphase-150093",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Be buried beneath this spotless snow!"
         },
         {
           "id": "traphase-150092",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ta-daa~☆ Found myself a fool!"
         },
         {
           "id": "traphase-150101",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh, shut up! All you had to do was keep this fairy safe and we'd have won..."
         },
         {
           "id": "traphase-150096",
           "title": "Chat: About Aurita",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Now, aren't you the Fairy Godmother's very best little girl?",
           "exchange": [
             {
@@ -356,23 +356,13 @@
         {
           "id": "traphase-150095",
           "title": "Chat: About Ogier",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
-          "content": "Tch. What a hopeless blockhead.",
-          "exchange": [
-            {
-              "awakenerId": "awakener-0038",
-              "lineId": "traphase-150091"
-            },
-            {
-              "awakenerId": "awakener-0060",
-              "lineId": "traphase-150095"
-            }
-          ]
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
+          "content": "Tch. What a hopeless blockhead."
         },
         {
           "id": "traphase-150099",
           "title": "Chat: About Agrippa",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A rich family's airheaded daughter—shame they've gone bust. Hmm, what's worth swindling out of her...?",
           "exchange": [
             {
@@ -388,18 +378,8 @@
         {
           "id": "traphase-150098",
           "title": "Chat: About Pontos",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
-          "content": "...Ugh, slippery scheming old men are the worst!",
-          "exchange": [
-            {
-              "awakenerId": "awakener-0058",
-              "lineId": "traphase-150090"
-            },
-            {
-              "awakenerId": "awakener-0060",
-              "lineId": "traphase-150098"
-            }
-          ]
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
+          "content": "...Ugh, slippery scheming old men are the worst!"
         }
       ]
     }

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "本回合下一张打出的卡牌若算力消耗大于等于 3，获得 2 点算力，否则抽 2 张牌。若为本场战斗中第 4 次生效，改为直接获得 4 张「灵感保留。消耗。」。",
-      "sourceHash": "sha256:0b9bd4e4e51a85cf53e416de0e484d37ca79f4f6a9d677df2a6814df5f1ff712",
-      "status": "reference"
+      "value": "本回合下一张打出的卡牌若算力消耗至少为 3，则获得 2 点算力，否则抽 2 张牌。本场战斗第 4 次释放此钥令时，改为生成 4 张「灵感」。哈姆林在队时，触发 1 次「协乐的交响」。",
+      "sourceHash": "sha256:6bf7069181d89eb138cf9105faa0b95cc3b36a25277e9bfb145f35bc71afd069",
+      "status": "machine"
     }
   }
 }

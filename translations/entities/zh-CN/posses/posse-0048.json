@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "临时暴击率 +15%，获得 1 点算力。本场战斗首次释放时对所有敌人造成 x 点旧日余烬「旧日余烬」层数每回合重置。。",
-      "sourceHash": "sha256:f46f0a786f983e35ebac0b229134089e12722ab67b29da84e2f30a408bd44542",
-      "status": "reference"
+      "value": "获得 2 点算力和 15% 临时暴击率。本场战斗首次释放时，对所有敌人施加 X 层旧日余烬。数值随原初精通成长。",
+      "sourceHash": "sha256:a03a950fd117087aa9141b8e2fd0a12cedfb6dca6642a57d2eadc6aec29fbd09",
+      "status": "machine"
     }
   }
 }

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 x 点护盾，抽 2 张「技能」并赋予其认知错乱打出或弃置后移除该状态。。若「沙耶」在队伍中，获得 1 层羽种该状态至多积攒 4 层，战斗结束后会保留。。",
-      "sourceHash": "sha256:8d03a0cf6fbecc72a662140e3f36812d1a25d0fd0bcc4c02d78ee738ddb85368",
-      "status": "reference"
+      "value": "获得 X 点护盾，抽 2 张「技能」并赋予认知错乱。沙耶获得 1 层羽种。数值随原初精通成长。",
+      "sourceHash": "sha256:fcd66a27b3bc27587ef4e6681d34fa906033ac60dc5835d1efbd2cfb6d819efe",
+      "status": "machine"
     }
   }
 }

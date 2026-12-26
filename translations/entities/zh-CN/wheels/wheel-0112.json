@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者造成的护盾提高 12%，回合结束时获得装备者防御力 10% 的护盾，每回合提高防御力的 2%。",
-      "sourceHash": "sha256:42f8bdce38bc606d5bb7515cfbeb40fd937a50ef711c828539671010b7cd4de1",
-      "status": "reference"
+      "value": "队伍唯一：装备者造成的护盾提高 12%，回合结束时获得装备者防御力 10% 的护盾，每回合提高防御力的 2%。若由「卡斯托尔」装备，调查成功后获得的同调率提高 25%，该加成在「镜像囚徒」活动期间翻倍。",
+      "sourceHash": "sha256:30fc5333dbb255ebf5314392e4a4ae8dd0e397294cbb136fa5bcc040c7b75044",
+      "status": "machine"
     }
   }
 }

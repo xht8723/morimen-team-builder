@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "使所有敌人的力量降低效果临时减少 Arg1。数值随原初精通成长。",
-      "sourceHash": "sha256:d387032111dde4934c20aaef4787b401a6f087cfc9c99e7fe85295aeadc9fe16",
+      "value": "所有敌人的力量降低效果临时减少 X 点。数值随原初精通成长。",
+      "sourceHash": "sha256:9d7ab3cf637f3eff4b76d71066e01c095fc5149579dbc24dd2e4ca6ccf3386ce",
       "status": "machine"
     }
   }

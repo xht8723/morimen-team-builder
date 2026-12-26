@@ -10,13 +10,16 @@
   "assets": {
     "icon": "asset-wheel-0095-icon"
   },
+  "availabilityType": "EVENT",
+  "hasShopSource": true,
+  "acquisitionSource": "Event reward Wheel. Also available from the Lightless exchange shop.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "SIGIL_YIELD",
   "ownerAwakenerId": "awakener-0044",
   "ownerAwakenerName": "Salvador",
   "lineupToken": "xO",
-  "descriptionTemplate": "{Team Unique}: At turn end, the wielder gains [StateArg1] Aliemus. When taking Active and {Tentacle DMG}, gain Shield equal to [StateArg2]% of the DMG at the start of next turn. If the current Realm is {Caro}, gain {Crimson Furnace} equal to [StateArg2]% of the DMG instead.",
+  "descriptionTemplate": "{Team Unique}: At turn end, the wielder gains [StateArg1] Aliemus. When taking Active and {Tentacle DMG}, gain Shield equal to [StateArg2]% of the DMG at the start of the next turn. If the current Realm is {Caro}, gain {Crimson Furnace} equal to [StateArg2]% of the DMG instead. If equipped by Salvador, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Soul Shepherd\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "fixed",
@@ -26,8 +29,13 @@
       "kind": "scaling",
       "values": ["1.5", "2", "2.5", "3"],
       "suffix": "%"
+    },
+    "StateArg3": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
+      "suffix": "%"
     }
   },
-  "lore": "The mysterious lady approached her after the funeral.\n\n\"Poor child,\" she said, \"you shouldn't have had to go through this.\"\n\n\"Don't you know? After he caused Millie's death, Thompson went after him.\n\nThat scum Edward should have died last year, but someone saved him.\"\n\n\"Why? Oh, how should I know? Maybe they're two of a kind, or maybe... the 'saint' himself didn't realize his own sin.\nWhat was his line again? Ah yes, forgiveness. Forgiveness for sinners, for the crimes they commit.\"\n\n\"He believes everyone deserves a second chance. What do you think?\nShould we give Edward another chance, after he took Millie, your sister, and your mother?\"\n\n\"Exactly. People like him never change. So, you know what to do, right?\"\n\nShe was right. Such people never change.\nTo end these people, to end this evil, this tragedy, the only way is...\n\nTo expose their desires, lay bare their ugliness, let them tear each other apart, purge them completely—\nand welcome a land without sin.",
+  "lore": "The mysterious lady approached her after the funeral.\n\n\"Poor child,\" she said,\"you shouldn't have had to go through this.\"\n\n\"Don't you know? After he caused Millie's death, Thompson went after him.\n\nThat scum Edward should have died last year, but someone saved him.\"\n\n\"Why? Oh, how should I know? Maybe they're two of a kind, or maybe... the 'saint' himself didn't realize his own sin.\nWhat was his line again? Ah yes, forgiveness. Forgiveness for sinners, for the crimes they commit.\"\n\n\"He believes everyone deserves a second chance. What do you think?\nShould we give Edward another chance, after he took Millie, your sister, and your mother?\"\n\n\"Exactly. People like him never change. So, you know what to do, right?\"\n\nShe was right. Such people never change.\nTo end these people, to end this evil, this tragedy, the only way is...\n\nTo expose their desires, lay bare their ugliness, let them tear each other apart, purge them completely—\nAnd usher in the Innocent Haven.",
   "searchTags": ["Shield", "Aliemus"]
 }

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：若装备者为唤醒体「环行·拉蒙娜」，完成关卡时其他唤醒体获得的同调率提高 50% ，但自身不获得同调率。",
-      "sourceHash": "sha256:fe590b87a2cd3aee6465e98a4799adafac03a195c55b7f1975d58772b52bf851",
-      "status": "reference"
+      "value": "队伍唯一：若装备者为「环行·拉蒙娜」，调查成功后其他唤醒体获得的同调率提高 50%，装备者自身不获得同调率。",
+      "sourceHash": "sha256:09261c7c599d05b7949ff86d71611a53ab61606d5c17ea20f5142f81b7625dc6",
+      "status": "machine"
     }
   }
 }

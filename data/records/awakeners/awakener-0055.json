@@ -12,7 +12,7 @@
   },
   "numericId": 55,
   "ingameId": "O11",
-  "lineupToken": "xj",
+  "lineupToken": "xi",
   "realm": "AEQUOR",
   "rarity": "SSR",
   "type": "ASSAULT",
@@ -20,7 +20,7 @@
   "releaseDate": "2026-03-09",
   "faction": "The Fools",
   "aliases": ["vortice"],
-  "searchTags": ["Tentacle DMG", "Pursuit", "Fixed DMG", "Aftershock", "Dispel", "Divine Realm"],
+  "searchTags": ["Tentacle DMG", "Pursuit", "Fixed DMG", "Aftershock", "Dispel", "Divine Realm", "Max HP DMG"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 35,
@@ -70,8 +70,8 @@
       {
         "kind": "story",
         "title": "Story: I",
-        "unlockCondition": "Awakener Level 3",
-        "content": "The North Atlantic whirlpool Moskstraumen was first observed in AF 1■■. Over the following centuries, it steadily grew in size. By AF 29■, Moskstraumen had evolved into a massive whirlpool roughly 260–300 feet (80–90 meters) in diameter, with currents stretching about 5 miles (8 kilometers) wide.\n\nBeyond the powerful suction of the currents and devastating effects (claiming both marine life and fishing vessels in the vicinity), a greater threat lurked beneath Moskstraumen—a D-Rift. After prolonged observation and research conducted by Academy members, it was confirmed that the formation of Moskstraumen was directly linked to the D-Rift beneath it. In 1898, a formal operation was launched to purge it.\n\nWithin the D-Rift, the Academy recovered vast quantities of biological remains and shipwreck debris, along with a Silver Core later designated O-1841.\n\n—Excerpt from <Italic:The Moskstraumen Incident Records>"
+        "unlockCondition": "Affinity Level 3",
+        "content": "The North Atlantic whirlpool Moskstraumen was first observed in AF 1■■. Over the following centuries, it steadily grew in size. By AF 29■, Moskstraumen had evolved into a massive whirlpool roughly 260–300 feet in diameter, with currents stretching about 5 miles wide.\n\nBeyond the powerful suction of the currents and devastating effects (claiming both marine life and fishing vessels in the vicinity), a greater threat lurked beneath Moskstraumen—a D-Rift. After prolonged observation and research conducted by Academy members, it was confirmed that the formation of Moskstraumen was directly linked to the D-Rift beneath it. In 1898, a formal operation was launched to purge it.\n\nWithin the D-Rift, the Academy recovered vast quantities of biological remains and shipwreck debris, along with a Silver Core later designated O-1841.\n\n—Excerpt from <Italic:The Moskstraumen Incident Records>"
       },
       {
         "kind": "story",
@@ -146,7 +146,7 @@
         },
         {
           "id": "voice-129672",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "Whirlpool! Strong! Good!"
         },
@@ -187,7 +187,7 @@
         },
         {
           "id": "voice-129664",
-          "title": "Chat: About the Crisis",
+          "title": "Chat: About Dissolution",
           "content": "No, no! Coalsie, Vortice protect!"
         },
         {
@@ -320,43 +320,43 @@
         {
           "id": "traphase-131811",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Wahoo! Vortice is here!!"
         },
         {
           "id": "traphase-131819",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Vortice! Fight! Fight!"
         },
         {
           "id": "traphase-131815",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hurry! Hurry!"
         },
         {
           "id": "traphase-131812",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Spinny spinny! Into whirlpool!"
         },
         {
           "id": "traphase-131813",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "No! NO!!"
         },
         {
           "id": "traphase-131817",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "It hurts... Vortice, scared..."
         },
         {
           "id": "traphase-131809",
           "title": "Chat: About Nautila",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Nautilus, Nautila! Like! Friends!",
           "exchange": [
             {
@@ -372,7 +372,7 @@
         {
           "id": "traphase-131810",
           "title": "Chat: About Goliath",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Goliath! Fight! Play!",
           "exchange": [
             {
@@ -388,7 +388,7 @@
         {
           "id": "traphase-131818",
           "title": "Chat: About Lotan",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Whale, whale! Big wave coming!",
           "exchange": [
             {
@@ -404,7 +404,7 @@
         {
           "id": "traphase-131808",
           "title": "Chat: About Arachne",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Spiderweb... scary! Vortice, hide...",
           "exchange": [
             {
@@ -420,7 +420,7 @@
         {
           "id": "traphase-143462",
           "title": "Chat: About Pontos",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Friendly! Familiar! Play with Vortice!",
           "exchange": [
             {

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 25% 临时暴击率和 x 点临时力量。若在首领战中且本回合尚未打出过任何牌，则尝试触发 1 次死亡抵抗，若成功则获得 x 点护盾，此效果只能触发 1 次。",
-      "sourceHash": "sha256:c1dff920c662c69dcab6910d11bd71869a9b6abb2994cc4b5922b46af1d78dd6",
-      "status": "reference"
+      "value": "获得 25% 临时暴击率和 X 点临时力量。首领战中，若本回合尚未出牌，尝试触发 1 次死亡抵抗，成功则获得 X 点护盾，每场战斗限 1 次。奥吉尔的指令卡本回合造成的护盾提高 50%。数值随原初精通成长。",
+      "sourceHash": "sha256:9c7c07f4284d5072fcdc4d961360d2d45399e270671e80f610f22bfcdccea090",
+      "status": "machine"
     }
   }
 }

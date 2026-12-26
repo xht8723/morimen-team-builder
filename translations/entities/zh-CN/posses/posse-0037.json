@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "偷取所有敌人 x 点临时力量。若「杜勒赛因」在队伍中，获得 1 个残骸残骸会继承至下场战斗。。",
-      "sourceHash": "sha256:c5dcbe271d9ba6b0da3822396f9928a26442dd3059beb7b641d7190c45a13e74",
-      "status": "reference"
+      "value": "从所有敌人身上各偷取 X 点力量。杜勒赛因获得 1 个残骸。",
+      "sourceHash": "sha256:b007accbaf7a3f08e9acabbdbe1e6756d833cb64b3859748b76b76935449dfbb",
+      "status": "machine"
     }
   }
 }

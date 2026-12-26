@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：若装备者为唤醒体「拉蒙娜」，完成关卡时获得的同调率提高 50% 。",
-      "sourceHash": "sha256:b764fd8d04ae7f2a7faaf2743bfec66a562e717adf73a079a100ea33bc2a6b5f",
-      "status": "reference"
+      "value": "队伍唯一：若装备者为「拉蒙娜」，调查成功后获得的同调率提高 50%。",
+      "sourceHash": "sha256:19bff6eca099ce5b15b2227094e63090fe27d7cd3f3176dda27ef3b2e45d932d",
+      "status": "machine"
     }
   }
 }

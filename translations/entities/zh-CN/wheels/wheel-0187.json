@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0187",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "未抵之地",
+      "sourceHash": "sha256:d35983f9a854e9afb21b8c87eae1d82178e3fe8f2782cffeb32ed4b1c3142ff8",
+      "status": "reference"
+    },
+    "description": {
+      "value": "装备者打出灵知觉醒后，根据当前回合数获得临时暴击伤害，每回合提高 10%。触发银钥觉醒后，返还本次消耗的 50% 银钥能量。",
+      "sourceHash": "sha256:62ac2d4200cf65694d6d73b6fa135c1a0f10140c29259bb8a985dffc001d2cf4",
+      "status": "machine"
+    }
+  }
+}

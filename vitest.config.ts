@@ -12,6 +12,8 @@ export default defineConfig({
   },
   test: {
     environment: "jsdom",
+    // Use jsdom's per-window storage even when Node exposes its own localStorage.
+    execArgv: ["--no-experimental-webstorage"],
     setupFiles: ["./src/test/setup.ts"],
     css: true,
     include: ["src/**/*.test.{ts,tsx}", "scripts/**/*.test.ts"],

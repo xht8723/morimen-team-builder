@@ -20,7 +20,7 @@
   "releaseDate": "2023-12-20",
   "faction": "The Unknowable",
   "aliases": ["daffodil"],
-  "searchTags": ["Weakness", "Vulnerable", "Poison", "Counter", "STR Up", "Pierce DMG", "Arithmetica", "Draw", "Keyflare"],
+  "searchTags": ["Weakness", "Vulnerable", "Poison", "Counter", "STR Up", "STR Down", "Pierce DMG", "Arithmetica", "Draw", "Keyflare"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 33,
@@ -83,7 +83,7 @@
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "On a street corner in a port city sat a tiny exchange shop, run by a proprietor skilled in handling mysterious events.\n\nNot long after the flood, Daffodil—who was not yet known as Daffodil at the time—arrived near St. Peidro. Soon after her arrival, victims of the \"mysterious head disappearance\" began to surface throughout the harbor city.\n\nThe owner investigated, tracked it down, and after exhausting every measure to subdue it, struck a bargain with it. The shopkeeper promised it her own head upon her death, but until then, it must serve as her assistant and could no longer hunt at will.\n\nAnd so the creature, after a thousand years of wandering, began to work and live by her side.\n\nIt had once immersed itself in the memories of countless heads, tasting both fleeting joy and festering resentment. But this absurd happiness was merely a pastime to while away its prolonged existence, masking the profound, drifting loneliness.\n\nOnly while accompanying the shopkeeper did it experience genuine friendship for the very first time. It realized that infinite heads offered nothing but a hollow comfort; only true human connection could fill its perpetual void.\n\nHowever, this brief happiness lasted less than ten years. The shopkeeper, who had never once set aside her work, passed away unexpectedly.\n\nAnd so it severed her head, inheriting her appearance, shop, and name, becoming \"Daffodil.\"\n\nFrom that day forward, Daffodil embarked on a journey with her little exchange shop. She continues to claim heads as payment from those who seek her help, keeping them as private collectibles.\n\nBut she never hunted at will again.\n\nNever again."
+        "content": "On a street corner in a port city sat a tiny exchange shop, run by a proprietor skilled in handling mysterious events.\n\nNot long after the flood, Daffodil—who was not yet known as Daffodil at the time—arrived near St. Peidro. Soon after her arrival, victims of the \"mysterious head disappearance\" began to surface throughout the harbor city.\n\nThe owner investigated, tracked it down, and after exhausting every measure to subdue it, struck a bargain with it. The shopkeeper promised it her own head upon her death, but until then, it would have to serve as her assistant and could no longer hunt at will.\n\nAnd so the creature, after a thousand years of wandering, began to work and live by her side.\n\nIt had once immersed itself in the memories of countless heads, tasting both fleeting joy and festering resentment. But this absurd happiness was merely a pastime to while away its prolonged existence, masking the profound, drifting loneliness.\n\nOnly while accompanying the shopkeeper did it experience genuine friendship for the very first time. It realized that infinite heads offered nothing but a hollow comfort; only true human connection could fill its perpetual void.\n\nHowever, this brief happiness lasted less than ten years. The shopkeeper, who had never once set aside her work, passed away unexpectedly.\n\nAnd so it severed her head, inheriting her appearance, shop, and name, becoming \"Daffodil.\"\n\nFrom that day forward, Daffodil embarked on a journey with her little exchange shop. She continues to claim heads as payment from those who seek her help, keeping them as private collectibles.\n\nBut she never hunted at will again.\n\nNever again."
       },
       {
         "kind": "story",
@@ -102,7 +102,7 @@
         {
           "id": "voice-5632",
           "title": "Upgrade: I",
-          "content": "So I will feed on this instead of Sepirot from now on?"
+          "content": "So I'm to feed on this now, instead of primordial essence?"
         },
         {
           "id": "voice-5633",
@@ -146,7 +146,7 @@
         },
         {
           "id": "voice-5086",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "What do you expect in return from me? Anything beside lending you power in battles?"
         },
@@ -166,7 +166,7 @@
           "id": "voice-5906",
           "title": "Affinity: III",
           "unlockCondition": "Unlocks at Affinity Level 6",
-          "content": "Oh, curious about my secret? This name, this body, this face, this voice—they all came from a woman from San Pedro, to whom one of my skulls once belonged. She struck a deal with me... After her death, I became her. As for her whereabouts... well, that is my most exquisite collection, you know."
+          "content": "Oh, curious about my secret? This name, this body, this face, this voice—they all came from a woman from St. Peidro, to whom one of my skulls once belonged. She struck a deal with me... After her death, I became her. As for her whereabouts... well, that is my most exquisite collection, you know."
         },
         {
           "id": "voice-5912",
@@ -206,7 +206,7 @@
         {
           "id": "voice-6356",
           "title": "Chat: About Dissolution",
-          "content": "A method to heal Dissolution? Such a thing doesn't exist anywhere. You ask how I remain uninfected? Hehe... It only takes \"not getting seen\"."
+          "content": "A cure for Dissolution? No such thing exists, anywhere.\nYou ask how I stay uninfected? Hehe... Simple. You just... don't get seen."
         },
         {
           "id": "voice-6587",
@@ -315,13 +315,13 @@
         {
           "id": "traphase-99874",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "As for the reward for the new commission, I presume you've already prepared?"
         },
         {
           "id": "traphase-99869",
           "title": "Chat: About Casiah",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I hope you'll be a bit more obedient. I don't have the same patience for taming monsters as she does.",
           "exchange": [
             {
@@ -337,7 +337,7 @@
         {
           "id": "traphase-100015",
           "title": "Chat: About Sorel",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I'm flattered, but no need. My little shop practices fair trade. If too many customers come in just to look without buying, I'd have a headache too.",
           "exchange": [
             {
@@ -353,7 +353,7 @@
         {
           "id": "traphase-99808",
           "title": "Chat: About Ryker",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If good luck could be a commodity, I'm sure it would be very popular... Don't worry, I'm not the kind of devil who trades in human souls.",
           "exchange": [
             {
@@ -369,7 +369,7 @@
         {
           "id": "traphase-99815",
           "title": "Chat: About Jenkin",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Naughty little mouse, you'll be tied up and tickled until you beg for mercy.",
           "exchange": [
             {
@@ -385,7 +385,7 @@
         {
           "id": "traphase-146418",
           "title": "Chat: About Lotan: Cetarchon",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A hunter who stalks the wrong prey pays dearly for their mistake.",
           "exchange": [
             {
@@ -401,31 +401,31 @@
         {
           "id": "traphase-99941",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hmm... This is a bit challenging, but of course I can resolve it for you."
         },
         {
           "id": "traphase-99778",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Excessive waiting time will also be factored into the commission fee."
         },
         {
           "id": "traphase-99892",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Behold the endless ocean of skulls!"
         },
         {
           "id": "traphase-100060",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Sorry, dear customer; I won't charge you for the part where I made a mistake."
         },
         {
           "id": "traphase-100219",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "There are moments when even I feel powerless..."
         }
       ]

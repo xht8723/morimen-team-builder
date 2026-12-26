@@ -10,20 +10,28 @@
   "assets": {
     "icon": "asset-wheel-0100-icon"
   },
+  "availabilityType": "EVENT",
+  "hasShopSource": true,
+  "acquisitionSource": "Event reward Wheel. Also available from the Lightless exchange shop.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "DEATH_RESISTANCE",
   "ownerAwakenerId": "awakener-0024",
   "ownerAwakenerName": "Horla",
   "lineupToken": "xR",
-  "descriptionTemplate": "{Team Unique}: At battle start, draw 1 Command Card of the wielder and have a [StateArg1]% chance to reduce its Arithmetica Cost by 1. Each time {Death Resistance} is triggered, this effect is repeated once.",
+  "descriptionTemplate": "{Team Unique}: At battle start, draw 1 Command Card of the wielder and have a [StateArg1]% chance to reduce its Arithmetica Cost by 1. Each time {Death Resistance} is triggered, this effect is repeated once. If equipped by Horla, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Before Spring Fades\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["40", "60", "80", "100"],
       "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
+      "suffix": "%"
     }
   },
   "lore": "Since her poems became popular in Cité, her friends have been even more diligent in bringing her flowers.\n\"There's no need for so many flowers, Colette. It's just too wasteful.\"\nToday's roses are piled up with those from yesterday, the day before, and the day before that. The old flowers have even started to rot due to overcrowding.\n\"How can it be wasteful? We agreed before to exchange my flowers for your poems.\"\nColette shook her head, looking at her somewhat awkwardly.\nYes, exchanging flowers for poems—that was their agreement. She could sense that something seemed to have changed, but she was unwilling to think further.\nShe continued to write poetry, day and night. Once, her poems flowed effortlessly from her pen, but now, her writing has become somewhat labored.\nThe looks on her friends' faces as they bring flowers have started to feel increasingly unfamiliar. As she gazes at the quickly decaying roses filling her room and smells their rotten scent, she genuinely feels regret and melancholy.\nBut she has never stopped her pen from moving.\n\"I will use the flowers that grow from this land to buy us clothes and food. One day, I will even buy the house up there!\"\n\"Everyone has something they were born to do. I was born to work for this garden, for that house... and you, you were born to write poetry.\"\n\"I believe in you, Horla! From today onwards, I will keep all your poems safe. In the future, I will exchange my flowers for your poems!\"\nFlowers and poetry are the promises they make to each other.\nShe will never stop her pen.",
-  "searchTags": ["Arithmetica", "Death Resistance", "Draw"]
+  "searchTags": ["Arithmetica", "Death Resistance"]
 }

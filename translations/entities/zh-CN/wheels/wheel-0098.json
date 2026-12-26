@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：战斗开始后，获得装备者攻击力 8% 的力量，若当前界域为「深海」，还会提高装备者攻击力 8% 的触腕伤害。",
-      "sourceHash": "sha256:52b5bbc196e1235ee39e4c13df4f579831e480988bbcf6e8f7e468a7b0bd5fb1",
-      "status": "reference"
+      "value": "队伍唯一：战斗开始后，获得装备者攻击力 8% 的力量，若当前界域为「深海」，还会提高装备者攻击力 8% 的触腕伤害。若由「弥利亚姆」装备，调查成功后获得的同调率提高 25%，该加成在「沉渊之祀」活动期间翻倍。",
+      "sourceHash": "sha256:af7c3866ff48d2b43647db7b8638d181f3759e49762f7dd1fcdb0b2ab8c9a934",
+      "status": "machine"
     }
   }
 }

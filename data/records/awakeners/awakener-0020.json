@@ -20,7 +20,7 @@
   "releaseDate": "2023-11-29",
   "faction": "The Unknowable",
   "aliases": ["ramona: timeworn", "g-ramona"],
-  "searchTags": ["STR Up", "STR Down", "Arithmetica", "Draw", "Keyflare"],
+  "searchTags": ["STR Up", "STR Down", "Arithmetica", "Keyflare"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 32,
@@ -70,8 +70,8 @@
       {
         "kind": "story",
         "title": "Story: I",
-        "unlockCondition": "Awakener Level 3",
-        "content": "■ File Number: AF315-C01\n■ Awakener Codename: @2 Walker\nThis Awakener was first observed in A.F. 315, @1.\n\nDuring the initial \"Artificial Domain\" experiment, influenced by the psychic resonance of the homogenous object, the \"Artificial Domain\" based on the Spirit Realm of our university's @2-level student Ramona Dexter unexpectedly broke through dimensional boundaries.\n\nAt that time, the Keeper confirmed the existence of the world outside dimensions for the first time in that \"Artificial Domain\" and also confirmed how @2's power would affect Ramona Dexter.\n\nThereafter, researches on the \"Genesis Awakeners\" was officially launched by the Awakener Sciences Research Institute.\n\nMeanwhile, the planning of the teaching plan for new Power Control course for Ramona Dexter is also on the agenda."
+        "unlockCondition": "Affinity Level 3",
+        "content": "■ File Number: AF315-C01\n■ Awakener Codename: @2 Walker\nThis Awakener was first observed in A.F. 315, @1.\n\nDuring the initial \"Artificial Domain\" experiment, influenced by the psychic resonance of the homogeneous object, the \"Artificial Domain\" based on the Spirit Realm of our university's @2-level student Ramona Dexter unexpectedly broke through dimensional boundaries.\n\nAt that time, the Keeper confirmed the existence of the world outside dimensions for the first time in that \"Artificial Domain\" and also confirmed how @2's power would affect Ramona Dexter.\n\nThereafter, research on the \"Genesis Awakeners\" was officially launched by the Awakening Research Institute.\n\nMeanwhile, a teaching plan for Ramona Dexter's new Power Control course is also on the agenda."
       },
       {
         "kind": "story",
@@ -146,7 +146,7 @@
         },
         {
           "id": "voice-6288",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "When the final bell tolls... will I still be here?"
         },
@@ -192,8 +192,8 @@
         },
         {
           "id": "voice-5184",
-          "title": "Chat: About @2",
-          "unlockCondition": "Unlocks after acquiring Awakener@2",
+          "title": "Chat: About Doll: Inferno",
+          "unlockCondition": "Unlocks after acquiring Awakener Doll: Inferno",
           "content": "Have you encountered the other Doll? The so-called \"truth of the world\" can shatter a calm mind completely. Will we... will you and I become the same?"
         },
         {
@@ -226,6 +226,17 @@
           "id": "voice-6343",
           "title": "Chat: About the Keeper",
           "content": "As long as I am still \"Ramona\"... we are still partners, aren't we?"
+        },
+        {
+          "id": "voice-160392",
+          "title": "Chat: About Murphy: Fauxborn",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Murphy: Fauxborn\"",
+          "content": "Yes, I understand her envy. We weren't fortunate enough to be born into a \"correct\" timeline."
+        },
+        {
+          "id": "voice-160394",
+          "title": "Chat: About William",
+          "content": "I've read the files on Fingal, but it's only in Senior William's accounts that he seems to have truly lived. \nWhat about me, Keeper? Through all those days and nights while \"Ramona\" slept... did I truly live, too?"
         }
       ],
       "battle": [
@@ -252,7 +263,7 @@
         {
           "id": "voice-5371",
           "title": "Defense: I",
-          "content": "Caution!"
+          "content": "Careful!"
         },
         {
           "id": "voice-5372",
@@ -287,7 +298,7 @@
         {
           "id": "voice-5442",
           "title": "Rouse",
-          "content": "Finally... There is it."
+          "content": "Finally... There it is."
         },
         {
           "id": "voice-6733",
@@ -304,13 +315,13 @@
         {
           "id": "traphase-99799",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I am always here for you, whenever you need me."
         },
         {
           "id": "traphase-100039",
           "title": "Chat: About Ramona",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I have no desire to compete, but if you insist, then proceed, the other me.",
           "exchange": [
             {
@@ -326,7 +337,7 @@
         {
           "id": "traphase-99994",
           "title": "Chat: About Lotan",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Sparring with Lotan... it brings back such nostalgic feelings.",
           "exchange": [
             {
@@ -342,7 +353,7 @@
         {
           "id": "traphase-99789",
           "title": "Chat: About Tawil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Before my consciousness entirely fades, I will protect the Keeper until the very last moment.",
           "exchange": [
             {
@@ -358,7 +369,7 @@
         {
           "id": "traphase-100196",
           "title": "Chat: About Doll: Inferno",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "For Professor Doll to end up like this... Fate is truly unpredictable...",
           "exchange": [
             {
@@ -374,31 +385,31 @@
         {
           "id": "traphase-99865",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I see... I will formulate a foolproof plan..."
         },
         {
           "id": "traphase-99988",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Let's end this quickly!"
         },
         {
           "id": "traphase-99888",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This blade shall carve the path to victory!"
         },
         {
           "id": "traphase-99812",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "How could this be..."
         },
         {
           "id": "traphase-100051",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I... failed to protect you..."
         }
       ]

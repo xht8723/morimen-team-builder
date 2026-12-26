@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "3件套： 黑印掉落 +3.6% 6件套： 队伍唯一。探索开始时扣除至多 100% 死亡抵抗。每扣除 1% 死亡抵抗，就使装备者造成的狂气提高 0.15%。",
-      "sourceHash": "sha256:7e4eb9109810a59d3c852fabd6a6f5f0653575450d517f2cf0c64541d021affd",
-      "status": "reference"
+      "value": "3件套：黑印掉落 +3.6%。6件套：队伍唯一。探索开始时扣除至多 100% 死亡抵抗。每扣除 1% 死亡抵抗，装备者获得的狂气提高 0.2%。",
+      "sourceHash": "sha256:ee07742df3496ba872c6ba49ed2eec774b14e2f83c7ce55a74d1555818b9e64f",
+      "status": "machine"
     }
   }
 }

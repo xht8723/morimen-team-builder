@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：战斗结束后，狂气最低的唤醒体获得 50 点狂气。在星辰篇中，效果改为「使装备者的维度影像造物出现的可能性提高100%」。",
-      "sourceHash": "sha256:d3b6cb93c31fb57c4d9877523b909dd1b2f5f32cfbd0d7606a82307a1283797f",
-      "status": "reference"
+      "value": "队伍唯一：战斗结束后，狂气最低的唤醒体获得 50 点狂气。在星辰篇中，效果改为装备者的维度影像造物出现概率提高 100%，且「腐蚀」套装计数 +1。",
+      "sourceHash": "sha256:bbeea70c1c1f4254b51c357a87d366de0b37ad53e391d68d8d6dd55a3b290b8f",
+      "status": "machine"
     }
   }
 }

@@ -10,13 +10,16 @@
   "assets": {
     "icon": "asset-wheel-0096-icon"
   },
+  "availabilityType": "EVENT",
+  "hasShopSource": true,
+  "acquisitionSource": "Event reward Wheel. Also available from the Lightless exchange shop.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "CRIT_RATE",
   "ownerAwakenerId": "awakener-0001",
   "ownerAwakenerName": "24",
   "lineupToken": "xP",
-  "descriptionTemplate": "{Team Unique}: The wielder switches to the Silver Cod Persona after exploration begins. They will switch between the Silver Cod and Cat Personas after using Exalt.\nSilver Cod: Gain [StateArg1] Keyflare after dealing Active DMG. Cat: Gain a Temporary Crit. DMG increase of +[StateArg2]% after dealing Active DMG. These effects share a maximum of 5 triggers per turn.",
+  "descriptionTemplate": "{Team Unique}: The wielder switches to the {Silver Cod Persona} after exploration begins. They will switch between the Silver Cod and Cat Personas after using Exalt.\n{overlay:overlay.24.silver-cod-persona|Silver Cod}: Gain [StateArg1] Keyflare after dealing Active DMG. {overlay:overlay.24.cat-persona|Cat}: Gain a Temporary Crit. DMG increase of +[StateArg2]% after dealing Active DMG. These effects share a maximum of 5 triggers per turn. If equipped by 24, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Manifold Healing\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
@@ -26,8 +29,13 @@
       "kind": "scaling",
       "values": ["1", "2", "3", "4"],
       "suffix": "%"
+    },
+    "StateArg3": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
+      "suffix": "%"
     }
   },
-  "lore": "<Bold:Silver Cod 24>\nEvery time I pass that fish and chips restaurant, I can't help but want to scream.\nWhy is it always the silver cod that suffers? We're not even real cod!\nIs it our fault that our flesh is firm and delicious?\n\n<Bold:Cat 24>\nSlurp slurp... meow, meow (indeed, indeed)!\n\n<Bold:Silver Cod 24>\nIn the Leonian Kingdom, a silver cod dies every minute to become a human meal.\nYes, as we speak, 10 silver cod have already perished.\nTen in total! Father above, do you hear their cries?\n\n<Bold:Cat 24>\nUh... meow? Meow meow, meow meow (where is it)?\n\n<Bold:Silver Cod 24>\nIt's just a metaphor, silly. You may be a bit dim, but you have a heart of gold, overcoming the base instincts and shortsightedness of a cat.\nListen, I have a plan. I need your help to make it happen...\n\n—Excerpt from \"Explosion at Big John's Fish and Chips: Case Summary Testimony B-03.\" Due to overcrowding at Bethlehem Mental Hospital, the suspect was rejected and held in Londinium Tower for 23 days before being released.",
+  "lore": "<Bold:Silver Cod 24>\nEvery time I pass that fish-and-chips restaurant, I can't help wanting to scream.\n\nWhy is it always the silver cod that suffers? We aren't even real cod!\n\nIs it our fault that our flesh is firm and delicious?\n\n<Bold:Cat 24>\nSlurp, slurp... Meow, meow. (Indeed, indeed!)\n\n<Bold:Silver Cod 24>\nIn the Kingdom of Leonia, one silver cod dies every minute to become a human meal.\n\nYes, as we speak, ten silver cod have already perished.\n\nTen in total! Father above, do you hear their cries?\n\n<Bold:Cat 24>\nUh... meow? Meow, meow, meow, meow. (Where is it?)\n\n<Bold:Silver Cod 24>\nIt's just a metaphor, silly. You may be a little dim, but you have a heart of gold, overcoming the base instincts and shortsightedness of a cat.\n\nListen, I have a plan. I need your help to make it happen...\n\n—Excerpt from \"Explosion at Big John's Fish and Chips: Case Summary Testimony B-03.\" Due to overcrowding at Bethlehem Mental Hospital, the suspect was rejected and held in Londinium Tower for 23 days before being released.",
   "searchTags": ["Keyflare", "Crit DMG"]
 }

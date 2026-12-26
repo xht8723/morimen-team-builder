@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：手牌上限 +2，无法和其他命轮提供的手牌上限叠加。装备者造成的护盾和基础伤害提高 15%，进入超维回合后获得 80 点狂气。释放「湮灭」后所有唤醒体临时暴击伤害 + 25%，3 回合冷却。",
-      "sourceHash": "sha256:3eeafce34c426fcf1e1237a9c209bfbe6ac468d78c269a12df6876f3905f13c1",
-      "status": "reference"
+      "value": "队伍唯一：手牌上限 +2，同类效果无法叠加。装备者的基础伤害和护盾提高 15%。进入超维回合时获得 80 点狂气。「湮灭」充能：所有唤醒体临时暴击伤害提高 25%。",
+      "sourceHash": "sha256:2b6c4332b8fc55e786c38d0f4768cda281b841f2bb405aac72c1d38b83dacfa0",
+      "status": "machine"
     }
   }
 }

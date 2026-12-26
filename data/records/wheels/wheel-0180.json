@@ -10,11 +10,14 @@
   "assets": {
     "icon": "asset-wheel-0180-icon"
   },
+  "availabilityType": "EVENT",
+  "hasShopSource": false,
+  "acquisitionSource": "Event reward Wheel.",
   "rarity": "SSR",
   "realm": "NEUTRAL",
   "mainstatKey": "CRIT_RATE",
-  "lineupToken": "ze",
-  "searchTags": ["Draw", "Aliemus", "Strike"],
+  "lineupToken": "zc",
+  "searchTags": ["Aliemus", "Strike"],
   "descriptionTemplate": "{Team Unique}: At the start of exploration, add 1 {Fall into Night} card to the deck.",
   "descriptionArgs": {
     "StateArg1": {

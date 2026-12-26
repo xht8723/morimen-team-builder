@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "posse-0064",
+  "kind": "posse",
+  "fields": {
+    "name": {
+      "value": "来自暗夜的邪恶",
+      "sourceHash": "sha256:1140c72c56893b1019a2070017c498835cfc8e442887fe9df6be99b52b653d61",
+      "status": "reference"
+    },
+    "description": {
+      "value": "回复 X 点生命。选择 1 名唤醒体获得 20 点狂气。若薇薇安在队，魔药坩埚的倒计时减少 1。数值随原初精通成长。",
+      "sourceHash": "sha256:7188fe7e05ba7d084d0f996564bfd30bb5cce65630b73b2846724c4855f3ce44",
+      "status": "machine"
+    }
+  }
+}

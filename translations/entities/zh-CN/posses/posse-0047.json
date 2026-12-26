@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 1 点算力并临时降低所有敌人 x 点力量。若「徐」在队伍中，对所有敌人施加 1 层痴醉。",
-      "sourceHash": "sha256:d4e8cbcfcaa60d0f9110d436a53937573478a5e1f8ac53b03d211f81400a72e0",
-      "status": "reference"
+      "value": "获得 1 点算力，所有敌人的力量临时降低 X 点。若徐在队，额外对所有敌人施加 1 层痴醉。数值随原初精通成长。",
+      "sourceHash": "sha256:f13ab6d9d657b447efb0fc7627bf09f7ca50980808ce81ac1b8b69005cc9be0f",
+      "status": "machine"
     }
   }
 }

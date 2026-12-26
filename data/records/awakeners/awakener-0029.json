@@ -20,7 +20,7 @@
   "releaseDate": "2024-01-31",
   "faction": "Hybrid",
   "aliases": ["lily"],
-  "searchTags": ["Poison", "Death Resistance", "Heal", "Strike"],
+  "searchTags": ["Poison", "Prepare", "Death Resistance", "Heal", "Strike"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 38,
@@ -65,37 +65,37 @@
         "kind": "introduction",
         "title": "Basic Information",
         "unlockCondition": "Awakener Level 1",
-        "content": "Yearning for an entity she calls \"Mommy\", this girl obediently follows the commands of her \"Master\".\n\nHer true name lost to the world, she is now known only by the form she inhabits: a delicate white filament, reminiscent of a lily, blooming at the center of a giant black eyeball made of sludge. Hence, they named her Lily."
+        "content": "A girl yearning for a \"Mommy\" and obedient to her \"master.\"\nHer true name was lost to the world. The one who came after hastily called her \"Lily\"—she's like a frail white flower blooming within a colossal, sludge-black eyeball."
       },
       {
         "kind": "story",
         "title": "Story: I",
-        "unlockCondition": "Awakener Level 3",
-        "content": "When Erica tried to pull the records on Lily Oswood, she returned eighty-one error alerts. Lily was forgotten by the world once; her birth certificate and her medical files have all rotted into a handful of black silt.\nWe can still observe the shape of her Silvercore with specialized instruments: fine and curling, like several strands of hair twisted together—more precisely, like an infant's downy hair.\nOne point deserves particular attention. Lily always shows an unusual attachment to her Linker. Presenting yourself as her \"mother,\" rather than as a \"companion\" or a \"master,\" will likely bring you close to her much faster."
+        "unlockCondition": "Affinity Level 3",
+        "content": "When Erica tried to pull the records on Lily Oswood, she returned 81 error alerts. Lily was forgotten by the world once; her birth certificate and her medical files have all rotted into a handful of black silt.\nWe can still observe the shape of her Silver Core with specialized instruments: fine and curling, like several strands of hair twisted together—more precisely, like an infant's downy hair.\nOf particular note is Lily's strong attachment to her Linker. Taking the role of her \"Mommy,\" rather than her \"companion\" or \"master,\" may be the quickest way to earn her trust."
       },
       {
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "The aftereffects of an incomplete Awakening, along with the psychological shock of being handed to a new Linker, have left Lily's personality and mind noticeably regressed. Everyone on campus has noticed how little she speaks.\nApart from trailing after the Keeper and the Awakener Lotan, Lily is almost never seen around the university on her own. She doesn't come to class, and she doesn't join the younger Awakeners' games. When she isn't deployed, she simply waits in her dorm, quietly, for orders.\nHer window looks straight out onto the Keygrave behind the campus. At sunset she stands there, staring out at the graves under that dull yellow light.\nThe silver-key headstones draw long, thin shadows in the low sun, and Lily at the window is every bit as silent as they are."
+        "content": "The aftereffects of an incomplete Awakening, along with the psychological shock of being handed to a new Linker, have caused some regression in Lily's personality and mental development. Everyone on campus has noticed how little she speaks.\nApart from trailing after the Keeper and the Awakener Lotan, Lily is almost never seen around the university on her own. She doesn't come to class, and she doesn't join the younger Awakeners' games. Between deployments, she waits quietly in her room for orders.\nHer window looks straight out onto the Keygrave behind the campus. At sunset she stands there, staring out at the graves under that dull yellow light.\nThe key-shaped headstones cast long, thin shadows in the low sun, and Lily at the window is every bit as silent as they are."
       },
       {
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "\"Mommy, Mommy, I didn't cry when I got the shot!\"\n\n\"You're so brave!\"\n\n\"Because I knew Mommy was coming back! It didn't hurt at all!\"\n\n...\n\n\"Master, give me an order.\"\n\n\"Lie down on the operating table; the operation will start in fifteen minutes. Did you take your medicine on time?\"\n\n\"I did, Master.\"\n\n\"I'll cut you here.  It doesn't hurt, right?\"\n\n\"... It doesn't hurt, Master.\""
+        "content": "\"Mommy, Mommy, Lily didn't cry when Lily got the shot!\"\n\"Lily is such a brave girl.\"\n\"It doesn't hurt anymore when Lily thinks about Mommy coming back soon!\"\n\n...\n\n\"Master, give me an order.\"\n\"Lie down on the operating table; the operation will start in fifteen minutes. Did you take your medicine on time?\"\n\"I did, Master.\"\n\"I'm cutting here. It doesn't hurt, does it?\"\n\"... It doesn't hurt, Master.\""
       },
       {
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "Better if she had never woken at all. Those who have sunk into the abyss were never meant to open their eyes to the blazing sun.\nShe was supposed to be numb experimental material, someone the world had already buried—no capacity for pain, no hunger to be loved.\nHer mother could not let her go, and that made a tragedy of her entire life. Lily is still lost in the same question: whether she ought to submit to what the world has arranged for her.\nPerhaps one day someone who defies fate will give her the answer."
+        "content": "Better if she had never woken at all. Those who have sunk into the abyss were never meant to open their eyes to the blazing sun.\nShe was supposed to be an insensate test subject, someone the world had already buried—no capacity for pain, no hunger to be loved.\nHer Mommy's refusal to let go forged the tragedy of her entire life. Lily still does not know whether she should accept the fate the world has chosen for her.\nPerhaps one day she will find her answer in someone who refuses to accept their own."
       },
       {
         "kind": "story",
         "title": "Story: V",
         "unlockCondition": "Affinity Level 10",
-        "content": "The small soul, which should have been lost to the river of history, relied on her mother's wish, the abundant spiritual energy from establishing the magic circle with @1@2@1, and the fusion with the giant creature frozen beneath Elworth, resurrecting as the monster \"Lily\".\n\nDue to incomplete awakening, Lily at the beginning had no consciousness, merely a combat doll that obeyed orders.\n\nFrancis Oswood, a member of the Sculptors' Association, used Lily as a prototype to conduct illegal experiments lasting @2 years. From Francis's diary, it was known that Lily's state back then was extremely unstable, often going out of control and causing localized destruction, which forced Francis to frequently change residences.\n\nWith the intake of the gnosis elixir and the implantation of the silver chip, Lily regained her perception and some memories on an undocumented day. After some twists and turns, Francis took over the almost bankrupt Lai Hospital and transformed it into a testing ground.\n\nDuring the \"Hellhound\" incident in Lai Town No. L-776, her mother, Francis Oswood, was trapped in her self-created anomalous dimension and lost contact."
+        "content": "The tiny soul destined to be lost to oblivion was anchored by her mother's wish and the surge of energy from the ritual array established by @1@2@1. Fusing with the colossal entity slumbering beneath the ice of Elworth, she was resurrected as the monstrous maiden, \"Lily.\"\nDue to incomplete awakening, Lily initially had no consciousness. She was merely a mindless puppet that obeyed orders.\nFrancis Oswood, a member of the Sculptors' Association, used Lily as a test subject to conduct illegal experiments lasting @2 years. From Francis's diary, it was known that Lily was extremely unstable at the time, often losing control and causing localized destruction, which forced Francis to frequently change residences.\nWith the intake of the Gnosis Elixir and the implantation of the Silver Core, Lily regained her perception and some memories on an undocumented day. After some twists and turns, Francis took over the almost bankrupt Rye Sanatorium and transformed it into a testing ground.\nDuring Incident L-776, the \"Hellhound\" incident in Rye Town, her Mommy, Francis Oswood, was trapped in an anomalous dimension of her own making and lost contact."
       }
     ],
     "voiceLines": {
@@ -152,7 +152,7 @@
         },
         {
           "id": "voice-5682",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "A warm and fuzzy feeling in my chest... Lily, Lily is so happy, the tears are...\nMommy, let's celebrate together."
         },
@@ -310,13 +310,13 @@
         {
           "id": "traphase-100066",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Is this how it's done? Lily understands."
         },
         {
           "id": "traphase-100091",
           "title": "Chat: About Aigis",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My pustules... They like you, Aigis.",
           "exchange": [
             {
@@ -332,7 +332,7 @@
         {
           "id": "traphase-99964",
           "title": "Chat: About Helot",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A familiar scent... It's nice. I feel so safe around you.",
           "exchange": [
             {
@@ -348,7 +348,7 @@
         {
           "id": "traphase-99788",
           "title": "Chat: About Aurita",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My pustules... are not jellyfish...",
           "exchange": [
             {
@@ -364,7 +364,7 @@
         {
           "id": "traphase-100212",
           "title": "Chat: About Nymphaea",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Yes. I believe you...",
           "exchange": [
             {
@@ -378,40 +378,40 @@
           ]
         },
         {
+          "id": "traphase-127017",
+          "title": "Chat: About Xu",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
+          "content": "Lily. Likes mother."
+        },
+        {
           "id": "traphase-100182",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Lily will do as you say, Master."
         },
         {
           "id": "traphase-100218",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "My pustules are getting agitated."
         },
         {
           "id": "traphase-99804",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Lily will protect you!"
         },
         {
           "id": "traphase-100209",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Did I do it wrong...?"
         },
         {
           "id": "traphase-99770",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Lily... can't stand up again..."
-        },
-        {
-          "id": "traphase-127017",
-          "title": "Chat: About Xu",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
-          "content": "Lily. Likes mother."
         }
       ]
     }

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：融痕售卖卡牌处允许售卖症状卡，卖出症状卡后获得 25 点黑印。在星辰篇中，效果改为「使装备者的维度影像造物出现的可能性提高100%」。",
-      "sourceHash": "sha256:4f722ee9541c64c5077c3845610d75c9eaa508fd5ffa0f2fb8a7870bf855d507",
-      "status": "reference"
+      "value": "队伍唯一：融痕售卖卡牌处允许售卖症状卡，卖出症状卡后获得 25 点黑印。在星辰篇中，效果改为装备者的维度影像造物出现概率提高 100%，且「汇流」套装计数 +1。",
+      "sourceHash": "sha256:eae7a96ad59bb2961ea588ce89117b728c3045137a54e20a2ba5c06ac89685bb",
+      "status": "machine"
     }
   }
 }

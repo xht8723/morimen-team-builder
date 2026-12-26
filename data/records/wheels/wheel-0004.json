@@ -10,17 +10,20 @@
   "assets": {
     "icon": "asset-wheel-0004-icon"
   },
+  "availabilityType": "LIMITED_FADED_LEGACY",
+  "hasShopSource": false,
+  "acquisitionSource": "Faded Legacy signature Wheel; featured in certain limited Wheel banners. Also included in the permanent Wheel summon pool.",
   "rarity": "SSR",
   "realm": "CARO",
   "mainstatKey": "CRIT_RATE",
   "ownerAwakenerId": "awakener-0046",
   "ownerAwakenerName": "Sorel",
   "lineupToken": "xc",
-  "descriptionTemplate": "{Team Unique}: For every instance of DMG dealt by the wielder, there is a [StateArg3]% chance for the wielder to gain 2% Temporary Crit. DMG. After the wielder releases Exalt, they deal Active DMG 3 times to a random enemy equal to [StateArg1]% of the wielder's ATK. If the current realm is {Caro}, for every {Embryo} {Devoured}, {Embryo Fusion} +[Blood:StateArg2].",
+  "descriptionTemplate": "{Team Unique}: For every instance of DMG dealt by the wielder, there is a [StateArg3]% chance for the wielder to gain 2% Temporary Crit. DMG. After the wielder releases Exalt, they deal Active DMG 3 times to a random enemy equal to [StateArg1]% of the wielder's ATK. If the current realm is {Caro}, each {Embryo} {Devoured} grants {Embryo Fusion} equal to [Blood:StateArg2]% of its maximum.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
-      "values": ["15", "20", "25", "30"],
+      "values": ["15", "30", "45", "60"],
       "suffix": "%"
     },
     "StateArg2": {
@@ -33,6 +36,6 @@
       "suffix": "%"
     }
   },
-  "lore": "A countryside village girl wearing an extravagant gown, gold and silver jewelry, and a feather fan sneaks into the world of the elite...\nNothing could be more improper than this. A person of lower status trespassing into our ranks is simply scandalous...!\nI say, there should be mandatory identification badges indicating their status, so they are not mistaken for one of us.\n—Duke Philip Harold\n\nIf you live in Londinium, you must be familiar with the so-called \"Sorel Effect.\" \nStill worried that your clothes won't sell? You'd better pray you have some connections to gain the favor of Lady Sorel—yes, even a ridiculously silly pig-tail dress hat, if placed on Lady Sorel's head, will sell like hotcakes.\nShe is the pop idol of the new era.\n—\"The Fame Quiz of Lady Sorel,\" The Lady's Guide\n\nIt was a clear summer night.\nWe sat together on the marble-paved terrace, sipping aged noble botrytis wine, discussing poetry and world peace.\nAnd then something happened @4\nGet to the point? Ahem, my apologies...\nIn short, this woman cheated me out of three thousand Leo Fang, two properties in Soreland, and a sincere heart!\n—A heartbroken viscount who wishes to remain anonymous",
+  "lore": "A country girl from the provinces, dressed in an extravagant gown and adorned with gold and silver jewelry, sneaks into the world of the elite with a feather fan in hand...\nNothing could be more improper. Someone of inferior status trespassing among our ranks is simply scandalous!\nI say, there should be mandatory identification badges displaying one's social standing, so such people cannot be mistaken for one of us.\n\n—Duke Philip Harold\n\nIf you live in Londinium, you must be familiar with the so-called \"Sorel Effect.\"\nStill worried that your clothes will not sell? You had better pray that you have connections enough to win Lady Sorel's favor. Even a ridiculously silly pig-tail dress hat will sell like hotcakes if placed on Lady Sorel's head.\nShe is the pop idol of the new era.\n\n—\"The Fame Quiz of Lady Sorel,\" <Italic:The Lady's Guide>\n\nIt was a clear summer night.\nWe sat together on the marble-paved terrace, sipping aged noble botrytis wine and discussing poetry and world peace.\nAnd then something happened @4\nGet to the point? Ahem, my apologies...\nIn short, this woman cheated me out of three thousand Leo Fang, two properties in Sc@1and, and a sincere heart!\n\n—A heartbroken viscount who wishes to remain anonymous",
   "searchTags": ["Crit DMG", "Embryo Fusion"]
 }

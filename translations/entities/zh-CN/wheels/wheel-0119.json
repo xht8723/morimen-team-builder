@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：切换至「怒涛」姿态时，获得等同于当前界域精通 20% 的临时界域精通，3 回合冷却。",
-      "sourceHash": "sha256:0dcf3fd2f3fc77aa99d7f32e9ebaeef971bc5dc3dcabab00b13470b5fd4f08d6",
-      "status": "reference"
+      "value": "队伍唯一：「怒涛」充能：获得相当于当前界域精通 20% 的临时界域精通，本次怒涛也享受该加成。若由「莫丝」装备，调查成功后获得的同调率提高 25%，该加成在「默斯克斯的呼唤」活动期间翻倍。",
+      "sourceHash": "sha256:df3dd3f7fa42a0891d675040d9c8b999674c6012c9188977822dd97c2ee83f2c",
+      "status": "machine"
     }
   }
 }

@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "获得 Arg2 点力量。选择 1 名唤醒体，从其他唤醒体处偷取最多 10 点狂气。若鲸皇·萝坦在队伍中，其下一次「打击」额外生效 1 次。数值随原初精通成长。",
-      "sourceHash": "sha256:1651ee5a2e25106e963d662264471993e42e028e8bd17f9409bb0ed9ff582e3a",
+      "value": "获得 X 点力量。选择 1 名唤醒体，从其他唤醒体处偷取至多 10 点狂气。鲸皇·萝坦下次「打击」额外生效 1 次。数值随原初精通成长。",
+      "sourceHash": "sha256:c9263a51a0aa51dd46e5bd207f80ca206ea50f6b38dffe78a3e3c463ff4a8683",
       "status": "machine"
     }
   }

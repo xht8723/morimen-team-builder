@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0182",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "她和她的树洞",
+      "sourceHash": "sha256:e0279c56fe0bbeb855ea76301e320e5af0f4ad98b0ce94c68a33f35b314935bd",
+      "status": "reference"
+    },
+    "description": {
+      "value": "队伍唯一：装备者造成的固定侵蚀提高 30%，狂气爆发的固定生命回复提高 15%。若由「薇薇安」装备，调查成功后获得的同调率提高 25%，该加成在「今夜无人生还」活动期间翻倍。",
+      "sourceHash": "sha256:a16e35d0e339eeef270cc4ec310c6e5ccaddb83ffb34f88fc42280a14df51435",
+      "status": "machine"
+    }
+  }
+}

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者造成固定中毒和触发中毒效果提高 10%。装备者每回合首次触发共振打出自身指令卡或回合结束后重置自身共振计数。时获得 10 点狂气。",
-      "sourceHash": "sha256:193e175679e1075e5b8d949b9ea1c9e4ef1e87a4006b48b634da5c269501a95b",
-      "status": "reference"
+      "value": "队伍唯一：装备者造成的固定中毒和触发中毒的效果提高 10%。装备者每回合首次触发共振时获得 10 点狂气。若由「徐」装备，调查成功后获得的同调率提高 25%，该加成在「海城旧闻」活动期间翻倍。",
+      "sourceHash": "sha256:fc2d70c9f5549181a9dbe2ebdd2969c6d66acc101ba7008b8c28cf8b2daa99be",
+      "status": "machine"
     }
   }
 }

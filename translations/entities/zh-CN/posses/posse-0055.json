@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "所有唤醒体获得 Arg1 点狂气。数值随原初精通成长。",
-      "sourceHash": "sha256:d75441d66bc15aa9cd381cf1503761457b2c39d4ae1d6bc08bdd5d56ad579642",
+      "value": "所有唤醒体各获得 5 点狂气。数值随原初精通成长。",
+      "sourceHash": "sha256:43aa362f4ea9e45900437cbb3a4b5d8adeb9e02c75b56bc4301476733810559d",
       "status": "machine"
     }
   }

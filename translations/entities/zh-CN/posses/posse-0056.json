@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "回复 Arg1 点生命。数值随原初精通成长。",
-      "sourceHash": "sha256:cab247998d74c0425fc0ab3b638d9d21656c165631128bd541631ab6a1764471",
+      "value": "回复 X 点生命。数值随原初精通成长。",
+      "sourceHash": "sha256:349bbc02eda196376742afa1b9a07285eb59368699d09d7a16d9c8765a103c2a",
       "status": "machine"
     }
   }

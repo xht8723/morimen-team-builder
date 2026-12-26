@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0186",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "不朽之梦",
+      "sourceHash": "sha256:4d8fc84d99bfc38f43e0e2386916bb462ee582cc5d3f97b6f409b7dea7e5bf1e",
+      "status": "reference"
+    },
+    "description": {
+      "value": "号令触腕的效果提高 15%，触腕自动攻击的伤害倍率提高 25%。若由「神王·图鲁」装备，调查成功后获得的同调率提高 25%，该加成在「向未竟之国」活动期间翻倍。",
+      "sourceHash": "sha256:1e1c1eb720182588db969956365ddb9b1a932447bd51f7285e4a14a4eb0b865f",
+      "status": "machine"
+    }
+  }
+}

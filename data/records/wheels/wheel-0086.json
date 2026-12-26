@@ -10,11 +10,14 @@
   "assets": {
     "icon": "asset-wheel-0086-icon"
   },
+  "availabilityType": "PERMANENT",
+  "hasShopSource": false,
+  "acquisitionSource": "Included in the permanent Wheel summon pool.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "ALIEMUS_REGEN",
   "lineupToken": "J",
-  "descriptionTemplate": "{Team Unique}: After Exalt, gain Shield equal to [StateArg1]% of the wielder's DEF.",
+  "descriptionTemplate": "{Team Unique}: After the wielder releases Exalt, gain Shield equal to [StateArg1]% of the wielder's DEF.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",

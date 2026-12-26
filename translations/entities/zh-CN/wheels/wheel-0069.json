@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：首领战开始后，消耗最多 50 黑印，每消耗 1 点黑印获得 5% 死亡抵抗触发后在本次调查中概率减半，获得的死亡抵抗减半。。在星辰篇中，效果改为「使装备者的维度影像造物出现的可能性提高100%」。",
-      "sourceHash": "sha256:c49cef794eae0dfdfc92af61fbeab5c5351e6a11d321c038bab2fa318c7cb0c7",
-      "status": "reference"
+      "value": "队伍唯一：首领战开始时消耗至多 50 点黑印，每消耗 1 点黑印获得 5% 死亡抵抗。在星辰篇中，效果改为装备者的维度影像造物出现概率提高 100%，且「血祭」套装计数 +1。",
+      "sourceHash": "sha256:b8d43a3c551b38ff126fcc85ecdbe83bfa57176ea71dc4cd5114d171fe300e19",
+      "status": "machine"
     }
   }
 }

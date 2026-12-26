@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：超维回合装备者获得 3 层「心火」，装备者本回合打出指令卡时消耗 1 层，使其最终伤害和护盾提高 15%。",
-      "sourceHash": "sha256:cef87e85645eb1dffdd94c9737bd96e1e02838697413e3e8f5f602ee8c2ad154",
-      "status": "reference"
+      "value": "队伍唯一：超维回合装备者获得 3 层「心火」，装备者本回合打出指令卡时消耗 1 层，使其最终伤害和护盾提高 15%。若由「波吕克斯」装备，调查成功后获得的同调率提高 25%，该加成在「极昼的终夜」活动期间翻倍。",
+      "sourceHash": "sha256:e1080b97a4970986c777c2c9989400cdee5d8e283eaa15d284421c2234fc31ce",
+      "status": "machine"
     }
   }
 }

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0181",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "先知的难题",
+      "sourceHash": "sha256:7eb29b164f892302aded40504d469ecaf8943b3088d719b08da08cd972652e39",
+      "status": "reference"
+    },
+    "description": {
+      "value": "队伍唯一：装备者造成的固定侵蚀提高 60%，狂气爆发的固定生命回复提高 30%。释放狂气爆发后，获得相当于当前永久力量 25% 的临时力量，冷却 3 回合。",
+      "sourceHash": "sha256:f90dbb33ea16b90a416249e078632a3632ea5a76661b022509ac9b9addf0f9fb",
+      "status": "machine"
+    }
+  }
+}

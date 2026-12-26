@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：战斗开始时，获得等同于装备者防御力 30% 的护盾。触发死亡抵抗触发后在本次调查中概率减半，获得的死亡抵抗减半。后，下回合开始时再次触发该效果。",
-      "sourceHash": "sha256:dcb3be07fd69df3e0b4e8fe90c2e56aeac0cfb260b17ab5951ab38815f560fb8",
-      "status": "reference"
+      "value": "队伍唯一：战斗开始时，获得相当于装备者防御力 30% 的护盾。触发死亡抵抗后，下回合开始时再次触发该效果。若由「克珀珊特」装备，调查成功后获得的同调率提高 25%，该加成在「于暴雨中摇曳」活动期间翻倍。",
+      "sourceHash": "sha256:a01f9b31904bb2f58ac51b6a483b2ae2666868ae735b71ec793f7627a8009909",
+      "status": "machine"
     }
   }
 }

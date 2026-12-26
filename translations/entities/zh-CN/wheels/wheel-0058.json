@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者生命回复提高 10%。释放狂气爆发后，下回合开始时回复 10% 已损失生命。",
-      "sourceHash": "sha256:97726b24a8e438d969379ff42980bf45024448db7581d42b37f7cebf7e8734cf",
+      "sourceHash": "sha256:bc3ceecd9d056113643707c1bb2a43ed77e4974cea49b70efa49e3921a9dcf8b",
       "status": "reference"
     }
   }

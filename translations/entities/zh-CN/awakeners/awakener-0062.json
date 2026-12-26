@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "awakener-0062",
+  "kind": "awakener",
+  "fields": {
+    "name": {
+      "value": "薇薇安",
+      "sourceHash": "sha256:c0b028478c06f3acda8b32e7668e6b5a3cfc3b933392aeb4fe81684dc45f624e",
+      "status": "reference"
+    },
+    "description": {
+      "value": "如果要用一种声音来形容薇薇安，那一定是「咕嘟」。\n\n坩埚里的药水咕嘟咕嘟地沸腾，浴池里咕嘟咕嘟地冒着热气。蟾蜍鼓起肚子，一呼气，也是咕嘟咕嘟。\n\n她就坐在这片懒洋洋的咕嘟声里，自己也咕嘟咕嘟地吹起泡泡。\n\n仿佛明天永远不会到来。",
+      "sourceHash": "sha256:206713fd686680bb961bdeccc383ee75e9fe760dc37eee2624a7796945c68a22",
+      "status": "machine"
+    }
+  }
+}

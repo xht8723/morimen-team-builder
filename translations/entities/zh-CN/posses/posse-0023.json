@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "选择 1 张手中的非衍生指令卡，获得一张附加消耗的原始复制，并使指令卡的所有者获得 15 点狂气。",
-      "sourceHash": "sha256:3dd82f8f83670548cf9cdf3e3b77d88b853fc84e37e7c50c823025f10458ea37",
-      "status": "reference"
+      "value": "选择手中 1 张非衍生指令卡，生成 1 张附加消耗的原始复制，所属唤醒体获得 15 点狂气。泰旖丝获得 30 层猩红狂热。数值随原初精通成长。",
+      "sourceHash": "sha256:033d6b0684c75de8986de02143c4403628788f83a0c30515b77e422d3de3ea11",
+      "status": "machine"
     }
   }
 }

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "3件套： 暴击率 +7.2% 6件套： 队伍唯一。装备者每回合首次消耗胚胎后，每拥有 1 条触腕获得 8% 临时暴击伤害，最大 80%。",
-      "sourceHash": "sha256:bf59e38affbca368f8e81edf42f87458fc8225c99536d3b12f8f11722b331ca2",
-      "status": "reference"
+      "value": "3件套：暴击率 +7.2%。6件套：队伍唯一。装备者每回合首次消耗胚胎后，每拥有 1 条触腕，获得 10% 临时暴击伤害，至多获得 100%。",
+      "sourceHash": "sha256:2634f6f477d5918760da048f88efe392eee1cb359cdc8071f677aa1c2c311a3b",
+      "status": "machine"
     }
   }
 }

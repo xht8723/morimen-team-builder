@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0185",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "不眠的夙愿",
+      "sourceHash": "sha256:6b429a0009d0650e3d599d692e9f4230fdf0ceff7726b7b91307521a78f593c9",
+      "status": "reference"
+    },
+    "description": {
+      "value": "队伍唯一：算力上限 +1，同类效果无法叠加。装备者造成的固定伤害提高 50%，号令触腕的效果提高 35%，触腕自动攻击的伤害倍率提高 50%。",
+      "sourceHash": "sha256:7680ed9430ff1778ef302271ba9b96ccf3f7f7ba4073185b11033757243386c5",
+      "status": "machine"
+    }
+  }
+}

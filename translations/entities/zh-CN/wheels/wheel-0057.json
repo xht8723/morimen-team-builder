@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：打出装备者的卡牌后，获得等同于装备者 12% 防御力的护盾，每有 1 条触腕就使护盾提高装备者防御力的 3%。该效果单个回合只生效 1 次。",
-      "sourceHash": "sha256:4be749d329412c5c8a816b2c7c7f1c103883c37ca30f9d4511f194931a89a603",
-      "status": "reference"
+      "value": "队伍唯一：打出装备者的卡牌后，获得等同于装备者 24% 防御力的护盾，每有 1 条触腕就使护盾提高装备者防御力的 6%。该效果单个回合只生效 1 次。",
+      "sourceHash": "sha256:5004ec05f6d2d0a5d971dc568a6e08e0179d79250e17df38496b4ac5e4c9c28a",
+      "status": "machine"
     }
   }
 }

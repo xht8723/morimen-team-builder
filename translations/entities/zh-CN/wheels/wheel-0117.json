@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者每回合首次释放钥令后 100% 概率抽 1 张装备者的「打击」。",
-      "sourceHash": "sha256:1271ec42288c7c4bfdf00b1e1c5b2ced01c793ae29adb8b3c8bfc2484e6157d2",
-      "status": "reference"
+      "value": "队伍唯一：装备者每回合首次释放钥令后 100% 概率抽 1 张装备者的「打击」。若由「茉夏」装备，调查成功后获得的同调率提高 25%，该加成在「雾境的燔礼」活动期间翻倍。",
+      "sourceHash": "sha256:aa9a580c4a767ac991fbc0f0cd5f3ecdbbd4da90cda4016004f022450c2f933e",
+      "status": "machine"
     }
   }
 }

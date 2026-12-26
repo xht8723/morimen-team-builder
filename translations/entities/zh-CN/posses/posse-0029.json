@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "发现 3 个随机的钥令，选择其中 1 个触发其效果并获得 200 点银钥能量。",
-      "sourceHash": "sha256:e7272da912020ec678f03882818dde9cf670a1fe4799117e539106a0986976c0",
-      "status": "reference"
+      "value": "从 3 个随机钥令中选择 1 个触发效果，获得 200 点银钥能量。塔薇下次「万物归一」额外发现 5 张技能卡，至多叠加 3 次。数值随原初精通成长。",
+      "sourceHash": "sha256:4e55beaaa067098a2c2bbadb4a4eff8250a55f9843e4c12466b2ae6435cb89d0",
+      "status": "machine"
     }
   }
 }

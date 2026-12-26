@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：关卡开始后，获得 30 点黑印。造物上限+2。在星辰篇中，效果改为「使装备者的维度影像造物出现的可能性提高100%」。",
-      "sourceHash": "sha256:123f8fd2e7d7122a05d823e839c00184fdfc4b065389729bb9bd8167755d7739",
-      "status": "reference"
+      "value": "队伍唯一：关卡开始后，获得 30 点黑印。造物上限+2。在星辰篇中，效果改为装备者的维度影像造物出现概率提高 100%，且「血肉」套装计数 +1。",
+      "sourceHash": "sha256:56eb1f2a69556cdcebbe437494009fda311a29ebfe70e8b89beaa4ab307e05d0",
+      "status": "machine"
     }
   }
 }

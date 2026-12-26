@@ -12,12 +12,17 @@ describe("share-code codec", () => {
     expect(result).toEqual({ ok: true, code: `@@${"a".repeat(17)}@@` });
   });
 
-  it("round-trips the documented real-game sample exactly", () => {
-    const sample = "@@xhvNuyRxhvRxXro6vBnw2@@";
+  it("keeps the documented Xu lineup intact after token changes", () => {
+    const sample = "@@xgvNuyPxhvRxXro6vBnw2@@";
     const decoded = decodeTeam(sample);
 
     expect(decoded.ok).toBe(true);
     if (!decoded.ok) return;
+    expect(decoded.team.slots[0]).toEqual({
+      awakenerId: "awakener-0054",
+      wheelIds: ["wheel-0013", "wheel-0026"],
+      covenantId: "covenant-0019",
+    });
     expect(encodeTeam(decoded.team)).toEqual({ ok: true, code: sample });
   });
 
@@ -29,7 +34,7 @@ describe("share-code codec", () => {
     team.posseId = "posse-0062";
 
     const encoded = encodeTeam(team);
-    expect(encoded).toEqual({ ok: true, code: "@@4aaayjyAzbaaaaaaaaa8@@" });
+    expect(encoded).toEqual({ ok: true, code: "@@4aaayiyvy0aaaaaaaaa8@@" });
     if (!encoded.ok) return;
 
     const decoded = decodeTeam(encoded.code);
@@ -43,7 +48,7 @@ describe("share-code codec", () => {
     expect(decoded.team.posseId).toBe("posse-0062");
   });
 
-  it("round-trips the new Ogier, wheels, and posse", () => {
+  it("round-trips the 2.6.1 Ogier, wheels, and posse", () => {
     const team = createDefaultTeams()[0];
     team.slots[0].awakenerId = "awakener-0061";
     team.slots[0].wheelIds = ["wheel-0178", "wheel-0179"];
@@ -51,7 +56,7 @@ describe("share-code codec", () => {
     team.posseId = "posse-0063";
 
     const encoded = encodeTeam(team);
-    expect(encoded).toEqual({ ok: true, code: "@@xsaaazczdzeaaaaaaaaa0@@" });
+    expect(encoded).toEqual({ ok: true, code: "@@xraaazazbzcaaaaaaaaa0@@" });
     if (!encoded.ok) return;
     const decoded = decodeTeam(encoded.code);
     expect(decoded.ok).toBe(true);
@@ -62,6 +67,34 @@ describe("share-code codec", () => {
     });
     expect(decoded.team.slots[1].wheelIds[0]).toBe("wheel-0180");
     expect(decoded.team.posseId).toBe("posse-0063");
+  });
+
+  it.each([
+    ["@@xtxsaazhzgzdzezfzkzlaHJIaxb@@", "posse-0064"],
+    ["@@xtxsaazhzgzdzezfzkzlaHJIaxc@@", "posse-0065"],
+  ])("round-trips the 2.7 roster with two-character posse %s", (code, posseId) => {
+    const team = createDefaultTeams()[0];
+    team.slots[0] = {
+      awakenerId: "awakener-0063",
+      wheelIds: ["wheel-0185", "wheel-0186"],
+      covenantId: "covenant-0022",
+    };
+    team.slots[1] = {
+      awakenerId: "awakener-0062",
+      wheelIds: ["wheel-0181", "wheel-0182"],
+      covenantId: "covenant-0024",
+    };
+    team.slots[2].wheelIds = ["wheel-0183", "wheel-0184"];
+    team.slots[2].covenantId = "covenant-0023";
+    team.slots[3].wheelIds[0] = "wheel-0187";
+    team.posseId = posseId;
+
+    expect(encodeTeam(team)).toEqual({ ok: true, code });
+    expect(decodeTeam(code)).toMatchObject({ ok: true, team: { slots: team.slots, posseId } });
+  });
+
+  it("rejects an incomplete two-character posse", () => {
+    expect(decodeTeam("@@aaaaaaaaaaaaaaaax@@")).toEqual({ ok: false, reason: "unknownPosse" });
   });
 
   it("rejects trailing data and case-changed tokens", () => {

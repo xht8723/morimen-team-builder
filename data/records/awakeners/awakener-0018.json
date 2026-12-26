@@ -20,7 +20,7 @@
   "releaseDate": "2025-02-10",
   "faction": "Among the Stars",
   "aliases": ["doll: inferno", "g-doll"],
-  "searchTags": ["Weakness", "Vulnerable", "Poison", "Arithmetica", "Draw", "Heal", "Max HP DMG", "Self-Damage"],
+  "searchTags": ["Weakness", "Vulnerable", "Poison", "STR Down", "Arithmetica", "Draw", "Heal", "Max HP DMG", "Self-Damage"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 24,
@@ -70,14 +70,14 @@
       {
         "kind": "story",
         "title": "Story: I",
-        "unlockCondition": "Awakener Level 3",
+        "unlockCondition": "Affinity Level 3",
         "content": "Until the whole truth came out, no one had ever suspected that Doll was the one behind that string of appalling disasters.\nInside Mythag and out on the Dissolution front, she had always been the mainstay, the lamp at the top of the tower—the one thing everyone believed would never move.\nAs one star after another in humanity's night sky was broken and scattered by Dissolution, that unwavering lamp was cruelly snuffed out as well, and became a hand in the shadows, working with the same darkness it had once held back.\nTornadoes, floods, great earthquakes... crude murder was far too inefficient for a genius's plans. With her intellect not diminished by a single degree, she remade the Silver Technology she had once been so proud of into lethal instruments for \"moving the world,\" and sent one gift of ruin after another into places Mythag's eyes could not reach.\nBy the time she was captured, her corroded brain could no longer control the doll's body with any precision. The face that had once been calm as still water was full of twisted, uncanny expression, as though meeting her eyes would be enough to drop a person into madness.\nWithout ever agreeing on it, everyone chose to ignore her occasional blurred muttering, even though it may truly have given away the truth of the world.\nBecause what happened to her had proven once again that human beings, in the end, cannot live without meaning."
       },
       {
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "As this Genesis Awakener, formerly the \"Brain in a Vat,\" has a history of breaking free of the S355 restraint unit, Director Czort has carried out its transfer into a new type of specialized Dissolution restraint unit.\nThe unit is located deep in the Black Pool. No other instrument or object is to be present within a thirty-meter radius of it, and the Black Pool monitoring team is to run inspection rounds at least once every sixty minutes.\nMonitoring shows that the Awakener remains conscious at all times and has almost never been observed to sleep. She has attempted to tell patrol members about the illegal Silvercore modification experiments she previously conducted; one team member fell into madness after a brief exchange with her.\nAll patrol teams now consist of three members. Contact or conversation with the Awakener is strictly forbidden, and soundproof ear protection must be worn for the full duration of the round.\n...\nThis Awakener's confidentiality classification has been raised to the highest level of Awakener custody. No one with knowledge of her may disclose any information about her within Mythag or outside it, and no one may visit without the Director's approval and personal escort.\n—Excerpt from the Mythag Black Pool Monitoring Team Report Log"
+        "content": "As this Genesis Awakener, formerly the \"Brain in a Vat,\" has a history of breaking free of the S355 restraint unit, Director Czort has carried out its transfer into a new type of specialized Dissolution restraint unit.\nThe unit is located deep in the Black Pool. No other instrument or object is to be present within a hundred-foot radius of it, and the Black Pool monitoring team is to run inspection rounds at least once every sixty minutes.\nMonitoring shows that the Awakener remains conscious at all times and has almost never been observed to sleep. She has attempted to tell patrol members about the illegal Silvercore modification experiments she previously conducted; one team member fell into madness after a brief exchange with her.\nAll patrol teams now consist of three members. Contact or conversation with the Awakener is strictly forbidden, and soundproof ear protection must be worn for the full duration of the round.\n...\nThis Awakener's confidentiality classification has been raised to the highest level of Awakener custody. No one with knowledge of her may disclose any information about her within Mythag or outside it, and no one may visit without the Director's approval and personal escort.\n—Excerpt from the Mythag Black Pool Monitoring Team Report Log"
       },
       {
         "kind": "story",
@@ -89,7 +89,7 @@
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "All meaning scatters like sand, the world's false curtain falls away before her eyes, and everything returns to the first darkness.  \nIn the last performance on that lightless stage, the dancer of science goes on dancing with everything she has.  \nShe no longer minds that Dissolution is slowly eating her, because the ending of the piece was written before it began.  \nAs always, she will give the world every ounce of her genius, by the method that comes closest to truth.  \nPress her a little and she will insist she still loves humanity and the world—that she means to end all suffering here, and bring people home to where they truly began."
+        "content": "All meaning scatters like sand, the world's false curtain falls away before her eyes, and everything returns to the first darkness. \nIn the last performance on that lightless stage, the dancer of science goes on dancing with everything she has. \nShe no longer minds that Dissolution is slowly eating her, because the ending of the piece was written before it began. \nAs always, she will give the world every ounce of her genius, by the method that comes closest to truth. \nPress her a little and she will insist she still loves humanity and the world—that she means to end all suffering here, and bring people home to where they truly began."
       }
     ],
     "voiceLines": {
@@ -146,7 +146,7 @@
         },
         {
           "id": "voice-6163",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "Curious what I saw at the universe's beginning? Sure, I can tell you. I saw nothing."
         },
@@ -183,7 +183,7 @@
         {
           "id": "voice-6723",
           "title": "Chat: Touch",
-          "content": "Hmph. What is it this time? Ready to embrace your fate of anniliation now?"
+          "content": "Hmph. What is it this time? Ready to embrace your fate of annihilation now?"
         },
         {
           "id": "voice-5874",
@@ -205,7 +205,7 @@
         {
           "id": "voice-4979",
           "title": "Chat: About Dissolution",
-          "content": "Heh. That you are looking at is not death. Just your future. Mine. And everyone else's."
+          "content": "Heh. What you're looking at isn't death. It's just your future. Mine. Everyone's."
         },
         {
           "id": "voice-6712",
@@ -220,7 +220,7 @@
         {
           "id": "voice-5927",
           "title": "Chat: What I Hate",
-          "content": "I loathe your pretentious act. Think I'm mad? Pathetic? You're the Icarus here, \"Savior\". You and your little flock, eyes scorched white from staring at that glorious sun you chase."
+          "content": "I loathe your pretentious act. Think I'm mad? Pathetic? You're the Icarus here,\"Savior\". You and your little flock, eyes scorched white from staring at that glorious sun you chase."
         },
         {
           "id": "voice-6551",
@@ -309,13 +309,13 @@
         {
           "id": "traphase-100086",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Rest assured, I will deliver the most efficient death."
         },
         {
           "id": "traphase-99934",
           "title": "Chat: About Ramona: Timeworn",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "And you remain as dull as always, my top student.",
           "exchange": [
             {
@@ -331,7 +331,7 @@
         {
           "id": "traphase-99825",
           "title": "Chat: About Doll",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I suppose I'm beginning to understand how the other Helot feels. Seeing such a naive version of myself is almost laughable.",
           "exchange": [
             {
@@ -347,7 +347,7 @@
         {
           "id": "traphase-100172",
           "title": "Chat: About Helot: Catena",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I appreciate your drive to destroy, but your methods lack efficiency. How about joining my plan?",
           "exchange": [
             {
@@ -363,7 +363,7 @@
         {
           "id": "traphase-99948",
           "title": "Chat: About Winkle",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So you actually have it in you to fight to the death, timid as you are.",
           "exchange": [
             {
@@ -379,31 +379,31 @@
         {
           "id": "traphase-100010",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "How should we catalyze destruction this time?"
         },
         {
           "id": "traphase-99896",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "The resistance of the ignorant is annoying."
         },
         {
           "id": "traphase-100053",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Time for you to stop the futile struggle!"
         },
         {
           "id": "traphase-100071",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Contrary to experimental expectations?"
         },
         {
           "id": "traphase-100075",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hmph, just a stroke of luck..."
         }
       ]

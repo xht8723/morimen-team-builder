@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "选择一名唤醒体使其获得 15 点狂气，从抽牌堆中抽 2 张算力消耗最低的卡牌。若「卡斯托尔」在队伍中，使其伤害强效临时提高 30%。",
-      "sourceHash": "sha256:1aa7603931810eb6ec3cf259a532f37a1631411a00a9f6ded67c9c6b7510f877",
-      "status": "reference"
+      "value": "选择 1 名唤醒体获得 15 点狂气，抽取抽牌堆中算力消耗最低的 2 张牌。卡斯托尔获得 30% 临时伤害强效，下次「黑羽」可触发天赋「圣羽洗罪」。数值随原初精通成长。",
+      "sourceHash": "sha256:08acbec31fcf9675317d48b8083b8e1e6a8ff9e6498174b3964ad510456c9999",
+      "status": "machine"
     }
   }
 }

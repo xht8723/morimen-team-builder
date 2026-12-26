@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "临时暴击伤害 +Arg1，并使所有敌人的力量降低效果临时减少 Arg2。若蓬托斯在队伍中，获得 1 层群猎。数值随原初精通成长。",
-      "sourceHash": "sha256:d5f564d2d135eb0523b73ad80a351eeb38f9c3efa0d23b263d675782369af7d6",
+      "value": "获得 30% 临时暴击伤害，使所有敌人的力量降低效果临时减少 X 点。蓬托斯获得 1 层群猎。数值随原初精通成长。",
+      "sourceHash": "sha256:e4109251023a973cefa22c192a02e054d8540de4dfa73f258ef71ff5c00badc4",
       "status": "machine"
     }
   }

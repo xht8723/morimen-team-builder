@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "从四种诗页风颂歌：获得 x 点力量。花颂：所有唤醒体获得 10 点狂气。月颂：临时暴击率提高 30%。中选择一项，并将其从选项中移除。所有诗页都被选择后，重置。",
-      "sourceHash": "sha256:ac15c5e31689cf2ff23ef1918ad4f2558d22979f66f735689e6eef396d94faf8",
-      "status": "reference"
+      "value": "从尚未选过的诗页中选择 1 页，4 页全部选过后重置。奥尔拉在队时，按情绪额外触发 1 页：怒对应月，哀对应雨，喜对应花，惧对应风。",
+      "sourceHash": "sha256:c4901d7ae2bcd14e29c5aaca69f8975a19f6470a5f728515078097388c913016",
+      "status": "machine"
     }
   }
 }

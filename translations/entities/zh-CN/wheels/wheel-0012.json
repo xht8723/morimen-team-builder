@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者造成的狂气和力量提高 12%。释放狂气爆发后本回合下次其他唤醒体狂气爆发最终伤害、护盾、生命回复提高 15%，若本次狂气爆发触发了吞噬，装备者获得 15 点狂气。",
-      "sourceHash": "sha256:30b1ff4d7c7e24bd678520274bb89d3fa55ba224ea09bb722e786b6ca275d4ce",
-      "status": "reference"
+      "value": "队伍唯一：装备者获得的狂气和力量提高 12%。释放狂气爆发后，其他唤醒体本回合的狂气爆发最终伤害、护盾和生命回复提高 15%。若本次狂气爆发触发吞噬，装备者获得 15 点狂气。",
+      "sourceHash": "sha256:47b2a1daca75af8b45290d818a8bfd98dc7e203c486ec7ee4fe47a1d982fda17",
+      "status": "machine"
     }
   }
 }

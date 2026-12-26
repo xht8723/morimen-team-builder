@@ -10,13 +10,16 @@
   "assets": {
     "icon": "asset-wheel-0131-icon"
   },
+  "availabilityType": "LIMITED_ASTRAL_REIGN",
+  "hasShopSource": false,
+  "acquisitionSource": "Astral Reign signature Wheel; featured in certain limited Wheel banners.",
   "rarity": "SSR",
   "realm": "AEQUOR",
   "mainstatKey": "KEYFLARE_REGEN",
   "ownerAwakenerId": "awakener-0035",
   "ownerAwakenerName": "Murphy: Fauxborn",
-  "lineupToken": "yp",
-  "descriptionTemplate": "{Team Unique}: Hand Limit +2. <Italic:(Does not stack with other Wheels.)>\nThe wielder's Keyflare Regen and their Exalt's Final DMG & Shield Generation +[StateArg1]%.\nUpon switching to the {Tranquil Sea} stance, the wielder gains [StateArg2] Aliemus. 3-turn cooldown.\nUpon switching to the {Raging Waves} stance, inflict [StateArg3] stacks of {Birth Ritual} on all enemies. 3-turn cooldown.",
+  "lineupToken": "yn",
+  "descriptionTemplate": "{Team Unique}: Hand Limit +2. <Italic:(Does not stack with other Wheels.)>\nThe wielder's Keyflare Regen and their Exalt's Final DMG & Shield Generation +[StateArg1]%.\n{Tranquil Sea Charge}: the wielder gains [StateArg2] Aliemus.\n{Raging Waves Charge}: inflict [StateArg3] {plural:[StateArg3]|stack|stacks} of {Birth Ritual} on all enemies.",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
@@ -32,6 +35,6 @@
       "values": ["4", "6", "8", "10"]
     }
   },
-  "lore": "Amidst the wind and rain-swept night, the daughter of the deity sat alone beneath the porthole.\n\nThe icy moonlight shone upon the swaddling clothes, where the Divine Fetus, dripping with black viscous fluid, slept peacefully.\n\nShe began to sing a lullaby.\n\n<Italic:\"Hush now, hush, my seaborne dear.\">\n\n<Italic:\"The Black Moon holds your cradle near...\">\n\n<Italic:\"Swallow the stars in your dream's mere.\">\n\nThe song was also a prayer, and deep-sea fish gathered at its call.\n\nThe entire vessel became a gigantic altar, much like the day she gave birth to the Divine Fetus.\n\nShe cut open her own chest, removed the dripping flesh and bone, repaying the kindness of her upbringing and the destiny of her race with her life.\n\nHer sacrifice did not earn the freedom she craved; death was not eternal rest, but merely the beginning of tragedy.\n\nSince then, her only peace came in the night.\n\n<Italic:\"Hush now, hush, my seaborne dear...\">\n\nWhen this lullaby concludes, the great Eternal Realm will pierce the surface and rise from the turbulent ocean.\n\nEmbracing this futile illusion, Murphy gently closed her eyes.",
+  "lore": "Amidst the wind and rain-swept night, the daughter of the deity sat alone beneath the porthole.\n\nThe icy moonlight shone upon the swaddling clothes, where the Divine Fetus, dripping with black viscous fluid, slept peacefully.\nShe began to sing a lullaby.\n\n<Italic:\"Hush now, hush, my seaborne dear.\">\n<Italic:\"The Black Moon holds your cradle near...\">\n<Italic:\"Swallow the stars in your dream's mere.\">\n\nThe song was also a prayer, and deep-sea fish gathered at its call.\nThe entire vessel became a gigantic altar, much like the day she gave birth to the Divine Fetus.\n\nShe cut open her own chest, removed the dripping flesh and bone, repaying the kindness of her upbringing and the destiny of her race with her life.\nHer sacrifice did not earn the freedom she craved; death was not eternal rest, but merely the beginning of tragedy.\n\nSince then, her only peace came in the night.\n\n<Italic:\"Hush now, hush, my seaborne dear...\">\n\nWhen this lullaby concludes, the great Eternal Realm will pierce the surface and rise from the turbulent ocean.\nEmbracing this futile illusion, Murphy gently closed her eyes.",
   "searchTags": ["Shield", "Hand Limit", "Keyflare", "Aliemus"]
 }

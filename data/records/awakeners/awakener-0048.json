@@ -18,7 +18,7 @@
   "type": "CHORUS",
   "availabilityType": "LIMITED_FADED_LEGACY",
   "releaseDate": "2024-05-18",
-  "faction": "Out of the Aeons",
+  "faction": "Out of the Aeon",
   "aliases": ["thais"],
   "searchTags": ["Weakness", "Vulnerable", "Poison", "Bleed", "Counter", "STR Up", "Arithmetica", "Keyflare"],
   "primaryScalingBase": 20,
@@ -70,14 +70,14 @@
       {
         "kind": "story",
         "title": "Story: I",
-        "unlockCondition": "Affinity Level 5",
+        "unlockCondition": "Affinity Level 3",
         "content": "The flood that swept across the world washed away the treasures of civilization, but it also cleared the dust from history's pages.\n\nWhen the waters finally receded, fragments of a forgotten past surfaced among the ruins of ancient Morsul.\n\nThe \"Tree\" stood at the Karage River's source, weeping crimson sap that flowed downstream to nurture civilizations.\n\nThe \"Tree\" was undying, ever-verdant through the ages.\n\nUltimately, modern historians concluded that the \"Tree\" had no physical form; rather, It was a metaphor for ancient civilization, a sacred, incorporeal symbol.\n\nIn every unseen corner of the world, its seeds have quietly taken root."
       },
       {
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "Mythag awakens and contains many Awakeners, but none are as unique as Thais.\n\nShe helps schoolgirls pick out makeup for dates; she helps the disheartened regain hope, and she helps investigators on the verge of mental collapse find their way back to the light.\n\nShe's like a lover, a sister, or above all, a mother. She has a gift for creating a quagmire called \"love\", quietly drawing people in and making them unconsciously willing to give everything for her—\nFollowing the third intervention to prevent a student from drinking the mysterious liquid she provided, the Awakener Management Office issued a restriction order against her.\n\n\"Thais is strictly prohibited from approaching any student unless accompanied by the Keeper.\""
+        "content": "Mythag awakens and contains many Awakeners, but none are as unique as Thais.\n\nShe helps schoolgirls pick out makeup for dates; she helps the disheartened regain hope, and she helps investigators on the verge of mental collapse find their way back to the light.\n\nShe's like a lover, a sister, or above all, a mother. She has a gift for creating a quagmire called \"love,\" quietly drawing people in and making them unconsciously willing to give everything for her—\nFollowing the third intervention to prevent a student from drinking the mysterious liquid she provided, the Awakener Management Office issued a restriction order against her.\n\n\"Thais is strictly prohibited from approaching any student unless accompanied by the Keeper.\""
       },
       {
         "kind": "story",
@@ -124,7 +124,7 @@
           "id": "voice-6054",
           "title": "Enlighten: Ponder",
           "unlockCondition": "Unlocks at Enlighten Level 2",
-          "content": "I'm so happy... You're so biased and favor me so much."
+          "content": "I'm so happy... You favor me so shamelessly."
         },
         {
           "id": "voice-6055",
@@ -142,11 +142,11 @@
           "id": "voice-6264",
           "title": "Enlighten: Elevate",
           "unlockCondition": "Unlocks at Enlighten Level 11",
-          "content": "Is this the manifestation of your desire, to deepen my affection?"
+          "content": "You want my love to run even deeper? Is that what you desire?"
         },
         {
           "id": "voice-6058",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "For all that you have given me, your love has already become one with mine..."
         },
@@ -178,7 +178,7 @@
           "id": "voice-5699",
           "title": "Affinity: V",
           "unlockCondition": "Unlocks at Affinity Level 10",
-          "content": "I have always awaited the arrival of destruction, never considering \"resistance\"... Will you help my shallow soul cross the abyss? Even in a world where I narrowly survived, you still grant me salvation..."
+          "content": "I always waited for destruction to come, and never imagined I could resist it... Will you carry a soul as shallow as mine across annihilation, and save me even in a world that only just escaped death?"
         },
         {
           "id": "voice-6495",
@@ -187,8 +187,8 @@
         },
         {
           "id": "voice-5287",
-          "title": "Chat: About Past",
-          "content": "To survive annihilation, I've shared my spirit and blood with too many. My power now is a ghost of what it was when I first embraced this Supreme Will..."
+          "title": "Chat: About Their Past",
+          "content": "To survive annihilation, I've shared my spirit and blood with far too many. My power now is a ghost of what it was when I first took on this will..."
         },
         {
           "id": "voice-5802",
@@ -225,7 +225,7 @@
         {
           "id": "voice-5424",
           "title": "Chat: About the Keeper",
-          "content": "You truly are a dishonest child. Lucky for you, I have eternity to wait..."
+          "content": "You're not being honest with yourself, child. Luckily, I have more than enough time and patience to wait for you..."
         },
         {
           "id": "voice-50903",
@@ -237,7 +237,7 @@
           "id": "voice-50910",
           "title": "Chat: About Tawil",
           "unlockCondition": "Unlocks after acquiring Awakener \"Ramona\"",
-          "content": "Oh dear, I've lost to her this time... But since she chose you, you'll drink the Holy Tree's sap and carry my blood and seeds to a new world, yes?"
+          "content": "Oh dear, I have to admit she beat me this time... But since she chose you, you'll drink the Tree's milk and carry my blood and seed into the new world, won't you?"
         },
         {
           "id": "voice-50901",
@@ -271,19 +271,19 @@
         {
           "id": "voice-50902",
           "title": "Chat: About the Keeper - 3",
-          "unlockCondition": "Unlocks after completing Main Story Chapter 7",
+          "unlockCondition": "Clear Faded Legacy Ch. 7 to unlock",
           "content": "Come closer. Embrace me. Taste me... Never forget me."
         },
         {
           "id": "voice-50907",
           "title": "Chat: About Aram",
-          "unlockCondition": "Unlocks after completing Main Story Chapter 7",
+          "unlockCondition": "Clear Faded Legacy Ch. 7 to unlock",
           "content": "They carried my blood, my lineage, becoming the flourishing waters of Remouahe... Now, my dear, you must see my legacy endure."
         },
         {
           "id": "voice-50899",
           "title": "Chat: About The Mother Tree",
-          "unlockCondition": "Unlocks after completing Main Story Chapter 7",
+          "unlockCondition": "Clear Faded Legacy Ch. 7 to unlock",
           "content": "I am the Mother Tree. The Mother Tree is me. Her sap flows in my veins, her will whispers in my mind..."
         },
         {
@@ -299,19 +299,37 @@
         {
           "id": "voice-50900",
           "title": "Chat: About Keygrave",
-          "unlockCondition": "Unlocks after completing Main Story Chapter 7",
-          "content": "I glimpsed your tombstone in Keygrave's shadows... Will my mummified flesh rest here too, one day? No? What a pity."
+          "unlockCondition": "Clear Faded Legacy Ch. 7 to unlock",
+          "content": "While I was looking for a secluded spot in the Keygrave just now, I think I saw your tombstone... Will my mummy be buried here too? No? What a pity."
         },
         {
           "id": "voice-50909",
           "title": "Chat: About Offsprings",
-          "unlockCondition": "Unlocks after completing Main Story Chapter 7",
+          "unlockCondition": "Clear Faded Legacy Ch. 7 to unlock",
           "content": "Those with the flowing tree's blood are my children—you, who've swallowed its seeds are of course included."
         },
         {
           "id": "voice-50904",
           "title": "Chat: About the Desert",
-          "content": "Born from the yellow sands, and to the yellow sands you shall return. On this brief journey, shouldn't you leave some souvenirs along the way? Sow some seeds?"
+          "content": "Born of the yellow sands, and to the yellow sands you shall return. On this brief journey, surely you should leave something behind? Sow something?"
+        },
+        {
+          "id": "voice-160389",
+          "title": "Chat: About Doresain",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Doresain\"",
+          "content": "Appetite and lust are kindred desires, after all. From the look in his eyes, he hasn't had nearly, <Italic:nearly> enough to eat."
+        },
+        {
+          "id": "voice-160390",
+          "title": "Chat: About Xu",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Xu\"",
+          "content": "What a dreadful woman... Keeper, gaze into my eyes and lose yourself in the tides of the Sacred River. Our passion will free you from her lingering grasp."
+        },
+        {
+          "id": "voice-160391",
+          "title": "Chat: About Tulu: Godking",
+          "unlockCondition": "Unlocks after acquiring Awakener \"Tulu: Godking\"",
+          "content": "A grown man and his younger self, glimpsed in Him all at once... Now there's a pleasure I've never sampled. I wonder what He feels like..."
         }
       ],
       "battle": [
@@ -415,13 +433,13 @@
         {
           "id": "traphase-99887",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Another invitation from you, hmm?"
         },
         {
           "id": "traphase-100120",
           "title": "Chat: About Ramona",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hehe, a child this obstinate has a certain kind of charm.",
           "exchange": [
             {
@@ -437,7 +455,7 @@
         {
           "id": "traphase-100025",
           "title": "Chat: About Tawil",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Seeing that emotionless face of yours is just as boring every single time.",
           "exchange": [
             {
@@ -453,7 +471,7 @@
         {
           "id": "traphase-100017",
           "title": "Chat: About Salvador",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "A god asking believers to abandon all desires? What a dull belief.",
           "exchange": [
             {
@@ -469,7 +487,7 @@
         {
           "id": "traphase-99901",
           "title": "Chat: About Aurita",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I suppose what you do can also be considered a form of proliferation; it's really cute...",
           "exchange": [
             {
@@ -485,7 +503,7 @@
         {
           "id": "traphase-100133",
           "title": "Chat: About Kathigu-Ra",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hehe, it depends on how many of your \"family\" you're planning to let me extinguish.",
           "exchange": [
             {
@@ -501,7 +519,7 @@
         {
           "id": "traphase-140519",
           "title": "Chat: About Saya",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oh my, a power of the same origin as mine—aren't you adorable, little one.",
           "exchange": [
             {
@@ -517,31 +535,31 @@
         {
           "id": "traphase-99979",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Such a tough choice. I really wish I could have it all..."
         },
         {
           "id": "traphase-99806",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Come closer to me, I can't wait any longer~"
         },
         {
           "id": "traphase-100069",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Taste the sweet nectar of the Mother Tree!"
         },
         {
           "id": "traphase-99967",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Oops, looks like I went a bit too far..."
         },
         {
           "id": "traphase-99777",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Haven't... planted my seeds..."
         }
       ]

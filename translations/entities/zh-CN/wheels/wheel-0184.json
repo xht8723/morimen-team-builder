@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "wheel-0184",
+  "kind": "wheel",
+  "fields": {
+    "name": {
+      "value": "下一个雨天",
+      "sourceHash": "sha256:2cdd63820f46f037ad822bbe22a301ee701b5a6eea5f5319779bd22dd1fee66a",
+      "status": "reference"
+    },
+    "description": {
+      "value": "队伍唯一：探索开始时，获得 50 点黑印，并将 1 张衍生卡「下一个雨天」加入牌库。",
+      "sourceHash": "sha256:d3af75175a00742a0865b3b1b3a1c0e369634f037b997bfb14d23c79c6ebc592",
+      "status": "machine"
+    }
+  }
+}

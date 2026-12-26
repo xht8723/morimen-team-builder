@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "使所有敌人获得 Arg1 层中毒。数值随原初精通成长。",
-      "sourceHash": "sha256:cc2dad8eab1eab9428dd58902a8edb7c86f1b5c3ba1133d0de008b0b97155858",
+      "value": "对所有敌人施加 X 层中毒。数值随原初精通成长。",
+      "sourceHash": "sha256:e27ff77d6fb85bfbb191e1655f93910b9fc9807c075a7752b9fa3e771a52fee0",
       "status": "machine"
     }
   }

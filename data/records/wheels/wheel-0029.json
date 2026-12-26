@@ -10,12 +10,15 @@
   "assets": {
     "icon": "asset-wheel-0029-icon"
   },
+  "availabilityType": "LIMITED_ASTRAL_REIGN",
+  "hasShopSource": false,
+  "acquisitionSource": "Astral Reign signature Wheel; featured in certain limited Wheel banners.",
   "rarity": "SSR",
   "realm": "CHAOS",
   "mainstatKey": "DEATH_RESISTANCE",
   "ownerAwakenerId": "awakener-0033",
   "ownerAwakenerName": "Mouchette",
-  "lineupToken": "yJ",
+  "lineupToken": "yH",
   "descriptionTemplate": "{Team Unique}: The Base DMG of the wielder's Exalt and {Pursuit} each +[StateArg1]%.\nAfter any Awakener's \"Strike\" is played, DMG dealt by the wielder's \"Strike\" s this turn increases by [StateArg2]% of the wielder's ATK.\n(This effect stacks up to 8 times.)",
   "descriptionArgs": {
     "StateArg1": {

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者银钥充能提高 10%。首场战斗开始后，对所有敌人施加 1 层虚弱和易伤。",
-      "sourceHash": "sha256:1919296c4c10718d58d07e73afea090674499ca21636bb205684baf64a5a4531",
-      "status": "reference"
+      "value": "队伍唯一：装备者银钥充能提高 10%。首场战斗开始后，对所有敌人施加 1 层虚弱和易伤。若由「克莱门汀」装备，调查成功后获得的同调率提高 25%，该加成在「埋于记忆之下」活动期间翻倍。",
+      "sourceHash": "sha256:e2b085e5568f47bc9c6d19f45f475183c9bbac4362ec471a0bb278c03cd9a466",
+      "status": "machine"
     }
   }
 }

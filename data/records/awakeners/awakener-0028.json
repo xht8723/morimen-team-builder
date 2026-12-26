@@ -70,8 +70,8 @@
       {
         "kind": "story",
         "title": "Story: I",
-        "unlockCondition": "Affinity Level 4",
-        "content": "...\n\nExperiment Date: @2, A.F.@1\nExperiment Objective: Observe and record mutational responses of a Dissolution patient following tissue and organ grafting.\n\nExperiment Steps: @3 @4\nThe experiment was conducted on the subject using tissues and organs sourced from her deceased brother, in order to observe the rejection response between first-degree relatives. The poor wretch was shot dead while evading police capture. @3 experiment was highly successful; the wound turned red and sprouted tentacles... with blood spurting out like liquid rubies.\n\n@3 @3\nThe subject demonstrated remarkable endurance, refusing morphine injections.\n\nPost-experiment, her bloodlust intensified, and her temperament became... indescribable, not a type I am adept at handling.\n\n—Excerpt from Herbert's <Italic:Dissolution Experiment Records, Group4, No. @1>"
+        "unlockCondition": "Affinity Level 3",
+        "content": "...\n\nExperiment Date: @2, A.F. @1\nExperiment Objective: Observe and record mutational responses of a Dissolution patient following tissue and organ grafting.\n\nExperiment Steps: @3 @4\nThe experiment was conducted on the subject using tissues and organs sourced from her deceased brother, in order to observe the rejection response between first-degree relatives. The poor wretch was shot dead while evading police capture. @3 experiment was highly successful; the wound turned red and sprouted tentacles... with blood spurting out like liquid rubies.\n\n@3 @3\nThe subject demonstrated remarkable endurance, refusing morphine injections.\n\nPost-experiment, her bloodlust intensified, and her temperament became... indescribable, not a type I am adept at handling.\n\n—Excerpt from Herbert's <Italic:Dissolution Experiment Records, Group 4, No. @1>"
       },
       {
         "kind": "story",
@@ -83,13 +83,13 @@
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "@1, A.F.@2\nDear Lord Cavendish,\n\nPlease forgive me. I took the liberty of asking Butler Frey to bring me ink and paper. I am struggling to maintain my last shred of sanity and dignity as I write this letter. Since I fell ill with this horrible disease, I haven’t been able to see Mother, Bobby, or you. Missing you all is enough to drive me crazy.\n\nI have been locked in this basement for... 353 days? I don't know. Maybe 326 days.\n\nIt's freezing here, and everything smells like it's rotting. My wounds are oozing black slime, and the rats have gnawed them beyond recognition. But it's okay. Pain is a good thing; it keeps my mind clear.\n\n\"An evil vampire,\" \"a disgrace to the family\"... locking me away was undoubtedly a wise decision. My soul has long been controlled by the devil. As I write this letter, I have just drained the blood of a deceased homeless man. Butler Frey said you had people find him on the street. Although the blood tasted a bit spoiled, I'm still glad to know that you care about me.\n\nAlso... could you give me a blanket? I have no clothes to cover myself now, and winter in Londinium is just too cold.\n\nEven now, I still really miss the time when we were kids, spending our holidays together at Whelton House.\n\nYour sincere sister,\nLeigh\n—Excerpt from <Italic: The Cansington Vampire Incident—Case Summary: Evidence C-601>"
+        "content": "@1, A.F. @2\nDear Lord Cavendish,\n\nPlease forgive me. I took the liberty of asking Butler Frey to bring me ink and paper. I am struggling to maintain my last shred of sanity and dignity as I write this letter. Since I fell ill with this horrible disease, I haven't been able to see Mother, Bobby, or you. Missing you all is enough to drive me crazy.\n\nI have been locked in this basement for... 353 days? I don't know. Maybe 326 days.\n\nIt's freezing here, and everything smells like it's rotting. My wounds are oozing black slime, and the rats have gnawed them beyond recognition. But it's okay. Pain is a good thing; it keeps my mind clear.\n\n\"An evil vampire,\" \"a disgrace to the family\"... locking me away was undoubtedly a wise decision. My soul has long been controlled by the devil. As I write this letter, I have just drained the blood of a deceased homeless man. Butler Frey said you had people find him on the street. Although the blood tasted a bit spoiled, I'm still glad to know that you care about me.\n\nAlso... could you give me a blanket? I have no clothes to cover myself now, and winter in Londinium is just too cold.\n\nEven now, I still really miss the time when we were kids, spending our holidays together at Whelton House.\n\nYour sincere sister,\nLeigh\n—Excerpt from <Italic: The Cansington Vampire Incident—Case Summary: Evidence C-601>"
       },
       {
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "The smell of rust spread through the air.\n\n<Italic:That is... the smell of \"food.\">\nThe girl slowly opened her eyes. Her mind was a complete blur after being injected with large doses of sedatives for so long. Lying in front of her was a beagle with its throat torn out—<Italic:Bambi>, she thought. <Italic:Or was it Bobby?>\nJust as the girl was lost in memories, a sharp pain shot through her abdomen—she was attacked by her \"food\". The bound vagrant before her trembled violently, seemingly screaming at the top of his lungs.\n\n\"Vampire! Monster... monster!!\"\n\nYet, the girl heard none of it. She only stared blankly, gently touching the blood on her abdomen.\n\nA large amount of warm blood poured from the wound like slippery satin, joyfully spreading across the floor.\n\nSo, she could still feel pain. She could still bleed.\n\nTears slid silently down her face. She reached out with her thin, blood-stained hands, and gently cupped her prey's face.\n\n\"Next time... could you please try a little harder?\""
+        "content": "The smell of rust spread through the air.\n\n<Italic:That is... the smell of \"food.\">\nThe girl slowly opened her eyes. Her mind was a complete blur after being injected with large doses of sedatives for so long. Lying in front of her was a beagle with its throat torn out—<Italic:Bambi>, she thought. <Italic:Or was it Bobby?>\nJust as the girl was lost in memories, a sharp pain shot through her abdomen—she was attacked by her \"food.\" The bound vagrant before her trembled violently, seemingly screaming at the top of his lungs.\n\n\"Vampire! Monster... monster!!\"\n\nYet, the girl heard none of it. She only stared blankly, gently touching the blood on her abdomen.\n\nA large amount of warm blood poured from the wound like slippery satin, joyfully spreading across the floor.\n\nSo, she could still feel pain. She could still bleed.\n\nTears slid silently down her face. She reached out with her thin, blood-stained hands, and gently cupped her prey's face.\n\n\"Next time... could you please try a little harder?\""
       }
     ],
     "voiceLines": {
@@ -124,7 +124,7 @@
           "id": "voice-5248",
           "title": "Enlighten: Ponder",
           "unlockCondition": "Unlocks at Enlighten Level 2",
-          "content": "Is it just me? Or... Did my craving for blood diminish somewhat?"
+          "content": "Is it just me? Or did my craving for blood ease a little?"
         },
         {
           "id": "voice-5246",
@@ -142,11 +142,11 @@
           "id": "voice-5244",
           "title": "Enlighten: Elevate",
           "unlockCondition": "Unlocks at Enlighten Level 11",
-          "content": "The feeling of being bathed in sunlight again... I didn't know it felt so nice, so warm. It brings tears to my eyes."
+          "content": "Bathing in sunlight... I never knew it was this soft. It makes me want to cry."
         },
         {
           "id": "voice-5245",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "To express my gratitude... I will construct a hidden altar for you in the depths of my anguish."
         },
@@ -172,7 +172,7 @@
           "id": "voice-6441",
           "title": "Affinity: IV",
           "unlockCondition": "Unlocks at Affinity Level 8",
-          "content": "Blood flows like a river. I am yours. Never have I felt so strongly."
+          "content": "Blood flows like a river. I belong to you... I've never felt it so strongly."
         },
         {
           "id": "voice-6440",
@@ -214,7 +214,7 @@
         {
           "id": "voice-6469",
           "title": "Chat: What I Like",
-          "content": "Don't be fooled by my appearance; I was once a noble lady, too... I embroidered, I read Tennyson... Oh, and I once sang songs: \"She flows like an endless river through my veins...\""
+          "content": "Don't be fooled by how I look. I was a lady once, too... I can embroider, I read Tennyson... Oh, and I can sing: \"She flows like an endless river through my veins...\""
         },
         {
           "id": "voice-5363",
@@ -224,7 +224,7 @@
         {
           "id": "voice-5437",
           "title": "Chat: About the Keeper",
-          "content": "I must accuse you, Keeper. Your kindness makes me uneasy—only physical pain feels real and stable to me."
+          "content": "I must accuse you, Keeper. You're far too gentle with me, and it makes me uneasy. To me, only the pain of the flesh is real and lasting."
         }
       ],
       "battle": [
@@ -236,12 +236,12 @@
         {
           "id": "voice-5157",
           "title": "Investigation Success",
-          "content": "Ah, time to get fed. Hehe..."
+          "content": "And now... it's mealtime. Hehe..."
         },
         {
           "id": "voice-5655",
           "title": "Investigation Halted",
-          "content": "If I am taken as a hostage, what cruel fate awaits me?"
+          "content": "If I'm taken as a prisoner of war, what cruel fate awaits me?"
         },
         {
           "id": "voice-6698",
@@ -251,12 +251,12 @@
         {
           "id": "voice-6592",
           "title": "Defense: I",
-          "content": "Be careful what you wish for."
+          "content": "Do be careful."
         },
         {
           "id": "voice-5621",
           "title": "Defense: II",
-          "content": "How do you like this?"
+          "content": "Like this?"
         },
         {
           "id": "voice-5662",
@@ -308,13 +308,13 @@
         {
           "id": "traphase-100156",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Don't hold back—hurt me as much as you want!"
         },
         {
           "id": "traphase-100115",
           "title": "Chat: About Uvhash",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ahhh, Lord Uvhash! Do you want my teeth again this time? Or perhaps my fingers, ears... anything is fine!",
           "exchange": [
             {
@@ -330,7 +330,7 @@
         {
           "id": "traphase-100184",
           "title": "Chat: About Helot: Catena",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ah, this level of torment is absolutely exquisite! Thank you for your generous help, kind soul!",
           "exchange": [
             {
@@ -346,7 +346,7 @@
         {
           "id": "traphase-100136",
           "title": "Chat: About Agrippa",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Lady of Labyrinths, I willingly offer myself as your slave! So, may I be granted the honor of receiving two hours... no, three hours of whipping from you each day?",
           "exchange": [
             {
@@ -362,7 +362,7 @@
         {
           "id": "traphase-100052",
           "title": "Chat: About Erica",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "If I issue a command to this robot, can I experience the pain of a whipping?",
           "exchange": [
             {
@@ -378,7 +378,7 @@
         {
           "id": "traphase-100166",
           "title": "Chat: About Pandia",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Ah, it's you, Lady Pandia! Are you here to bestow sweet pain upon me?!",
           "exchange": [
             {
@@ -394,31 +394,31 @@
         {
           "id": "traphase-99756",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "How can I feel more pain..."
         },
         {
           "id": "traphase-99918",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Blood or pain, you have to give me one of them..."
         },
         {
           "id": "traphase-99889",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "I shall share the sweet delight of pain with you, stranger!"
         },
         {
           "id": "traphase-99860",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Harder, please; you went way too gentle on me, I didn't feel a thing."
         },
         {
           "id": "traphase-99954",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Hehe, I'm willing to accept the punishment for failure..."
         }
       ]

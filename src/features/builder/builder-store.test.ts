@@ -1,6 +1,7 @@
 import { beforeEach, describe, expect, it, vi } from "vitest";
 
 import { gameCatalog } from "@/data-access/catalog";
+import { encodeTeam } from "@/domain/share-code";
 import { createDefaultTeams } from "@/domain/team-rules";
 
 import {
@@ -10,11 +11,15 @@ import {
   useBuilderStore,
 } from "./builder-store";
 
-function storedBuilderState(teams = createDefaultTeams(), activeTeamId = "team-1") {
+function storedBuilderState(
+  teams = createDefaultTeams(),
+  activeTeamId = "team-1",
+  dataBuildId = gameCatalog.source.buildId,
+) {
   return JSON.stringify({
     state: {
       stateSchemaVersion: 1,
-      dataBuildId: gameCatalog.source.buildId,
+      dataBuildId,
       teams,
       activeTeamId,
     },
@@ -30,6 +35,25 @@ beforeEach(() => {
 });
 
 describe("builder persistence", () => {
+  it("preserves saved 2.6.1 IDs when the old Ogier token is reassigned to Vivian", async () => {
+    const teams = createDefaultTeams();
+    teams[9].name = "Oathbound";
+    teams[9].slots[0].awakenerId = "awakener-0061";
+    teams[9].slots[0].wheelIds = ["wheel-0178", "wheel-0179"];
+    teams[9].slots[1].wheelIds[0] = "wheel-0180";
+    teams[9].posseId = "posse-0063";
+    window.localStorage.setItem(
+      STORAGE_KEY,
+      storedBuilderState(teams, "team-10", "public-v3-sha256-bd683f5f9c6f2e2d"),
+    );
+    await useBuilderStore.persist.rehydrate();
+    const state = useBuilderStore.getState();
+    expect(state.activeTeamId).toBe("team-10");
+    expect(state.teams).toEqual(teams);
+    expect(state.dataBuildId).toBe(gameCatalog.source.buildId);
+    expect(encodeTeam(state.teams[9])).toEqual({ ok: true, code: "@@xraaazazbzcaaaaaaaaa0@@" });
+  });
+
   it("hydrates a legacy five-team save and appends empty teams six through ten", async () => {
     const legacyTeams = createDefaultTeams().slice(0, 5);
     legacyTeams[4].name = "Saved fifth team";

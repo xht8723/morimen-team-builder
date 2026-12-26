@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "队伍唯一：装备者「打击」的暴击伤害提高 50%。",
-      "sourceHash": "sha256:29f4698ffea7e3cbfd43704ab4f9c9aca4b7551e3155caea49faf2b71d25eaf8",
+      "value": "队伍唯一：装备者「打击」的暴击伤害提高 50%。若由「鲸皇·萝坦」装备，调查成功后获得的同调率提高 25%，该加成在「利维坦的游戏」活动期间翻倍。",
+      "sourceHash": "sha256:b870d3cc15daa53c9d8abb43f86ecf352888281d4ca91f56a2e83c5aba3f2ebd",
       "status": "machine"
     }
   }

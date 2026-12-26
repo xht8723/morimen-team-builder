@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：融痕刷新次数 ＋1 ，刷新价格减少 5 点黑印。在星辰篇中，效果改为「使装备者的维度影像造物出现的可能性提高100%」。",
-      "sourceHash": "sha256:7aec11d58525c20a5c2c95805b02f9929b92b185c90514003fdc579648bf7a13",
-      "status": "reference"
+      "value": "队伍唯一：融痕刷新次数 ＋1 ，刷新价格减少 5 点黑印。在星辰篇中，效果改为装备者的维度影像造物出现概率提高 100%，且「统御」套装计数 +1。",
+      "sourceHash": "sha256:8501e74fde1c9898808dda241aa6d0eccd21d6bcb2f55cbda95951a0846e77ef",
+      "status": "machine"
     }
   }
 }

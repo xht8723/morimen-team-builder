@@ -172,6 +172,36 @@ afterEach(async () => {
 });
 
 describe("data compiler", () => {
+  it("converts 2.7 rich text and scaling arguments to readable tooltips", async () => {
+    const root = await createFixture();
+    const file = "records/posses/posse-1.json";
+    const source = path.join(root, "data", file);
+    const manifestFile = path.join(root, "data/meta/manifest.json");
+    const manifest = JSON.parse(await readFile(manifestFile, "utf8"));
+    await writeJson(source, {
+      ...JSON.parse(await readFile(source, "utf8")),
+      descriptionTemplate:
+        "<Italic:Draw [Arg1] {plural:[Arg1]|card|cards}>. Gain [Arg2] {plural:[Arg2]|stack|stacks} of {derived:derived.vivian.cauldron|Cauldron}. " +
+        "Heal [Heal:Arg3] HP. +[Arg4] {STR}. {ordinal:3rd} {skill:skill.example|Skill}.",
+      descriptionArgs: {
+        Arg1: { kind: "fixed", value: "1" },
+        Arg2: { kind: "scaling", values: ["1", "3"] },
+        Arg3: { kind: "computed", baseFormula: "esotericResearchDepth" },
+        Arg4: { kind: "computed", baseFormula: "fixed", baseValue: 25, suffix: "%" },
+      },
+    });
+    manifest.files[file] = await manifestMetadata(source);
+    await writeJson(manifestFile, manifest);
+    const result = runCompiler(root);
+    expect(result.status, result.stderr).toBe(0);
+    const generated = JSON.parse(
+      await readFile(path.join(root, "src/generated/game-data.json"), "utf8"),
+    );
+    expect(generated.entities.posses[0].description).toBe(
+      "Draw 1 card. Gain 3 stacks of Cauldron. Heal X HP. +25% STR. 3rd Skill.",
+    );
+  });
+
   it("loads same-schema catalog additions while ignoring stale additive files", async () => {
     const root = await createFixture();
     const data = path.join(root, "data");

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 x 点护盾，当前生命若低于 25%，回复 x 点生命。",
-      "sourceHash": "sha256:7a17b6c200f54600d8176b189a83e6b0615f4c52a0a688940680fff19e45dd0e",
-      "status": "reference"
+      "value": "获得 X 点护盾。若当前生命低于 25%，回复 X 点生命。数值随原初精通成长。",
+      "sourceHash": "sha256:e62c40ac1f1b3f9abc5ee804ffb58ebbf28e514be8631a203db8b1659aa97051",
+      "status": "machine"
     }
   }
 }

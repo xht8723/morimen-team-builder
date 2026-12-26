@@ -10,13 +10,16 @@
   "assets": {
     "icon": "asset-wheel-0097-icon"
   },
+  "availabilityType": "EVENT",
+  "hasShopSource": true,
+  "acquisitionSource": "Event reward Wheel. Also available from the Lightless exchange shop.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "DMG_AMP",
   "ownerAwakenerId": "awakener-0019",
   "ownerAwakenerName": "Helot: Catena",
   "lineupToken": "xZ",
-  "descriptionTemplate": "{Team Unique}: The wielder's Base DMG +[StateArg1]%. At battle start, the wielder gains 25 stacks of \"Snow\". Playing a card grants 2 Aliemus and removes 1 stack. Once all \"Snow\" stacks are removed, the wielder gains [StateArg2]% Crit. Rate.",
+  "descriptionTemplate": "{Team Unique}: The wielder's Base DMG +[StateArg1]%. At battle start, the wielder gains 25 stacks of {overlay:overlay.global.snow-stacks|Snow}. Each time the wielder plays a card, they gain 2 Aliemus and remove 1 stack. Once all stacks are removed, the wielder gains [StateArg2]% Crit. Rate for the rest of the battle. If equipped by Helot: Catena, Affinity gained from successful investigations increases by [StateArg3]%. This Affinity bonus doubles during \"Til the Snow Melts\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
@@ -26,6 +29,11 @@
     "StateArg2": {
       "kind": "scaling",
       "values": ["11", "14", "17", "20"],
+      "suffix": "%"
+    },
+    "StateArg3": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "选择一名唤醒体获得 20 点狂气，对所有敌人施加 x 层中毒，目标每损失 1% 生命额外触发 1% 中毒，至多触发 50% 中毒。",
-      "sourceHash": "sha256:6948d99f2103aa27b13225997f2c22e84f41dfbfdda4c90bd2a9d25dbc702d3e",
-      "status": "reference"
+      "value": "选择 1 名唤醒体获得 20 点狂气，对所有敌人施加 X 层中毒。每个敌人每损失 1% 生命，触发其 1% 的中毒，至多触发 50%。熔毁·朵尔下次「终点，真理与深渊之门」获得 50% 临时伤害强效，至多叠加 3 次。数值随原初精通成长。",
+      "sourceHash": "sha256:efe85e02e4439e0b93fa6197f271c00c79239657a3b6fd52706918a3e028d47b",
+      "status": "machine"
     }
   }
 }

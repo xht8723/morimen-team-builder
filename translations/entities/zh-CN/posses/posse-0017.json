@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 x 点力量，将 1 张「灵感保留。消耗。」置入手中。若当前为超维回合，效果变更为将 2 张「灵感保留。消耗。」置入手中。",
-      "sourceHash": "sha256:0a56477070b75e3d5a1aa9552a4a7a0c73a4caf7f50cbf62a9e3442d731625e8",
-      "status": "reference"
+      "value": "获得 X 点力量，将 1 张「灵感」置入手中，超维回合改为 2 张。达芙黛尔本回合下次「断颈一击」的最终伤害提高 100%。数值随原初精通成长。",
+      "sourceHash": "sha256:ad98a27896dac79c14fa0922a5ff0f129fccfba80aa7231e52ae023dead3771a",
+      "status": "machine"
     }
   }
 }

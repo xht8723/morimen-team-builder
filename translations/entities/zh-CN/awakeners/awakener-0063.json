@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "awakener-0063",
+  "kind": "awakener",
+  "fields": {
+    "name": {
+      "value": "神王·图鲁",
+      "sourceHash": "sha256:f4c833c5eb68c09c46f2efb5251d9cbb9f6c379bc0b6145e05811983fce0249f",
+      "status": "reference"
+    },
+    "description": {
+      "value": "有的王统治着国土。有的王统治着国土消失后留下的一切。\n\n他的王座由青石砌成。座下是深渊，座前是碑谷，座上坐着一位无法入眠的神。\n\n逝者把名字献给祂，生者把性命献给祂。祂照单全收，却分毫也没有因此变得富有。\n\n神王偶尔会笑。那笑里没有喜悦，也不全是疯狂……\n\n无论是谁，听了几万年的祈祷，总会学会以某种方式回应。不是吗？",
+      "sourceHash": "sha256:cce560cc7108f965dd4db99ac27abad99d76683843973dc9ba7a38483a5f9954",
+      "status": "machine"
+    }
+  }
+}

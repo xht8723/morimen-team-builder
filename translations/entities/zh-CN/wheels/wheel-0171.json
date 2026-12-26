@@ -4,13 +4,13 @@
   "kind": "wheel",
   "fields": {
     "name": {
-      "value": "活体牢笼",
-      "sourceHash": "sha256:14fbec4b935e759ea0000238023a9a396f6298af9c03cde10cd6ff2c04f3c73d",
-      "status": "machine"
+      "value": "活囚笼",
+      "sourceHash": "sha256:3abc41113317291ae2043b3dde7b1ce72e55cf70806a4f38cef56a5e3bbf03a2",
+      "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者的力量降低效果提高 35%。本次探索中每击杀 1 个敌人，装备者回合结束时固定回复的狂气 +2，最多叠加 10 次。切换至怒涛姿态后，临时暴击伤害提高基础暴击伤害的 35%，冷却 3 回合。",
-      "sourceHash": "sha256:6a33eca5000cfdaa8e23c365e3b876850e8806868bc4cabe4e55cf68bf491b2f",
+      "value": "队伍唯一：装备者造成的力量降低效果提高 35%。本次探索中每击杀 1 个敌人，装备者回合结束时固定回复的狂气 +2，最多叠加 10 次。「怒涛」充能：获得相当于自身基础暴击伤害 35% 的临时暴击伤害。",
+      "sourceHash": "sha256:5e603ce1969d985807f1984910b53c4096114c47653d18fd0536709cd247f584",
       "status": "machine"
     }
   }

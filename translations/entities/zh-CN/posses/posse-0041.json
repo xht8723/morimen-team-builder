@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "选择 1 名唤醒体，将 1 张算力消耗为 0 的临时「打击」置入手中。每第 3 次释放，改为将 1 张「美丽瞬间」置入手中，并使所有唤醒体临时暴击率提供 20%。",
-      "sourceHash": "sha256:a21812d74a4359ff8ad13fdede6ea20e0d293b9254831a631a2ebb66bca8b940",
-      "status": "reference"
+      "value": "选择 1 名唤醒体，将 1 张算力消耗为 0 的临时「打击」置入手中。每第 3 次释放时，改为将 1 张「美丽瞬间」置入手中，并获得 50% 临时暴击率。数值随原初精通成长。",
+      "sourceHash": "sha256:d50363a4af0611248afa5a0ecf51faaba8010caded33675b624ba69261b3093b",
+      "status": "machine"
     }
   }
 }

@@ -10,17 +10,25 @@
   "assets": {
     "icon": "asset-wheel-0173-icon"
   },
+  "availabilityType": "EVENT",
+  "hasShopSource": false,
+  "acquisitionSource": "Event reward Wheel.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "SIGIL_YIELD",
   "ownerAwakenerId": "awakener-0059",
   "ownerAwakenerName": "Lotan: Cetarchon",
-  "lineupToken": "y8",
-  "descriptionTemplate": "{Team Unique}: The wielder's \"Strike\" Crit. DMG +[StateArg1]%.",
+  "lineupToken": "y6",
+  "descriptionTemplate": "{Team Unique}: The wielder's \"Strike\" Crit. DMG +[StateArg1]%. If equipped by Lotan: Cetarchon, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Leviathan's Game\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["20", "30", "40", "50"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

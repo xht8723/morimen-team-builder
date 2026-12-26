@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "获得 Arg1 点护盾。数值随原初精通成长。",
-      "sourceHash": "sha256:7223d610a3286d4037f0647b557c96c08e13fc91e15237691f9d55b3982bb959",
+      "value": "获得 X 点护盾。数值随原初精通成长。",
+      "sourceHash": "sha256:ba0554b81cb24712b1c9b76296fdd9dc60963924e6a7dbeafd77d3a819d29a7a",
       "status": "machine"
     }
   }

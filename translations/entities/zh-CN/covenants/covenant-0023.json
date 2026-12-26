@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "covenant-0023",
+  "kind": "covenant",
+  "fields": {
+    "name": {
+      "value": "厄运再现",
+      "sourceHash": "sha256:81d49ab6d14e4ce6d7650595ca92dfd14c696692f67d85e574831a8d64555fe4",
+      "status": "reference"
+    },
+    "description": {
+      "value": "3件套：死亡抵抗 +16.8%。6件套：队伍唯一。装备者的追击基础伤害提高 25%。每次追击时获得 10% 临时伤害强效，至多叠加 5 层。",
+      "sourceHash": "sha256:b8bcc8891cf3423f1eeb0a49ee4f38ad493460fd5f967793ceca8b6bf1a6a9a6",
+      "status": "machine"
+    }
+  }
+}

@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "获得 Arg1 点临时伤害强效。数值随原初精通成长。",
-      "sourceHash": "sha256:b6ae8aca52c2054c8a76bbc1f0bd1ecf4f6474f13a2b175b22468d7f76ad448e",
+      "value": "获得 50% 临时伤害强效。数值随原初精通成长。",
+      "sourceHash": "sha256:b887ba3d7bec8b1c1b27d32c1955f67940fb86f8c3865b8f2fa2a9c1c0b920d0",
       "status": "machine"
     }
   }

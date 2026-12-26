@@ -20,7 +20,7 @@
   "releaseDate": "2023-11-29",
   "faction": "The Fools",
   "aliases": ["goliath"],
-  "searchTags": ["STR Up", "Tentacle DMG", "Dispel", "Lemurian", "Tentacle Generation"],
+  "searchTags": ["STR Up", "Tentacle DMG", "Prepare", "Lemurian", "Tentacle Generation"],
   "primaryScalingBase": 20,
   "baseStatsLv1": {
     "CON": 44,
@@ -66,31 +66,31 @@
         "kind": "introduction",
         "title": "Basic Information",
         "unlockCondition": "Awakener Level 1",
-        "content": "He is but a giant. His silhouette awing, his power indestructible. His weapon a colossal blade that no one else can lift. His victories, gleaming like oiled fur on the blade's fang, nourished by countless wars and savage sacrifices. His prize, a mountain of heads severed from his enemies and kin, crowned only by his own head on top."
+        "content": "He is a giant in every sense of the word. His powerful physique speaks of his fearsome strength. He wields a colossal blade that no one else can lift. Nourished by war and blood sacrifice, its surface gleams like well-oiled fur. Its fangs have severed countless heads, those of enemies and kin alike—and even his own."
       },
       {
         "kind": "story",
         "title": "Story: I",
         "unlockCondition": "Affinity Level 3",
-        "content": "On April 2, A.F. 3@2, a temple remain in the Ashdod region was vandalized.\n\nAs the only one who had university education, I, a mere visitor, was invited by the regional administrator to participate in the architectural assessment of the ruins. Haha, I should never let them know that my \"university\" isn't quite what it seems.\n\nOn the afternoon of April 3, I entered the center of the temple. Ancient Semitics used it as a place of worship, and their pagan belief once flourished among the pillars before lost in history.\n\nYet what appeared before me was a sculpture that could be mistaken by no one. I clearly knew that the folds on its clothes should indicate the texture of striped linen.\n\nHowever, its both hands were broken, its head severed from the body, and its lower limbs shattered on the threshold. Mucilage covered everywhere like the trace of a sticky slug. Upon inspection, there were few peculiar scratches buried within, accompanied by a giant, webbed footprint.\n\nThe pagan belief may still circulate nearby, but a formal investigation is not urgently necessary. I will extend my stay in the Ashdod region.\n\nFin@1@2sen, \"An account of a trip around five cities of the Philistines\""
+        "content": "On April 2, A.F. 3@2, the ruins of a temple in the Ashdod region were vandalized.\n\nAs the only one who had a university education, I, a mere visitor, was invited by the regional administrator to participate in the architectural assessment of the ruins. Haha, I should never let them know that my \"university\" isn't quite what it seems.\n\nOn the afternoon of April 3, I entered the center of the temple. Ancient Semitic peoples used it as a place of worship, and their pagan belief once flourished among the pillars before it was lost to history.\n\nYet what appeared before me was a sculpture that could be mistaken by no one. I clearly knew that the folds on its clothes should indicate the texture of striped linen.\n\nHowever, both its hands were broken, its head severed from the body, and its lower limbs shattered on the threshold. Mucilage covered everything like the trace of a sticky slug. Upon inspection, there were a few peculiar scratches buried within, accompanied by a giant, webbed footprint.\n\nThe pagan belief may still circulate nearby, but a formal investigation is not urgently necessary. I will extend my stay in the Ashdod region.\n\nFin@1@2sen, \"An account of a trip around five cities of the Philistines\""
       },
       {
         "kind": "story",
         "title": "Story: II",
         "unlockCondition": "Affinity Level 5",
-        "content": "Goliath is tyrannical and ruthless, but his power is undeniable. According to Miss Erica's battle records, his brutal brawn can no doubt guarantee his advantage even in isolated and vicious situations. I believe that Goliath does not care about the level of his partner's ability just because no one can hold a candle to him in his world.\n\nHowever, everytime Goliath faces Miryam, fear always seeps from his eyes uncontrollably. It's hard to imagine what kind of existence would evoke such awe from this despotic ruler and brutal former-king.\n\nAdditionally, he has shown unusual concern for Miss Murphy. Sometimes he was witnessed to wander around the university's surrounding maze, maybe waiting for Murphy to return from her mission. Sometimes he would distantly observe Murphy's condition, seemingly worrying about possible injuries during her tasks.\n\nMiss Peaslee also notices this. Once she said to me half-jokingly, \"Hey, don't you think he's trying to be an ordinary father?\"\n\n\"Observation record from an intern researcher\""
+        "content": "Goliath is domineering and arrogant, but his strength is undeniable. Miss Erica's battle records make it clear that his brute force is enough to see him through dangerous situations alone. I believe he cares nothing for his partner's abilities because, in his eyes, no one is stronger than he is.\nYet whenever Goliath faces Miryam, he betrays a trace of fear. It is hard to imagine what kind of being could inspire such awe in this overbearing leader, this tyrannical former king.\nHe has also shown unusual concern for Miss Murphy. Sometimes he wanders along the edges of the mist surrounding the university, seemingly waiting for her to return from a mission. At other times, he quietly checks whether she has been injured.\nMiss Peaslee has noticed this too. She once said to me, half-jokingly, \"Hey, don't you think he's trying to be an ordinary father?\"\n—<Italic:An Intern Researcher's Observation Log>"
       },
       {
         "kind": "story",
         "title": "Story: III",
         "unlockCondition": "Affinity Level 7",
-        "content": "A scar jagged across his neck. A declaration of death for his people, while a coronation of majestic power for him.\n\nWhen exile marks his failure, bitterness drown his breath; when despration hollows for surrender, and tides clamor for sacrificehe prays to the God for the power. His transcendent power.\n\nThus the God's apostle accepts his prayer, severing his head as an offering.\n\nThus the God's apostle acknowledges his prayer, emplacing the remnants of immortal on his exposed cervical spine.\n\nThus the God's apostle answers his prayer, leading him into the sanctum of eternity."
+        "content": "A scar runs across his neck. Such a scar brought death to his people, but to him it brought strength.\nDriven from his territory like a stray dog, he tasted the bitterness of defeat and despair. Stranded on the vast sea, he prayed to his god for power beyond mortal limits.\nThe god's apostle answered his prayer and severed his head.\nThe god's apostle answered his prayer and cultivated an immortal fragment upon his severed neck.\nThe god's apostle answered his prayer and led him into the halls of eternal life."
       },
       {
         "kind": "story",
         "title": "Story: IV",
         "unlockCondition": "Affinity Level 9",
-        "content": "Beheading death's cold embrace, he survived and transformed. The glitter on his blade fades. The mask of apostle conceals his savage expression.\n\nHe did revere instinctively when that miracle manifested. But no god could capture his fear, and no cult could earn his faith.\n\nA giant should not yield to others. A warrior should not lower his head.\n\nHis past already wreathed in dust, his war still longing for final triumph. The desire for conquest run through his veins, etching into bones like a sigil bearing the bestowed power. Perhaps, one day, death will end his dominion. Perhaps, one day, he will rise to the sole supremacy."
+        "content": "He alone survived death and emerged transformed. He restrained the might of his great blade and donned the mask of an apostle.\nWhen the miracle came, he felt an instinctive awe. Yet he had never feared any god, nor had he ever understood true faith.\nA giant should bow to no one. A warrior will not submit.\nAges have passed, but his war is not over. The desire for conquest, together with the power bestowed upon him, is etched deep into his blood. Perhaps one day he will die. Perhaps one day he will rule them all."
       }
     ],
     "voiceLines": {
@@ -108,7 +108,7 @@
         {
           "id": "voice-5067",
           "title": "Upgrade: II",
-          "content": "Time to give this a try. Hmph. How about cutting the throat of a few weaklings first?"
+          "content": "Time to test this on a few weaklings' throats."
         },
         {
           "id": "voice-5066",
@@ -147,7 +147,7 @@
         },
         {
           "id": "voice-6680",
-          "title": "Enlighten: Florish",
+          "title": "Enlighten: Flourish",
           "unlockCondition": "Unlocks at Enlighten Level 15",
           "content": "This moment has finally arrived, after thousands of years of waiting... I am the Philistines' one and only ruler!"
         },
@@ -173,7 +173,7 @@
           "id": "voice-5181",
           "title": "Affinity: IV",
           "unlockCondition": "Unlocks at Affinity Level 8",
-          "content": "Do you know the Albatross? They bravely confront the storms, but once banished to the ground, surrounded by mockery, those giant, drooping wings ironically become a pathetic hindrance. Anyway, this story means nothing... It just came to mind as I feel very relaxed to be with you—just casual chat."
+          "content": "You know the albatross? It never gives humans a second glance—it beats its great wings and meets the storm head-on. But cast it down to the ground, into a crowd of jeers, and those huge, drooping wings become a pitiful burden.\nThe story doesn't mean anything. I'm just at ease with you, so I'm talking."
         },
         {
           "id": "voice-5182",
@@ -190,7 +190,7 @@
           "id": "voice-5121",
           "title": "Chat: About Murphy",
           "unlockCondition": "Unlocks after acquiring Awakener \"Murphy\"",
-          "content": "Oh, our puppet princess is weeping again. Is the milk bottle not fitting, or is the lullaby not soothing enough?"
+          "content": "Oh, our puppet princess is weeping again. Is the bottle not to her liking, or is the lullaby not soothing enough?"
         },
         {
           "id": "voice-5629",
@@ -221,14 +221,14 @@
         {
           "id": "voice-5470",
           "title": "Chat: About the Keeper",
-          "content": "With such a frail body, it's too much to ask you to be my companion. You are simply too weak; you must intensify your training. Come, I'll take you to the academy's sports club and open your eyes."
+          "content": "With a body this frail, you're hardly fit to be my companion. Come—I'll take you to the academy's athletics club. Time you saw what real training looks like."
         }
       ],
       "battle": [
         {
           "id": "voice-5046",
           "title": "Investigation Begins",
-          "content": "The dice is cast. Now, finish this swiftly!"
+          "content": "The die is cast. Let's make this quick!"
         },
         {
           "id": "voice-5524",
@@ -305,13 +305,13 @@
         {
           "id": "traphase-99879",
           "title": "Opening",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Prepare to face the might of the giant!"
         },
         {
           "id": "traphase-99991",
           "title": "Chat: About Lotan",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Tsk, it's that mad woman again...",
           "exchange": [
             {
@@ -327,7 +327,7 @@
         {
           "id": "traphase-100101",
           "title": "Chat: About Murphy",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Eating nothing but those sticky sweets isn't nutritious enough—how are you supposed to build strong muscles? Eat more meat!",
           "exchange": [
             {
@@ -343,7 +343,7 @@
         {
           "id": "traphase-100164",
           "title": "Chat: About Miryam",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Your Holiness! Give the word, and I'll immediately hold back eighty percent of my strength, just for you.",
           "exchange": [
             {
@@ -359,7 +359,7 @@
         {
           "id": "traphase-100072",
           "title": "Chat: About Caecus",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Of course not, kid. Unfortunately, strength is sometimes determined by birth.",
           "exchange": [
             {
@@ -375,7 +375,7 @@
         {
           "id": "traphase-120269",
           "title": "Chat: About Murphy: Fauxborn",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Foolish little girl, absolute strength should always be firmly in your own hands.",
           "exchange": [
             {
@@ -391,7 +391,7 @@
         {
           "id": "traphase-131820",
           "title": "Chat: About Vortice",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Huh, here again... Idiot...",
           "exchange": [
             {
@@ -407,31 +407,31 @@
         {
           "id": "traphase-100200",
           "title": "Thinking",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "So? I'll just beat up all of them, hmm?"
         },
         {
           "id": "traphase-100163",
           "title": "Urging",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Don't test my patience."
         },
         {
           "id": "traphase-99827",
           "title": "Fatal Blow",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This is the power capable of conquering the world!"
         },
         {
           "id": "traphase-99759",
           "title": "Blunder",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "Tsk, missed with that one..."
         },
         {
           "id": "traphase-99758",
           "title": "Death",
-          "unlockCondition": "Unlock after triggering this dialogue in Traphase",
+          "unlockCondition": "Unlocks after triggering this dialogue in Traphase",
           "content": "This failure... is temporary..."
         }
       ]

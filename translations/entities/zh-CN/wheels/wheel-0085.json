@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：打出一张症状卡后，装备者获得 12 狂气。该效果一个回合内最多触发 2 次。装备者打出 1 张指令卡后，获得 1 点狂气。",
-      "sourceHash": "sha256:ee0006660c779a38ee0ce42cb5fcf40e16da2162784b551de5b9753c07db6b2b",
+      "sourceHash": "sha256:0526b0e4d10315227f0d3d02df05d02915fc31eb758be7329b54292881c25738",
       "status": "reference"
     }
   }

@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "抽 2 张「打击」，若「茉夏」在队伍中，使它们算力消耗 -1。",
-      "sourceHash": "sha256:3270f1b80d3ddb41dc9aa55ae82e37af7a49185acf16bec01cc3d4ecf6d00856",
-      "status": "reference"
+      "value": "抽 2 张「打击」。若茉夏在队，使这两张牌的算力消耗各降低 1。",
+      "sourceHash": "sha256:e21b93a487dfb208e2319163dcc907a5d07995d1b03bf7455aaba14395183e58",
+      "status": "machine"
     }
   }
 }

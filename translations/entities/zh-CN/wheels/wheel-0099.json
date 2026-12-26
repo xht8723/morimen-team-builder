@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "队伍唯一：装备者释放狂气爆发后，获得等同于装备者攻击力 3% 的力量。若当前界域为「血肉」，释放狂气爆发后，胚胎融合 +10%。",
-      "sourceHash": "sha256:3160c354dc0faac7b29a22c7eb1e2ff7d5c2c1857625aec8913dade8e3e01a79",
-      "status": "reference"
+      "value": "队伍唯一：装备者释放狂气爆发后，获得等同于装备者攻击力 3% 的力量。若当前界域为「血肉」，释放狂气爆发后，胚胎融合 +10。若由「泰旖丝」装备，调查成功后获得的同调率提高 25%，该加成在「欲海翻波」活动期间翻倍。",
+      "sourceHash": "sha256:2f88e769c4082073f1f53bff08ee9ef816c4bb9208345e2bad7b959d509ff198",
+      "status": "machine"
     }
   }
 }

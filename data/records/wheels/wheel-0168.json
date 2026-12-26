@@ -10,17 +10,25 @@
   "assets": {
     "icon": "asset-wheel-0168-icon"
   },
+  "availabilityType": "EVENT",
+  "hasShopSource": false,
+  "acquisitionSource": "Event reward Wheel.",
   "rarity": "SR",
   "realm": "NEUTRAL",
   "mainstatKey": "SIGIL_YIELD",
   "ownerAwakenerId": "awakener-0057",
   "ownerAwakenerName": "Saya",
-  "lineupToken": "yT",
-  "descriptionTemplate": "{Team Unique}: After using {Crimson Furnace}, the wielder gains Aliemus equal to [StateArg1]% of Base Aliemus. 3-turn cooldown.",
+  "lineupToken": "yR",
+  "descriptionTemplate": "{Team Unique}: {Furnace Charge}: the wielder gains Aliemus equal to [StateArg1]% of Base Aliemus. If equipped by Saya, Affinity gained from successful investigations increases by [StateArg2]%. This Affinity bonus doubles during \"Inverted Rebirth\".",
   "descriptionArgs": {
     "StateArg1": {
       "kind": "scaling",
       "values": ["4", "6", "8", "10"],
+      "suffix": "%"
+    },
+    "StateArg2": {
+      "kind": "scaling",
+      "values": ["10", "15", "20", "25"],
       "suffix": "%"
     }
   },

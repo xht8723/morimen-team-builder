@@ -9,9 +9,9 @@
       "status": "reference"
     },
     "description": {
-      "value": "获得 1 点算力，所有敌人施加 5 层降生仪式。若「诞妄·墨菲」在队伍中，抽 1 张「螺湮圆舞」。",
-      "sourceHash": "sha256:2ee0ed2cef0b3ff7deb2af8307d84284ce3acefba124028bb49e9b88582e8bf8",
-      "status": "reference"
+      "value": "获得 1 点算力，对所有敌人施加 5 层降生仪式。若诞妄·墨菲在队，抽 1 张「螺湮圆舞」。",
+      "sourceHash": "sha256:d31a2135b751cdc28b3a5cd77fbf055a7d5ccc77cec4038e17f3cac1a936a323",
+      "status": "machine"
     }
   }
 }

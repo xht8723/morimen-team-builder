@@ -9,8 +9,8 @@
       "status": "machine"
     },
     "description": {
-      "value": "获得 Arg1 层临时反击。数值随原初精通成长。",
-      "sourceHash": "sha256:2bbea9a54cd32faf96a6d320dccb43d618c59b3cf767f06ff4257194f9b8846f",
+      "value": "获得 X 层临时反击。数值随原初精通成长。",
+      "sourceHash": "sha256:f43f76e5554de4bc40d55d0708ed622ddfb0b941d489da2b34741a63769b309d",
       "status": "machine"
     }
   }

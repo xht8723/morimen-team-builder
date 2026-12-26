@@ -10,7 +10,7 @@
     },
     "description": {
       "value": "队伍唯一：装备者造成的护盾和生命回复提高，提高量为 4% 装备者的体质，装备者造成的反击提高 15%，打出「防御」时还会获得装备者防御力 20% 的反击。战斗开始后，获得等同于装备者体质 12% 的 力量。若当前界域为「深海」，额外获得等量的触腕伤害。",
-      "sourceHash": "sha256:b7cb828ea759e124f3105a0c5fe0b8c2718c7e11c4e38bdd95cfae62aced4be0",
+      "sourceHash": "sha256:b0569e132cf75f9d49eeb2253bf0aa17f56a436d8120f7fe1f510c0c86696cbe",
       "status": "reference"
     }
   }
