@@ -7,7 +7,7 @@ import type { RecommendedTeamDefinition, RecommendedTeamsCatalog } from "@/domai
 
 import { recommendedTeamsCatalog, resolveRecommendedTeams } from "./recommended-teams";
 
-const validCode = "@@nLg59yFeyEfyOydyPkmthj@@";
+const validCode = recommendedTeamsCatalog.teams[0].code;
 
 function definition(
   id: string,

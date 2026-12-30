@@ -6,6 +6,8 @@ import { formatEnumLabel, gameCatalog } from "@/data-access/catalog";
 import { createDefaultTeams } from "@/domain/team-rules";
 import { useBuilderStore } from "@/features/builder/builder-store";
 import i18n, { LANGUAGE_STORAGE_KEY } from "@/i18n";
+import { entityText } from "@/test/entity-text";
+import { shareCodes } from "@/test/share-codes";
 
 import { App } from "./App";
 
@@ -210,12 +212,13 @@ describe("builder interface", () => {
     expect(within(filters).getByRole("button", { name: "深海" })).toBeVisible();
     expect(within(filters).getByRole("button", { name: "血肉" })).toBeVisible();
     expect(screen.getByLabelText("唤醒体 1选择器")).toBeInTheDocument();
-    expect(screen.getByText("阿格里帕", { selector: ".picker-card strong" })).toBeVisible();
+    const agrippa = entityText("awakener-0002");
+    expect(screen.getByText(agrippa.zhName, { selector: ".picker-card strong" })).toBeVisible();
 
     const search = screen.getByRole("textbox", { name: "搜索记录" });
     await user.clear(search);
-    await user.type(search, "Agrippa");
-    expect(screen.getByText("阿格里帕", { selector: ".picker-card strong" })).toBeVisible();
+    await user.type(search, agrippa.name);
+    expect(screen.getByText(agrippa.zhName, { selector: ".picker-card strong" })).toBeVisible();
   });
 
   it("confirms a rail reset and keeps the existing one-level Undo behavior", async () => {
@@ -318,7 +321,7 @@ describe("builder interface", () => {
       ).toBeInTheDocument();
     }
 
-    const awakener = gameCatalog.entities.awakeners.find((entity) => entity.name === "Agrippa");
+    const awakener = gameCatalog.entities.awakeners.find((entity) => entity.id === "awakener-0002");
     expect(awakener).toBeDefined();
     const awakenerName = screen.getByText(awakener!.name, { selector: ".picker-card strong" });
     const awakenerCard = awakenerName.closest("button");
@@ -344,7 +347,9 @@ describe("builder interface", () => {
 
   it("renders a description-free icon grid while retaining hover tooltips", async () => {
     const user = userEvent.setup();
-    const awakener = gameCatalog.entities.awakeners.find((entity) => entity.name === "Agrippa")!;
+    const awakener = gameCatalog.entities.awakeners.find(
+      (entity) => entity.id === "awakener-0002",
+    )!;
     render(<App />);
 
     await user.click(screen.getAllByRole("button", { name: /choose awakener/i })[0]);
@@ -512,7 +517,9 @@ describe("builder interface", () => {
 
   it("marks a used awakener for replacement while preserving move behavior", async () => {
     const user = userEvent.setup();
-    const awakener = gameCatalog.entities.awakeners.find((entity) => entity.name === "Agrippa")!;
+    const awakener = gameCatalog.entities.awakeners.find(
+      (entity) => entity.id === "awakener-0002",
+    )!;
     const teams = createDefaultTeams();
     teams[1].slots[0].awakenerId = awakener.id;
     useBuilderStore.setState({ teams });
@@ -596,10 +603,7 @@ describe("builder interface", () => {
     render(<App />);
 
     await user.click(within(screen.getByRole("main")).getByRole("button", { name: "Import" }));
-    await user.type(
-      screen.getByRole("textbox", { name: "Morimens share code" }),
-      "@@xgvNuyPxhvRxXro6vBnw2@@",
-    );
+    await user.type(screen.getByRole("textbox", { name: "Morimens share code" }), shareCodes.xu);
     await user.click(screen.getByRole("button", { name: "Preview import" }));
 
     expect(screen.getByText("Conflicts to clear")).toBeInTheDocument();

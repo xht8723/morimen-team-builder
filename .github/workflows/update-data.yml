@@ -1,0 +1,112 @@
+name: Update Morimens game data
+
+on:
+  schedule:
+    - cron: "23 6 * * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: update-game-data
+  cancel-in-progress: false
+
+jobs:
+  cadence:
+    if: github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      due: ${{ steps.check.outputs.due }}
+    steps:
+      - name: Check every third UTC day, including across month boundaries
+        id: check
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch ]] || (( $(date -u +%s) / 86400 % 3 == 0 )); then
+            echo "due=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "No catalog check due today." >> "$GITHUB_STEP_SUMMARY"
+          fi
+
+  update:
+    needs: cadence
+    if: needs.cadence.outputs.due == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    outputs:
+      published: ${{ steps.publish.outputs.published }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22.16.0
+      - name: Fetch the builder data from one SKeyDB revision
+        run: |
+          source="$RUNNER_TEMP/SKeyDB"
+          git clone --quiet --depth 1 --filter=blob:none --no-checkout --single-branch \
+            --branch main https://github.com/dansa/SKeyDB.git "$source"
+          git -C "$source" sparse-checkout set --no-cone \
+            '/src/data/public-v3/manifest.json' \
+            '/src/data/public-v3/indexes/assets.json' \
+            '/src/data/public-v3/indexes/builder-catalog.json' \
+            /src/data/public-v3/records/{awakeners,wheels,covenants,posses}/ \
+            /src/assets/{awk-cards,awk-portraits,covenants,posse,wheels}/
+          git -C "$source" checkout --quiet --detach HEAD
+          revision=$(git -C "$source" rev-parse HEAD)
+          echo "SKeyDB revision [$revision](https://github.com/dansa/SKeyDB/commit/$revision)" >> "$GITHUB_STEP_SUMMARY"
+      - name: Validate the snapshot and preserve team loadouts
+        id: data
+        run: |
+          node scripts/update-game-data.mjs "$RUNNER_TEMP/SKeyDB"
+          git add -- data/meta/{manifest,assets,builder-catalog}.json data/recommended-teams.json \
+            data/records/{awakeners,wheels,covenants,posses} \
+            data/assets/{awk-cards,awk-portraits,covenants,posse,wheels}
+          if git diff --cached --quiet; then
+            echo "Already up to date. No commit or deployment." >> "$GITHUB_STEP_SUMMARY"
+          else
+            git diff --cached --stat
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - uses: pnpm/action-setup@v4
+        if: steps.data.outputs.changed == 'true'
+        with:
+          version: 10.14.0
+      - name: Verify, build and test desktop and mobile
+        if: steps.data.outputs.changed == 'true'
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm verify
+          pnpm playwright install --with-deps chromium
+          pnpm test:e2e:run
+      - name: Publish the verified data to master
+        id: publish
+        if: steps.data.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --exit-code -- data
+          version=$(node -p "require('./data/meta/manifest.json').gameDataVersion")
+          revision=$(git -C "$RUNNER_TEMP/SKeyDB" rev-parse HEAD)
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update Morimens data to $version" -m "Source: https://github.com/dansa/SKeyDB/commit/$revision"
+          git -c credential.helper='!gh auth git-credential' push origin HEAD:master
+          echo "published=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: update
+    if: needs.update.outputs.published == 'true'
+    permissions:
+      actions: write
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # A GITHUB_TOKEN push does not fire the Pages workflow's push trigger.
+      - name: Start the existing Pages checks and deployment
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run pages.yml --repo "$GITHUB_REPOSITORY" --ref master

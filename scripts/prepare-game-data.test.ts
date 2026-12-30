@@ -1,6 +1,6 @@
 import { spawnSync } from "node:child_process";
 import { createHash } from "node:crypto";
-import { mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
+import { cp, mkdir, mkdtemp, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 
@@ -557,5 +557,122 @@ describe("data compiler", () => {
       teams: [{ ...validRecommendation(), summary: { en: ["valid", 42], "zh-CN": "有效内容" } }],
     });
     expect(runCompiler(nonStringRoot).stderr).toContain("summary.en[1] must be a string");
+  });
+});
+
+async function createUpdateFixture() {
+  const root = await createFixture();
+  const data = path.join(root, "data");
+  const upstream = path.join(root, "SKeyDB");
+  const snapshot = path.join(upstream, "src/data/public-v3");
+  const manifestFile = path.join(data, "meta/manifest.json");
+  const manifest = JSON.parse(await readFile(manifestFile, "utf8"));
+  manifest.gameDataVersion = "2.9.0.1";
+  await writeJson(manifestFile, manifest);
+  const recommendations = path.join(data, "recommended-teams.json");
+  await writeJson(recommendations, {
+    schemaVersion: 1,
+    teams: [{ ...validRecommendation(), code: "@@AaaaWaaaaaaaCaaaP@@" }],
+  });
+  await writeJson(path.join(root, "translations/entities/zh-CN/awakeners/awakener-1.json"), {
+    schemaVersion: 1,
+    id: "awakener-1",
+    kind: "awakener",
+    fields: { name: { value: "一", sourceHash: sourceHash("Awakener One"), status: "reviewed" } },
+  });
+
+  await cp(path.join(data, "records"), path.join(snapshot, "records"), { recursive: true });
+  const catalog = JSON.parse(await readFile(path.join(data, "meta/builder-catalog.json"), "utf8"));
+  const assets = JSON.parse(await readFile(path.join(data, "meta/assets.json"), "utf8"));
+  const original = JSON.parse(
+    await readFile(path.join(data, "records/awakeners/awakener-1.json"), "utf8"),
+  );
+  // Reassign A to a new entity, so the old recommendation would still parse but load the wrong team.
+  for (const [id, token] of [
+    ["awakener-1", "X1"],
+    ["awakener-2", "A"],
+  ]) {
+    const key = `records/awakeners/${id}.json`;
+    await writeJson(path.join(snapshot, key), {
+      ...original,
+      id,
+      lineupToken: token,
+      name: `Updated ${id}`,
+    });
+    manifest.files[key] = await manifestMetadata(path.join(snapshot, key));
+  }
+  catalog.options.awakeners.push("awakener-2");
+  assets.entities["awakener-2"] = { icon: "awakener-2-icon" };
+  assets.assets["awakener-2-icon"] = { availability: { status: "available" } };
+
+  for (const folder of ["awk-cards", "awk-portraits", "covenants", "posse", "wheels"]) {
+    await mkdir(path.join(upstream, "src/assets", folder), { recursive: true });
+  }
+  const image = await readFile("data/assets/awk-cards/agrippa.webp");
+  for (const id of Object.keys(assets.assets)) {
+    const file = `src/assets/awk-cards/${id}.webp`;
+    assets.assets[id].availability.path = file;
+    await writeFile(path.join(upstream, file), image);
+  }
+  for (const [key, index] of Object.entries({
+    "indexes/assets.json": assets,
+    "indexes/builder-catalog.json": catalog,
+  })) {
+    await writeJson(path.join(snapshot, key), index);
+    manifest.files[key] = await manifestMetadata(path.join(snapshot, key));
+  }
+  manifest.gameDataVersion = "2.10.0.1";
+  await writeJson(path.join(snapshot, "manifest.json"), manifest);
+  const run = () =>
+    spawnSync(process.execPath, [path.resolve("scripts/update-game-data.mjs"), upstream], {
+      cwd: root,
+      env: { ...process.env, GITHUB_STEP_SUMMARY: path.join(root, "summary.md") },
+      encoding: "utf8",
+    });
+  return { run, recommendations, manifestFile, manifest, snapshot };
+}
+
+describe("automatic catalog updates", () => {
+  it("keeps stable selections through a token reassignment, reports fallback and is repeatable", async () => {
+    const { run, recommendations } = await createUpdateFixture();
+    const first = run();
+    expect(first.status, first.stderr).toBe(0);
+    expect(first.stdout).toContain("awakener-1.name");
+    expect(first.stdout).toContain("awakener-2.name");
+    const updated = await readFile(recommendations, "utf8");
+    expect(JSON.parse(updated).teams[0]).toEqual({
+      ...validRecommendation(),
+      code: "@@X1aaaWaaaaaaaCaaaP@@",
+    });
+    const second = run();
+    expect(second.status, second.stderr).toBe(0);
+    expect(second.stdout).toContain("Re-encoded 0 recommended teams");
+    expect(await readFile(recommendations, "utf8")).toBe(updated);
+  });
+
+  it("stops on a downgrade, missing selection or invalid index before changing data", async () => {
+    const { run, manifestFile, manifest, snapshot, recommendations } = await createUpdateFixture();
+    const original = await readFile(manifestFile, "utf8");
+    const file = path.join(snapshot, "manifest.json");
+    await writeJson(file, { ...manifest, gameDataVersion: "2.8.9.9" });
+    expect(run().stderr).toContain("Refusing a game data downgrade");
+
+    const key = "indexes/builder-catalog.json";
+    const catalog = JSON.parse(await readFile(path.join(snapshot, key), "utf8"));
+    catalog.options.awakeners = ["awakener-2"];
+    await writeJson(path.join(snapshot, key), catalog);
+    await writeJson(file, manifest);
+    expect(run().stderr).toContain("Invalid size for indexes/builder-catalog.json");
+    manifest.files[key] = await manifestMetadata(path.join(snapshot, key));
+    await writeJson(file, manifest);
+    expect(run().stderr).toContain("Removed selection awakener-1");
+
+    manifest.files["records/awakeners/../../outside.json"] = {};
+    await writeJson(file, manifest);
+    expect(run().stderr).toContain("Invalid SKeyDB record path");
+    expect(await readFile(manifestFile, "utf8")).toBe(original);
+    expect(JSON.parse(await readFile(recommendations, "utf8")).teams[0].code).toBe(
+      "@@AaaaWaaaaaaaCaaaP@@",
+    );
   });
 });

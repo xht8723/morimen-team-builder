@@ -367,7 +367,7 @@ function getDescription(record) {
 
 function sourcePathToLocal(sourcePath) {
   invariant(
-    typeof sourcePath === "string" && sourcePath.startsWith("src/assets/"),
+    typeof sourcePath === "string" && /^src\/assets\/(?:[\w-]+\/)+[\w-]+\.webp$/u.test(sourcePath),
     `Unsupported asset source path: ${String(sourcePath)}`,
   );
   return path.join(assetsRoot, ...sourcePath.slice("src/assets/".length).split("/"));
@@ -519,6 +519,10 @@ async function getAuthoritativeRecords(scope, builderCatalog, manifest) {
   const recordsById = new Map();
 
   for (const file of manifestFiles) {
+    invariant(
+      /^[\w-]+\.json$/u.test(file.slice(manifestPrefix.length)),
+      `Invalid record path: ${file}`,
+    );
     const manifestEntry = manifest.files[file];
     invariant(
       manifestEntry && typeof manifestEntry === "object",

@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 
 import { gameCatalog } from "@/data-access/catalog";
+import { shareCodes } from "@/test/share-codes";
 
 import { decodeTeam, encodeTeam } from "./share-code";
 import { createDefaultTeams } from "./team-rules";
@@ -13,7 +14,7 @@ describe("share-code codec", () => {
   });
 
   it("keeps the documented Xu lineup intact after token changes", () => {
-    const sample = "@@xgvNuyPxhvRxXro6vBnw2@@";
+    const sample = shareCodes.xu;
     const decoded = decodeTeam(sample);
 
     expect(decoded.ok).toBe(true);
@@ -34,7 +35,7 @@ describe("share-code codec", () => {
     team.posseId = "posse-0062";
 
     const encoded = encodeTeam(team);
-    expect(encoded).toEqual({ ok: true, code: "@@4aaayiyvy0aaaaaaaaa8@@" });
+    expect(encoded).toEqual({ ok: true, code: shareCodes.caraboo });
     if (!encoded.ok) return;
 
     const decoded = decodeTeam(encoded.code);
@@ -56,7 +57,7 @@ describe("share-code codec", () => {
     team.posseId = "posse-0063";
 
     const encoded = encodeTeam(team);
-    expect(encoded).toEqual({ ok: true, code: "@@xraaazazbzcaaaaaaaaa0@@" });
+    expect(encoded).toEqual({ ok: true, code: shareCodes.ogier });
     if (!encoded.ok) return;
     const decoded = decodeTeam(encoded.code);
     expect(decoded.ok).toBe(true);
@@ -70,8 +71,8 @@ describe("share-code codec", () => {
   });
 
   it.each([
-    ["@@xtxsaazhzgzdzezfzkzlaHJIaxb@@", "posse-0064"],
-    ["@@xtxsaazhzgzdzezfzkzlaHJIaxc@@", "posse-0065"],
+    [shareCodes.withPosse(64), "posse-0064"],
+    [shareCodes.withPosse(65), "posse-0065"],
   ])("round-trips the 2.7 roster with two-character posse %s", (code, posseId) => {
     const team = createDefaultTeams()[0];
     team.slots[0] = {
@@ -94,7 +95,13 @@ describe("share-code codec", () => {
   });
 
   it("rejects an incomplete two-character posse", () => {
-    expect(decodeTeam("@@aaaaaaaaaaaaaaaax@@")).toEqual({ ok: false, reason: "unknownPosse" });
+    const prefix = gameCatalog.entities.posses.find((entity) => entity.lineupToken?.length === 2)
+      ?.lineupToken?.[0];
+    expect(prefix).toBeDefined();
+    expect(decodeTeam(`@@${"a".repeat(16)}${prefix}@@`)).toEqual({
+      ok: false,
+      reason: "unknownPosse",
+    });
   });
 
   it("rejects trailing data and case-changed tokens", () => {

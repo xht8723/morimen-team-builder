@@ -1,5 +1,7 @@
 import { describe, expect, it } from "vitest";
 
+import { entityText } from "@/test/entity-text";
+
 import { gameCatalog } from "./catalog";
 import { localizeEntities, resolveEntityText } from "./entity-localization";
 
@@ -17,29 +19,36 @@ describe("entity localization", () => {
     expect(entity.name).toBe(originalName);
   });
 
-  it("resolves complete Chinese names and descriptions for every authoritative entity", () => {
+  it("uses every current Chinese field and falls back only for missing or stale fields", () => {
     const entities = Object.values(gameCatalog.entities).flat();
 
     for (const entity of entities) {
       const text = resolveEntityText(entity, "zh-CN");
-      expect(text.name, entity.id).not.toBe(entity.name);
-      expect(text.description, entity.id).not.toBe(entity.description);
-      expect(text.fallback.name, entity.id).toBe(false);
-      expect(text.fallback.description, entity.id).toBe(false);
+      const expected = entityText(entity.id);
+      expect(text.name, entity.id).toBe(expected.zhName);
+      expect(text.description, entity.id).toBe(expected.zhDescription);
+      expect(text.fallback.name, entity.id).toBe(!expected.translated?.name);
+      expect(text.fallback.description, entity.id).toBe(!expected.translated?.description);
     }
+  });
+
+  it("shows a new untranslated entity in English in the Chinese interface", () => {
+    const entity = { ...gameCatalog.entities.awakeners[0], id: "awakener-untranslated" };
+    expect(resolveEntityText(entity, "zh-CN")).toEqual(resolveEntityText(entity, "en"));
   });
 
   it("searches localized and canonical terms together", () => {
     const entity = gameCatalog.entities.awakeners.find(
-      (candidate) => candidate.name === "Agrippa",
+      (candidate) => candidate.id === "awakener-0002",
     )!;
     const [view] = localizeEntities([entity], "zh-CN");
 
-    expect(view.text.name).toBe("阿格里帕");
+    expect(view.text.name).toBe(entityText(entity.id).zhName);
+    if (entity.name === "Agrippa") expect(view.text.name).toBe("阿格里帕");
     expect(view.text.aliases).toEqual(entity.aliases);
     expect(view.text.fallback.aliases).toBe(true);
-    expect(view.searchTerms).toContain("阿格里帕");
-    expect(view.searchTerms).toContain("Agrippa");
+    expect(view.searchTerms).toContain(view.text.name);
+    expect(view.searchTerms).toContain(entity.name);
     for (const alias of entity.aliases) expect(view.searchTerms).toContain(alias);
   });
 

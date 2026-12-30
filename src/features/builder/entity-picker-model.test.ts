@@ -3,6 +3,7 @@ import { describe, expect, it } from "vitest";
 import { gameCatalog } from "@/data-access/catalog";
 import { localizeEntities } from "@/data-access/entity-localization";
 import { createDefaultTeams } from "@/domain/team-rules";
+import { entityText } from "@/test/entity-text";
 
 import { buildPickerViews, entitiesForTarget } from "./entity-picker-model";
 
@@ -52,7 +53,9 @@ describe("entity picker model", () => {
       ["posse", "posse-0065", "The Unfallen Throne", "未曾陷落的王座"],
     ] as const;
 
-    for (const [kind, id, englishName, chineseName] of cases) {
+    for (const [kind, id, originalName, chineseName] of cases) {
+      const expected = entityText(id);
+      if (expected.name === originalName) expect(expected.zhName).toBe(chineseName);
       const target =
         kind === "awakener" || kind === "covenant"
           ? ({ kind, teamId: "team-1", slotIndex: 0 } as const)
@@ -62,8 +65,8 @@ describe("entity picker model", () => {
       const entities = entitiesForTarget(target);
 
       for (const [language, query] of [
-        ["en", englishName],
-        ["zh-CN", chineseName],
+        ["en", expected.name],
+        ["zh-CN", expected.zhName],
       ] as const) {
         const views = buildPickerViews({
           entities: localizeEntities(entities, language),

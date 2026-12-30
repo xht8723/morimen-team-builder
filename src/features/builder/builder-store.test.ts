@@ -3,6 +3,7 @@ import { beforeEach, describe, expect, it, vi } from "vitest";
 import { gameCatalog } from "@/data-access/catalog";
 import { encodeTeam } from "@/domain/share-code";
 import { createDefaultTeams } from "@/domain/team-rules";
+import { shareCodes } from "@/test/share-codes";
 
 import {
   LEGACY_STORAGE_KEY,
@@ -51,7 +52,7 @@ describe("builder persistence", () => {
     expect(state.activeTeamId).toBe("team-10");
     expect(state.teams).toEqual(teams);
     expect(state.dataBuildId).toBe(gameCatalog.source.buildId);
-    expect(encodeTeam(state.teams[9])).toEqual({ ok: true, code: "@@xraaazazbzcaaaaaaaaa0@@" });
+    expect(encodeTeam(state.teams[9])).toEqual({ ok: true, code: shareCodes.ogier });
   });
 
   it("hydrates a legacy five-team save and appends empty teams six through ten", async () => {
